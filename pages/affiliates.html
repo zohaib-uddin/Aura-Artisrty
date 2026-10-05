@@ -1,0 +1,466 @@
+<!-- introduced by prompt eleven -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Affiliate Partner Hub | Aura Artistry Studio</title>
+  <meta name="description" content="Earn 20% to 30% monthly commission recommending Aura Artistry 3D avatars, overlays, and stream rigs to your audience." />
+  <meta name="theme-color" content="#050008" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Sora:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CDN & Stylesheets -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/extra-pages.css" />
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+    .font-sora { font-family: 'Sora', sans-serif; }
+    .font-space { font-family: 'Space Grotesk', sans-serif; }
+  </style>
+</head>
+<body class="bg-[#050008] text-white selection:bg-emerald-500/30 selection:text-emerald-200 overflow-x-hidden min-h-screen mood-growth">
+
+  <!-- Toast Container -->
+  <div id="affiliate-toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 max-w-sm"></div>
+
+  <!-- Header Navigation Bar -->
+  <header class="sticky top-0 z-40 aura-glass border-b border-emerald-500/20 px-4 lg:px-8 py-3.5">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="../index.html" class="flex items-center gap-2.5 text-white hover:opacity-90 transition-opacity">
+        <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-emerald-400 via-teal-500 to-cyan-400 p-0.5 shadow-[0_0_15px_rgba(16,185,129,0.4)]">
+          <div class="w-full h-full bg-[#050008] rounded-[10px] flex items-center justify-center text-emerald-400 font-bold text-xs">
+            ✨
+          </div>
+        </div>
+        <span class="font-sora text-sm font-extrabold tracking-wide">AURA ARTISTRY</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-xs font-mono-code font-bold">
+        <a href="../index.html" class="text-gray-300 hover:text-white transition-colors">HOME</a>
+        <a href="shop.html" class="text-gray-300 hover:text-amber-300 transition-colors">3D STORE</a>
+        <a href="kits.html" class="text-gray-300 hover:text-purple-300 transition-colors">BUNDLE KITS</a>
+        <a href="vip.html" class="text-gray-300 hover:text-amber-400 transition-colors">VIP PASS</a>
+        <a href="help.html" class="text-gray-300 hover:text-cyan-300 transition-colors">HELP CENTER</a>
+        <a href="affiliates.html" class="text-emerald-400 border-b border-emerald-400 pb-0.5">AFFILIATES</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button id="chat-launcher-btn" class="px-3.5 py-1.5 rounded-xl aura-glass text-xs font-mono-code font-bold text-emerald-300 border border-emerald-500/30 hover:border-emerald-400 transition-all flex items-center gap-2">
+          <span>🤖</span>
+          <span class="hidden sm:inline">ASK PILOT</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+    <!-- 1. Affiliates Hero Section -->
+    <section class="relative text-center py-12 overflow-hidden">
+      <!-- Green Constellation Growth Background -->
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-20">
+        <svg class="w-full h-full max-w-2xl" viewBox="0 0 600 200" fill="none">
+          <path d="M50 150 L180 120 L300 140 L420 60 L550 30" stroke="#10b981" stroke-width="2" stroke-dasharray="6 6" />
+          <circle cx="50" cy="150" r="6" fill="#10b981" />
+          <circle cx="180" cy="120" r="6" fill="#10b981" />
+          <circle cx="300" cy="140" r="6" fill="#10b981" />
+          <circle cx="420" cy="60" r="8" fill="#34d399" />
+          <circle cx="550" cy="30" r="10" fill="#6ee7b7" />
+        </svg>
+      </div>
+
+      <div class="relative z-10 max-w-3xl mx-auto space-y-4">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-mono-code font-bold tracking-widest uppercase">
+          🚀 AFFILIATE PARTNER HUB
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-sora font-extrabold text-white tracking-tight leading-tight">
+          Share The Aura, <span class="bg-gradient-to-r from-emerald-400 via-green-400 to-teal-300 bg-clip-text text-transparent">Earn The Orbit</span>
+        </h1>
+
+        <p class="text-sm sm:text-base text-gray-300 max-w-2xl mx-auto leading-relaxed">
+          Earn twenty percent commission recommending the studio to your community. Empower fellow streamers with 3D avatars, overlays, and brand kits.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. Partner Protocol (How It Works) -->
+    <section class="space-y-8">
+      <div class="text-center space-y-2">
+        <span class="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-mono-code font-bold uppercase tracking-widest">
+          HOW IT WORKS
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-sora font-extrabold text-white">Partner Protocol</h2>
+      </div>
+
+      <div class="relative">
+        <!-- Glowing Connecting Process Line -->
+        <div class="hidden lg:block absolute top-1/2 left-12 right-12 -translate-y-1/2 glowing-process-line z-0"></div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 relative z-10">
+          <div class="aura-glass p-6 rounded-2xl border border-emerald-500/30 flex flex-col justify-between">
+            <div>
+              <div class="text-2xl font-mono-code font-extrabold text-emerald-400 mb-2">01</div>
+              <h3 class="text-base font-bold text-white mb-2">Apply Below</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Fill out our quick partner application form with your channel and platform details.</p>
+            </div>
+          </div>
+
+          <div class="aura-glass p-6 rounded-2xl border border-emerald-500/30 flex flex-col justify-between">
+            <div>
+              <div class="text-2xl font-mono-code font-extrabold text-emerald-400 mb-2">02</div>
+              <h3 class="text-base font-bold text-white mb-2">Get Link & Code Kit</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Receive your custom referral link, vanity discount code, and digital graphics asset kit.</p>
+            </div>
+          </div>
+
+          <div class="aura-glass p-6 rounded-2xl border border-emerald-500/30 flex flex-col justify-between">
+            <div>
+              <div class="text-2xl font-mono-code font-extrabold text-emerald-400 mb-2">03</div>
+              <h3 class="text-base font-bold text-white mb-2">Share & Promote</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Share your code on Twitch streams, YouTube descriptions, Discord, or Twitter.</p>
+            </div>
+          </div>
+
+          <div class="aura-glass p-6 rounded-2xl border border-emerald-500/30 flex flex-col justify-between">
+            <div>
+              <div class="text-2xl font-mono-code font-extrabold text-emerald-400 mb-2">04</div>
+              <h3 class="text-base font-bold text-white mb-2">Earn 20%+ Monthly</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Collect 20% to 30% on every studio order, paid out automatically via PayPal monthly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Affiliate Tier Strip & Payout Rules -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+      <!-- Left 7 cols: Rising Gradient Ladder -->
+      <div class="lg:col-span-7 aura-glass-emerald p-6 sm:p-8 rounded-3xl border border-emerald-500/30 flex flex-col justify-between space-y-6">
+        <div>
+          <span class="text-xs font-mono-code text-emerald-300 uppercase tracking-widest">COMMISSION RUNGS</span>
+          <h3 class="text-xl font-sora font-extrabold text-white mt-1">Rising Partner Ladder</h3>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <!-- Base Rung -->
+          <div class="ladder-rung aura-glass p-5 rounded-2xl border border-emerald-500/30 text-center space-y-2 relative">
+            <span class="text-xs font-mono-code text-emerald-400 font-bold px-2 py-0.5 rounded bg-emerald-500/20">PARTNER</span>
+            <div class="text-3xl font-mono-code font-extrabold text-emerald-300">20%</div>
+            <div class="text-[11px] font-mono-code text-gray-400">0 - 9 Sales</div>
+          </div>
+
+          <!-- Pro Rung -->
+          <div class="ladder-rung aura-glass p-5 rounded-2xl border border-teal-500/40 text-center space-y-2 relative -translate-y-2">
+            <span class="text-xs font-mono-code text-teal-300 font-bold px-2 py-0.5 rounded bg-teal-500/20">PRO</span>
+            <div class="text-3xl font-mono-code font-extrabold text-teal-300">25%</div>
+            <div class="text-[11px] font-mono-code text-gray-400">10 - 24 Sales</div>
+          </div>
+
+          <!-- Legend Rung -->
+          <div class="ladder-rung aura-glass p-5 rounded-2xl border border-cyan-400 text-center space-y-2 relative -translate-y-4 shadow-[0_0_20px_rgba(6,182,212,0.3)]">
+            <span class="text-xs font-mono-code text-cyan-300 font-bold px-2 py-0.5 rounded bg-cyan-500/20">LEGEND</span>
+            <div class="text-3xl font-mono-code font-extrabold text-cyan-300">30%</div>
+            <div class="text-[11px] font-mono-code text-gray-400">25+ Sales</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right 5 cols: Payout Rules Glass Panel -->
+      <div class="lg:col-span-5 aura-glass p-6 sm:p-8 rounded-3xl border border-emerald-500/30 flex flex-col justify-between space-y-4">
+        <div>
+          <span class="text-xs font-mono-code text-emerald-300 uppercase tracking-widest">TRANSPARENT TERMS</span>
+          <h3 class="text-xl font-sora font-extrabold text-white mt-1">Payout Protocol Rules</h3>
+        </div>
+
+        <ul class="space-y-3 text-xs text-gray-300 leading-relaxed">
+          <li class="flex items-start gap-2.5">
+            <span class="text-emerald-400 font-bold">✓</span>
+            <span><strong>Minimum Payout Threshold:</strong> $50 accumulation required for monthly payout distribution.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-emerald-400 font-bold">✓</span>
+            <span><strong>Monthly PayPal Schedule:</strong> Payouts process automatically on the 1st business day of each month.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-emerald-400 font-bold">✓</span>
+            <span><strong>30-Day Cookie Window:</strong> Referrals landing on the studio site are attributed for 30 full days.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-emerald-400 font-bold">✓</span>
+            <span><strong>Self-Referrals Void:</strong> Commissions cannot be claimed on your own personal studio purchases.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Creative Assets Strip -->
+    <section class="aura-glass p-6 sm:p-8 rounded-3xl border border-emerald-500/30 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-mono-code text-emerald-300 uppercase tracking-widest">PROMOTIONAL MATERIAL</span>
+          <h2 class="text-xl font-sora font-extrabold text-white mt-1">Partner Link & Media Kit</h2>
+        </div>
+
+        <button id="download-kit-btn" class="px-5 py-2.5 rounded-xl bg-emerald-500/20 border border-emerald-400 text-emerald-300 font-mono-code font-bold text-xs hover:bg-emerald-500/30 transition-all flex items-center gap-2 cursor-pointer">
+          <span>📦</span>
+          <span>Download Kit</span>
+        </button>
+      </div>
+
+      <!-- CSS Built Kit Mockups -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+        <!-- Banner Mockup -->
+        <div class="p-4 rounded-xl bg-black/40 border border-emerald-500/20 text-center space-y-2">
+          <div class="h-16 rounded-lg bg-gradient-to-r from-emerald-600 via-teal-600 to-purple-600 flex items-center justify-center font-sora font-extrabold text-xs tracking-wider text-white border border-emerald-400/40">
+            AURA 3D STORE — 10% OFF CODE
+          </div>
+          <div class="text-[11px] font-mono-code text-gray-400">Stream Overlay Banner (1200x300)</div>
+        </div>
+
+        <!-- Badge Mockup -->
+        <div class="p-4 rounded-xl bg-black/40 border border-emerald-500/20 text-center space-y-2">
+          <div class="h-16 rounded-lg bg-[#0d1f18] border border-emerald-400/50 flex items-center justify-center gap-2 text-emerald-300 font-mono-code font-bold text-xs">
+            <span>✨</span> Official Studio Partner
+          </div>
+          <div class="text-[11px] font-mono-code text-gray-400">Twitch & Discord Panel Badge</div>
+        </div>
+
+        <!-- Emote Mockup -->
+        <div class="p-4 rounded-xl bg-black/40 border border-emerald-500/20 text-center space-y-2">
+          <div class="h-16 rounded-lg bg-[#120a1e] border border-purple-400/50 flex items-center justify-center text-2xl">
+            🚀 👾 💎
+          </div>
+          <div class="text-[11px] font-mono-code text-gray-400">Social Promo Stickers & Icons</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Affiliate Apply Form -->
+    <section class="max-w-2xl mx-auto aura-glass-emerald p-6 sm:p-10 rounded-3xl border border-emerald-500/30 space-y-6">
+      <div class="text-center space-y-2">
+        <h2 class="text-2xl font-sora font-extrabold text-white">Partner Application</h2>
+        <p class="text-xs text-gray-300">Join our affiliate constellation. Applications reviewed within 24 hours.</p>
+      </div>
+
+      <form id="affiliate-apply-form" class="space-y-4">
+        <!-- Honeypot -->
+        <input type="text" name="bot_field" class="hidden" tabindex="-1" autocomplete="off" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-mono-code font-bold text-gray-300 mb-1">Your Full Name *</label>
+            <input
+              type="text"
+              id="aff-name"
+              required
+              placeholder="e.g. Maya Lin"
+              class="w-full bg-[#05140f] border border-emerald-500/30 rounded-xl px-4 py-2.5 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-emerald-400"
+            />
+          </div>
+
+          <div>
+            <label class="block text-xs font-mono-code font-bold text-gray-300 mb-1">Email Address *</label>
+            <input
+              type="email"
+              id="aff-email"
+              required
+              placeholder="maya@stream.tv"
+              class="w-full bg-[#05140f] border border-emerald-500/30 rounded-xl px-4 py-2.5 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-emerald-400"
+            />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-mono-code font-bold text-gray-300 mb-1">Primary Platform *</label>
+            <select
+              id="aff-platform"
+              required
+              class="w-full bg-[#05140f] border border-emerald-500/30 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-400"
+            >
+              <option value="Twitch">Twitch Streamer</option>
+              <option value="YouTube">YouTube Creator</option>
+              <option value="X">X / Twitter Community</option>
+              <option value="TikTok">TikTok VTuber</option>
+              <option value="Discord">Discord Owner</option>
+              <option value="Website">Independent Website / Blog</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-mono-code font-bold text-gray-300 mb-1">Audience Size *</label>
+            <select
+              id="aff-audience"
+              required
+              class="w-full bg-[#05140f] border border-emerald-500/30 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-emerald-400"
+            >
+              <option value="<1k">&lt; 1,000 Followers</option>
+              <option value="1k-10k">1,000 – 10,000 Followers</option>
+              <option value="10k-50k">10,000 – 50,000 Followers</option>
+              <option value="50k+">50,000+ Followers</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-mono-code font-bold text-gray-300 mb-1">Why Partner With Aura Artistry? *</label>
+          <textarea
+            id="aff-reason"
+            rows="3"
+            required
+            placeholder="Tell us about your content, stream vibe, and why your audience loves 3D avatars..."
+            class="w-full bg-[#05140f] border border-emerald-500/30 rounded-xl p-4 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-emerald-400"
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="w-full py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 text-black font-mono-code font-extrabold text-xs uppercase tracking-wider hover:brightness-110 shadow-[0_0_20px_rgba(16,185,129,0.4)] transition-all cursor-pointer"
+        >
+          Submit Partner Application ✨
+        </button>
+      </form>
+    </section>
+
+    <!-- 6. Affiliate FAQ -->
+    <section class="max-w-3xl mx-auto space-y-6">
+      <div class="text-center space-y-2">
+        <h2 class="text-2xl font-sora font-extrabold text-white">Affiliate Partner FAQ</h2>
+        <p class="text-xs text-gray-400">Everything you need to know about tracking, payouts, and promotion.</p>
+      </div>
+
+      <div class="space-y-4">
+        <details class="aura-glass rounded-2xl border border-emerald-500/20 p-5 group cursor-pointer">
+          <summary class="text-sm font-bold text-white flex items-center justify-between group-hover:text-emerald-300 transition-colors">
+            <span>How are conversions tracked?</span>
+            <span class="text-emerald-400 font-mono-code">+</span>
+          </summary>
+          <p class="text-xs text-gray-300 mt-3 leading-relaxed border-t border-white/5 pt-3">
+            Conversions are tracked via your unique referral link cookie or when customers enter your vanity promo code at studio checkout.
+          </p>
+        </details>
+
+        <details class="aura-glass rounded-2xl border border-emerald-500/20 p-5 group cursor-pointer">
+          <summary class="text-sm font-bold text-white flex items-center justify-between group-hover:text-emerald-300 transition-colors">
+            <span>When do I get paid?</span>
+            <span class="text-emerald-400 font-mono-code">+</span>
+          </summary>
+          <p class="text-xs text-gray-300 mt-3 leading-relaxed border-t border-white/5 pt-3">
+            Payouts are transferred monthly via PayPal on the 1st business day of each month for all balances above $50.
+          </p>
+        </details>
+
+        <details class="aura-glass rounded-2xl border border-emerald-500/20 p-5 group cursor-pointer">
+          <summary class="text-sm font-bold text-white flex items-center justify-between group-hover:text-emerald-300 transition-colors">
+            <span>Can I run pay-per-click search ads?</span>
+            <span class="text-emerald-400 font-mono-code">+</span>
+          </summary>
+          <p class="text-xs text-gray-300 mt-3 leading-relaxed border-t border-white/5 pt-3">
+            You may run social and content ads, but search engine bidding on trademarked studio terms ("Aura Artistry", "Aura 3D Store") is strictly prohibited.
+          </p>
+        </details>
+
+        <details class="aura-glass rounded-2xl border border-emerald-500/20 p-5 group cursor-pointer">
+          <summary class="text-sm font-bold text-white flex items-center justify-between group-hover:text-emerald-300 transition-colors">
+            <span>Do points stack with affiliate earnings?</span>
+            <span class="text-emerald-400 font-mono-code">+</span>
+          </summary>
+          <p class="text-xs text-gray-300 mt-3 leading-relaxed border-t border-white/5 pt-3">
+            Yes! Royalty Rewards VIP points and affiliate cash commissions accrue completely independently. You get both!
+          </p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="aura-glass border-t border-emerald-500/20 py-12 px-4 mt-20">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-gray-400">
+      <div>
+        © 2026 Aura Artistry Studio. All rights reserved.
+      </div>
+
+      <div class="flex items-center gap-6 font-mono-code">
+        <a href="../index.html" class="hover:text-white transition-colors">About Studio Story</a>
+        <a href="help.html" class="hover:text-cyan-300 transition-colors">Help & Knowledge Base</a>
+        <a href="affiliates.html" class="text-emerald-400 font-bold">Affiliate Partner Hub</a>
+        <a href="vip.html" class="hover:text-amber-400 transition-colors">Royalty Rewards</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inline Form & Toast Handler -->
+  <script type="module">
+    import { initChatbot } from '../js/chatbot.js';
+
+    function showToast(type, title, msg) {
+      const container = document.getElementById('affiliate-toast-container');
+      if (!container) return;
+
+      const toast = document.createElement('div');
+      toast.className = `p-4 rounded-xl aura-glass text-xs font-mono-code flex items-start gap-3 shadow-2xl border border-emerald-500/50 text-emerald-200 transition-all duration-300 transform translate-y-2 opacity-0`;
+
+      toast.innerHTML = `
+        <span class="text-base">🚀</span>
+        <div>
+          <div class="font-bold uppercase tracking-wider text-white">${title}</div>
+          <div class="text-[11px] opacity-80">${msg}</div>
+        </div>
+      `;
+
+      container.appendChild(toast);
+      setTimeout(() => toast.classList.remove('translate-y-2', 'opacity-0'), 50);
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 4000);
+    }
+
+    // Download Kit Button Toast
+    const downloadBtn = document.getElementById('download-kit-btn');
+    if (downloadBtn) {
+      downloadBtn.addEventListener('click', () => {
+        showToast('success', 'Media Kit Dispatched!', 'Kit link sent to your email address with HD banners and logos.');
+      });
+    }
+
+    // Form submission validation & mailto dispatch
+    const form = document.getElementById('affiliate-apply-form');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('aff-name').value;
+        const email = document.getElementById('aff-email').value;
+        const platform = document.getElementById('aff-platform').value;
+        const audience = document.getElementById('aff-audience').value;
+        const reason = document.getElementById('aff-reason').value;
+
+        if (!name || !email) {
+          form.classList.add('animate-shake');
+          setTimeout(() => form.classList.remove('animate-shake'), 500);
+          return;
+        }
+
+        const subject = encodeURIComponent(`Affiliate Partner Application - ${name}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPlatform: ${platform}\nAudience Size: ${audience}\nReason: ${reason}`);
+
+        // Trigger Mailto
+        window.location.href = `mailto:affiliates@auraartistry.com?subject=${subject}&body=${body}`;
+
+        showToast('success', 'Application Submitted!', 'Thank you! Our partner team will review your application within 24 hours.');
+        form.reset();
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!-- introduced by prompt sixteen -->
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Artistry | Visual Sitemap & Index Directory</title>
+    <meta name="description" content="Complete crawler-friendly sitemap and visual page index directory for Aura Artistry Studio." />
+    
+    <!-- Preconnect & Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              aura: {
+                dark: '#050008',
+                card: '#0D061A',
+                purple: '#8B5CF6',
+                pink: '#EC4899',
+                cyan: '#06B6D4',
+                gold: '#F59E0B'
+              }
+            },
+            fontFamily: {
+              sans: ['Plus Jakarta Sans', 'sans-serif'],
+              display: ['Syne', 'sans-serif'],
+              'mono-code': ['Fira Code', 'monospace']
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Global Aura Styles -->
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/palette.css" />
+    <link rel="stylesheet" href="../css/legal.css" />
+    <link rel="stylesheet" href="../css/perf.css" />
+  </head>
+  <body class="bg-[#050008] text-purple-100 font-sans min-h-screen antialiased selection:bg-purple-500/30 selection:text-purple-200">
+    <!-- Skip to Content -->
+    <a href="#main-content" class="sr-only focus:not-sr-only fixed top-4 left-4 z-50 px-4 py-2 bg-purple-600 text-white font-mono-code text-xs rounded-xl border border-purple-400">Skip to main content</a>
+
+    <!-- Canvas Starfield Background -->
+    <canvas id="aura-canvas-bg" class="fixed inset-0 pointer-events-none z-0 opacity-40"></canvas>
+
+    <!-- Navigation Bar Header -->
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-[#050008]/80 border-b border-purple-500/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <a href="../index.html" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-purple-600 to-pink-500 p-0.5 group-hover:scale-105 transition-transform">
+            <div class="w-full h-full bg-[#050008] rounded-[10px] flex items-center justify-center font-display text-lg font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-pink-400">
+              A
+            </div>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-lg text-white tracking-wider flex items-center gap-1.5">
+              AURA ARTISTRY <span class="text-xs px-2 py-0.5 rounded-full bg-purple-500/20 border border-purple-400/40 text-purple-300 font-mono-code">3D</span>
+            </div>
+            <div class="text-[10px] font-mono-code text-cyan-400/80 tracking-widest uppercase">Visual Sitemap</div>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-4">
+          <button id="copy-all-urls-btn" class="px-4 py-2 rounded-xl bg-purple-600/30 border border-purple-400/50 hover:bg-purple-600/50 text-cyan-200 font-mono-code text-xs font-bold transition-all flex items-center gap-2">
+            <span>📋</span> COPY ALL URLS
+          </button>
+
+          <a href="../index.html" class="px-4 py-2 rounded-xl bg-white/5 border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white font-mono-code text-xs transition-all">
+            ← Home
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content" tabindex="-1" class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
+      <!-- Title & Intro Card -->
+      <section class="aura-glass p-8 rounded-3xl border border-purple-500/30 space-y-4">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/40 text-xs font-mono-code text-purple-300 font-semibold">
+          <span>🛰️</span> AURA CRAWLER INDEX & ARCHITECTURE
+        </div>
+        <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-purple-200 to-cyan-300">
+          Complete Site Directory & Page Map
+        </h1>
+        <p class="text-gray-300 text-sm max-w-3xl leading-relaxed">
+          Welcome to the master visual sitemap for Aura Artistry Studio. Below is the full index of core pages, custom 3D order services, community portals, and legal documents. Every entry includes a real anchor URL for search crawler accessibility.
+        </p>
+      </section>
+
+      <!-- Section 1: Core Pages -->
+      <section class="space-y-6">
+        <div class="flex items-center justify-between border-b border-purple-500/30 pb-3">
+          <h2 class="font-display text-xl font-bold text-white flex items-center gap-2">
+            <span class="text-purple-400">01.</span> CORE STUDIO PAGES (14)
+          </h2>
+          <span class="text-xs font-mono-code text-cyan-400">ROOT & SPEC PAGES</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <a href="../index.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">✨ Home Base</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/index.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Hero 3D interactive showcase, featured items, service rate menu, live studio stats.</p>
+          </a>
+
+          <a href="shop.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">🛒 3D Store & Catalog</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/shop.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Filterable asset store with 3D model inspector, instant cart checkout, and license tiers.</p>
+          </a>
+
+          <a href="kits.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">📦 Bundle Kits & Packs</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/kits.html</span>
+            </div>
+            <p class="text-xs text-gray-400">3D unboxing simulator, discounted bundle packages, asset breakdown inspection.</p>
+          </a>
+
+          <a href="drops.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">🔥 Limited Drops Vault</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/drops.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Countdown timers, edition counters, and instant claim triggers for rare assets.</p>
+          </a>
+
+          <a href="custom-order.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">🔧 Custom Order Studio</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/custom-order.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Custom quote configurator, milestone timeline estimator, and design brief launcher.</p>
+          </a>
+
+          <a href="portal.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">🚀 Client Pilot Portal</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/portal.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Project tracker, draft revision approval system, file downloads, and invoice logs.</p>
+          </a>
+
+          <a href="stories.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">💬 Client Stories & Reviews</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/stories.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Upvotable creator testimonials, case studies, and before/after stream transformations.</p>
+          </a>
+
+          <a href="comic-reader.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">📖 Interactive Comic Reader</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/comic-reader.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Motion comic engine featuring Issue #1, 3D foil variant covers, and panel audio narration.</p>
+          </a>
+
+          <a href="vip.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">👑 VIP Royalty Rewards</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/vip.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Points balance, tier perks (Aura Cadet to Royalty), discount voucher redemption engine.</p>
+          </a>
+
+          <a href="help.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">🛡️ Help Center & Knowledge Base</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/help.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Searchable FAQ knowledge base, keyboard shortcut documentation, ticket submission.</p>
+          </a>
+
+          <a href="affiliates.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">🤝 Affiliate Partner Hub</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/affiliates.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Commission tiers, unique referral link generator, payout dashboard, promo banner kit.</p>
+          </a>
+
+          <a href="privacy.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">🔒 Privacy Policy</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/privacy.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Transparent data practices, local storage clarity, zero tracking policy.</p>
+          </a>
+
+          <a href="terms.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">📜 Terms of Service</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/terms.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Commercial IP ownership, custom order rules, refund policy, code of conduct.</p>
+          </a>
+
+          <a href="404.html" class="aura-glass p-5 rounded-2xl border border-purple-500/30 hover:border-cyan-400 transition-all group block space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-white group-hover:text-cyan-300 transition-colors">🛰️ 404 Lost In Space</span>
+              <span class="text-[10px] font-mono-code text-purple-400 bg-purple-950/60 px-2 py-0.5 rounded-full">/pages/404.html</span>
+            </div>
+            <p class="text-xs text-gray-400">Cracked planet artwork, missing coordinate recovery, command palette launcher.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Section 2: Custom Order Services -->
+      <section class="space-y-6">
+        <div class="flex items-center justify-between border-b border-purple-500/30 pb-3">
+          <h2 class="font-display text-xl font-bold text-white flex items-center gap-2">
+            <span class="text-pink-400">02.</span> CUSTOM ORDER SERVICES (16)
+          </h2>
+          <span class="text-xs font-mono-code text-pink-400">CUSTOM STUDIO SOLUTIONS</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 text-xs font-mono-code">
+          <a href="custom-order.html#service=srv-1" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>👤 3D Cyber PFP / Bust</span>
+            <span class="text-amber-400 font-bold">$180</span>
+          </a>
+          <a href="custom-order.html#service=srv-2" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>🎭 Full-Body VTuber Rig</span>
+            <span class="text-amber-400 font-bold">$450</span>
+          </a>
+          <a href="custom-order.html#service=srv-3" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>🖥️ Stream Overlay Suite</span>
+            <span class="text-amber-400 font-bold">$120</span>
+          </a>
+          <a href="custom-order.html#service=srv-4" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>👑 3D Crown & Accessories</span>
+            <span class="text-amber-400 font-bold">$90</span>
+          </a>
+          <a href="custom-order.html#service=srv-5" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>🌌 Animated Scene Transition</span>
+            <span class="text-amber-400 font-bold">$65</span>
+          </a>
+          <a href="custom-order.html#service=srv-6" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>🐉 Mythic Mascot Rig</span>
+            <span class="text-amber-400 font-bold">$380</span>
+          </a>
+          <a href="custom-order.html#service=srv-7" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>💬 Custom Chatbox Widget</span>
+            <span class="text-amber-400 font-bold">$50</span>
+          </a>
+          <a href="custom-order.html#service=srv-8" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>🎵 Custom Stream SFX Pack</span>
+            <span class="text-amber-400 font-bold">$40</span>
+          </a>
+          <a href="custom-order.html#service=srv-9" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>🪐 3D Stream Environment</span>
+            <span class="text-amber-400 font-bold">$290</span>
+          </a>
+          <a href="custom-order.html#service=srv-10" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>✨ Animated Emote Pack (6)</span>
+            <span class="text-amber-400 font-bold">$75</span>
+          </a>
+          <a href="custom-order.html#service=srv-11" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>🔥 VTuber Outfit Swap</span>
+            <span class="text-amber-400 font-bold">$150</span>
+          </a>
+          <a href="custom-order.html#service=srv-12" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>🛸 Sci-Fi HUD Interface</span>
+            <span class="text-amber-400 font-bold">$110</span>
+          </a>
+          <a href="custom-order.html#service=srv-13" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>🎨 Brand Identity Guidelines</span>
+            <span class="text-amber-400 font-bold">$200</span>
+          </a>
+          <a href="custom-order.html#service=srv-14" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>⚡ Custom Alert Animations</span>
+            <span class="text-amber-400 font-bold">$85</span>
+          </a>
+          <a href="custom-order.html#service=srv-15" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>📖 Comic Page Art & Rig</span>
+            <span class="text-amber-400 font-bold">$320</span>
+          </a>
+          <a href="custom-order.html#service=srv-16" class="aura-glass p-3 rounded-xl border border-white/10 hover:border-purple-400 text-gray-300 hover:text-white flex items-center justify-between">
+            <span>🏆 Full Brand Overhaul</span>
+            <span class="text-amber-400 font-bold">$890</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-[#050008] py-8 text-center text-xs font-mono-code text-gray-500">
+      <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>© 2026 Aura Artistry Studio. All rights reserved.</div>
+        <div class="flex gap-4">
+          <a href="privacy.html" class="hover:text-white">Privacy</a>
+          <a href="terms.html" class="hover:text-white">Terms</a>
+          <a href="404.html" class="hover:text-white">404 Page</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Main JavaScript Modules -->
+    <script type="module" src="../js/main.js"></script>
+
+    <script>
+      document.getElementById('copy-all-urls-btn')?.addEventListener('click', () => {
+        const anchors = Array.from(document.querySelectorAll('a[href]'));
+        const urls = anchors.map(a => a.href).filter((v, i, a) => a.indexOf(v) === i);
+        navigator.clipboard.writeText(urls.join('\n')).then(() => {
+          alert(`Copied ${urls.length} page URLs to clipboard!`);
+        });
+      });
+    </script>
+  </body>
+</html>

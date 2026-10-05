@@ -1,0 +1,388 @@
+<!-- introduced by prompt eleven -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royalty Rewards VIP Pass | Aura Artistry Studio</title>
+  <meta name="description" content="Earn points on every order and climb from Rookie to Orion to unlock exclusive drops, discounts, and legendary perks." />
+  <meta name="theme-color" content="#050008" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600;1,700&family=Sora:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CDN & Stylesheets -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/extra-pages.css" />
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+    .font-sora { font-family: 'Sora', sans-serif; }
+    .font-space { font-family: 'Space Grotesk', sans-serif; }
+  </style>
+</head>
+<body class="bg-[#050008] text-white selection:bg-amber-500/30 selection:text-amber-200 overflow-x-hidden min-h-screen mood-royal">
+
+  <!-- Toast Container -->
+  <div id="vip-toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 max-w-sm"></div>
+
+  <!-- Screen Reader Live Region -->
+  <div id="vip-aria-live" class="sr-only" aria-live="polite"></div>
+
+  <!-- Header Navigation Bar -->
+  <header class="sticky top-0 z-40 aura-glass border-b border-amber-500/20 px-4 lg:px-8 py-3.5">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="../index.html" class="flex items-center gap-2.5 text-white hover:opacity-90 transition-opacity">
+        <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-amber-500 via-purple-600 to-cyan-400 p-0.5 shadow-[0_0_15px_rgba(245,158,11,0.4)]">
+          <div class="w-full h-full bg-[#050008] rounded-[10px] flex items-center justify-center text-amber-400 font-bold text-xs">
+            ✨
+          </div>
+        </div>
+        <span class="font-sora text-sm font-extrabold tracking-wide">AURA ARTISTRY</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-xs font-mono-code font-bold">
+        <a href="../index.html" class="text-gray-300 hover:text-white transition-colors">HOME</a>
+        <a href="shop.html" class="text-gray-300 hover:text-amber-300 transition-colors">3D STORE</a>
+        <a href="kits.html" class="text-gray-300 hover:text-purple-300 transition-colors">BUNDLE KITS</a>
+        <a href="vip.html" class="text-amber-400 border-b border-amber-400 pb-0.5">VIP PASS</a>
+        <a href="help.html" class="text-gray-300 hover:text-cyan-300 transition-colors">HELP CENTER</a>
+        <a href="affiliates.html" class="text-gray-300 hover:text-emerald-300 transition-colors">AFFILIATES</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button id="chat-launcher-btn" class="px-3.5 py-1.5 rounded-xl aura-glass text-xs font-mono-code font-bold text-amber-300 border border-amber-500/30 hover:border-amber-400 transition-all flex items-center gap-2">
+          <span>🤖</span>
+          <span class="hidden sm:inline">ASK PILOT</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main VIP Pass Container -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+    <!-- 1. VIP Hero Section -->
+    <section class="relative text-center py-12 overflow-hidden">
+      <!-- Background Golden Ringed Planet -->
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-20">
+        <div class="w-80 h-80 rounded-full border border-amber-400/40 animate-planet-spin relative">
+          <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-amber-400 shadow-[0_0_20px_#f59e0b]"></div>
+          <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-6 h-6 rounded-full bg-purple-500 shadow-[0_0_15px_#a855f7]"></div>
+        </div>
+      </div>
+
+      <div class="relative z-10 max-w-3xl mx-auto space-y-4">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono-code font-bold tracking-widest uppercase">
+          ✨ ROYALTY REWARDS PROGRAM
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-sora font-extrabold text-white tracking-tight leading-tight">
+          Your Loyalty, <span class="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Rewarded in Gold</span>
+        </h1>
+        <p class="text-sm sm:text-base text-gray-300 max-w-2xl mx-auto leading-relaxed">
+          Earn points on every order and climb from Rookie to Orion to unlock exclusive drops, stackable discounts, and legendary perks across the studio universe.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. VIP Dashboard Card -->
+    <section class="max-w-4xl mx-auto">
+      <div class="aura-glass-floating p-6 sm:p-8 rounded-3xl border border-amber-500/30 shadow-[0_0_50px_rgba(245,158,11,0.15)] relative overflow-hidden">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-6 border-b border-white/10">
+          <!-- Left: User Status & Points -->
+          <div class="flex items-center gap-5 text-left w-full md:w-auto">
+            <div id="vip-tier-medal" class="tier-medal-hex tier-medal-rookie animate-pulse">
+              <span class="text-xl">🏆</span>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-mono-code text-gray-400 uppercase tracking-widest">CITIZEN STATUS:</span>
+                <span id="vip-current-tier-badge" class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 font-mono-code font-extrabold text-xs border border-amber-500/40">
+                  ROOKIE
+                </span>
+              </div>
+              <div class="flex items-baseline gap-2 mt-1">
+                <span id="vip-points-count" class="text-3xl sm:text-4xl font-mono-code font-extrabold text-amber-400 tracking-tight">0</span>
+                <span class="text-xs font-mono-code text-amber-200/80 uppercase">STARDUST POINTS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Next Tier Chip -->
+          <div id="vip-next-tier-chip" class="px-4 py-2 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono-code font-bold text-center">
+            300 PTS TO SILVER TIER
+          </div>
+        </div>
+
+        <!-- Progress Comet Bar -->
+        <div class="pt-6 space-y-3">
+          <div class="flex items-center justify-between text-[11px] font-mono-code text-gray-400">
+            <span>ORBIT PROGRESSION</span>
+            <span id="vip-comet-tooltip" class="text-amber-300">Hover comet for tier status</span>
+          </div>
+
+          <div class="progress-comet-track">
+            <div id="vip-comet-bar" class="comet-fill-bar" style="width: 0%;">
+              <div class="comet-head"></div>
+            </div>
+          </div>
+
+          <!-- Tier Notches -->
+          <div class="grid grid-cols-4 text-center text-[11px] font-mono-code text-gray-400 pt-1">
+            <div class="text-left text-cyan-300">Rookie (0)</div>
+            <div class="text-purple-300">Silver (300)</div>
+            <div class="text-amber-300">Gold (900)</div>
+            <div class="text-right text-pink-400">Orion (2000)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Four Classes Of Citizen Tier Cards -->
+    <section class="space-y-8">
+      <div class="text-center space-y-2">
+        <span class="px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 text-xs font-mono-code font-bold uppercase tracking-widest">
+          THE TIERS
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-sora font-extrabold text-white">Four Classes Of Citizen</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Rookie Card -->
+        <div class="aura-glass p-6 rounded-2xl border border-cyan-500/30 flex flex-col justify-between hover:border-cyan-400 transition-all">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="tier-medal-hex tier-medal-rookie">
+                <span class="text-base">🚀</span>
+              </div>
+              <span class="text-xs font-mono-code font-bold text-cyan-300 px-2 py-1 rounded bg-cyan-500/10 border border-cyan-500/20">0 - 299 PTS</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Rookie Citizen</h3>
+            <p class="text-xs text-gray-400 mb-4 leading-relaxed">Standard entry pass for creators embarking on their cosmic studio journey.</p>
+            <ul class="space-y-2 text-xs text-gray-300 mb-6">
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> 1 Point per $1 spent</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Access to public 3D store</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Standard support response</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Silver Card -->
+        <div class="aura-glass p-6 rounded-2xl border border-purple-500/30 flex flex-col justify-between hover:border-purple-400 transition-all">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="tier-medal-hex tier-medal-silver">
+                <span class="text-base">💎</span>
+              </div>
+              <span class="text-xs font-mono-code font-bold text-purple-300 px-2 py-1 rounded bg-purple-500/10 border border-purple-500/20">300 - 899 PTS</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Silver Partner</h3>
+            <p class="text-xs text-gray-400 mb-4 leading-relaxed">Verified community creator with priority production queuing and monthly drops.</p>
+            <ul class="space-y-2 text-xs text-gray-300 mb-6">
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> 5% Monthly discount code</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Priority commission queue</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Early shop release previews</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Gold Card -->
+        <div class="aura-glass p-6 rounded-2xl border border-amber-500/30 flex flex-col justify-between hover:border-amber-400 transition-all">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="tier-medal-hex tier-medal-gold">
+                <span class="text-base">👑</span>
+              </div>
+              <span class="text-xs font-mono-code font-bold text-amber-300 px-2 py-1 rounded bg-amber-500/10 border border-amber-500/20">900 - 1999 PTS</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Gold VIP</h3>
+            <p class="text-xs text-gray-400 mb-4 leading-relaxed">High-orbit creator receiving quarterly asset drops and direct director contact.</p>
+            <ul class="space-y-2 text-xs text-gray-300 mb-6">
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> 10% Monthly discount code</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Quarterly free emote pack</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Direct Art Director support</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Orion Card -->
+        <div class="aura-glass p-6 rounded-2xl border border-pink-500/40 flex flex-col justify-between hover:border-pink-400 transition-all relative overflow-hidden">
+          <div class="absolute top-2 right-2 text-[9px] font-mono-code px-2 py-0.5 rounded bg-pink-500/20 text-pink-300 border border-pink-500/40 uppercase">
+            TOP CONCIERGE
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="tier-medal-hex tier-medal-orion">
+                <span class="text-base">🌟</span>
+              </div>
+              <span class="text-xs font-mono-code font-bold text-pink-300 px-2 py-1 rounded bg-pink-500/10 border border-pink-500/20">2000+ PTS</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Orion Vanguard</h3>
+            <p class="text-xs text-gray-400 mb-4 leading-relaxed">Legendary studio patron with permanent perks, custom annual stingers, and studio credits.</p>
+            <ul class="space-y-2 text-xs text-gray-300 mb-6">
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> 15% Automatic store code</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Yearly free custom stinger</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Name in studio credits</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Private Discord VIP channel</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Mine The Stars Earn Section -->
+    <section class="space-y-8">
+      <div class="text-center space-y-2">
+        <span class="px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-mono-code font-bold uppercase tracking-widest">
+          EARN RULES
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-sora font-extrabold text-white">Mine The Stars</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="vip-earn-card aura-glass p-5 rounded-2xl border border-purple-500/20 hover:border-amber-400/50 transition-all cursor-pointer group" data-earn-pts="10" data-earn-title="Store Purchase">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-2xl">🛒</span>
+            <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 font-mono-code font-bold text-xs border border-amber-500/30">+1 PT / $1</span>
+          </div>
+          <h3 class="text-sm font-bold text-white group-hover:text-amber-300 transition-colors mb-1">Studio Orders</h3>
+          <p class="text-xs text-gray-400">Automatically earn 1 Point for every dollar spent on store products or custom commissions.</p>
+        </div>
+
+        <div class="vip-earn-card aura-glass p-5 rounded-2xl border border-purple-500/20 hover:border-amber-400/50 transition-all cursor-pointer group" data-earn-pts="50" data-earn-title="First Order Bonus">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-2xl">🎉</span>
+            <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 font-mono-code font-bold text-xs border border-amber-500/30">+50 PTS</span>
+          </div>
+          <h3 class="text-sm font-bold text-white group-hover:text-amber-300 transition-colors mb-1">First Order Welcome</h3>
+          <p class="text-xs text-gray-400">Bonus stardust rewarded automatically on your very first studio asset purchase.</p>
+        </div>
+
+        <div class="vip-earn-card aura-glass p-5 rounded-2xl border border-purple-500/20 hover:border-amber-400/50 transition-all cursor-pointer group" data-earn-pts="25" data-earn-title="Review Submission">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-2xl">⭐</span>
+            <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 font-mono-code font-bold text-xs border border-amber-500/30">+25 PTS</span>
+          </div>
+          <h3 class="text-sm font-bold text-white group-hover:text-amber-300 transition-colors mb-1">Public Review</h3>
+          <p class="text-xs text-gray-400">Submit a 5-star review with video or screenshot of your asset in live broadcast action.</p>
+        </div>
+
+        <div class="vip-earn-card aura-glass p-5 rounded-2xl border border-purple-500/20 hover:border-amber-400/50 transition-all cursor-pointer group" data-earn-pts="10" data-earn-title="Discord Server Boost">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-2xl">💬</span>
+            <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 font-mono-code font-bold text-xs border border-amber-500/30">+10 PTS</span>
+          </div>
+          <h3 class="text-sm font-bold text-white group-hover:text-amber-300 transition-colors mb-1">Discord Boost</h3>
+          <p class="text-xs text-gray-400">Boost our official Discord server to gain instant monthly bonus stardust points.</p>
+        </div>
+
+        <div class="vip-earn-card aura-glass p-5 rounded-2xl border border-purple-500/20 hover:border-amber-400/50 transition-all cursor-pointer group" data-earn-pts="40" data-earn-title="Affiliate Conversion">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-2xl">🚀</span>
+            <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 font-mono-code font-bold text-xs border border-amber-500/30">+40 PTS</span>
+          </div>
+          <h3 class="text-sm font-bold text-white group-hover:text-amber-300 transition-colors mb-1">Affiliate Sale</h3>
+          <p class="text-xs text-gray-400">Earn bonus stardust whenever a community peer purchases via your partner referral link.</p>
+        </div>
+
+        <div class="vip-earn-card aura-glass p-5 rounded-2xl border border-purple-500/20 hover:border-amber-400/50 transition-all cursor-pointer group" data-earn-pts="15" data-earn-title="Referral Invitation">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-2xl">🤝</span>
+            <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 font-mono-code font-bold text-xs border border-amber-500/30">+15 PTS</span>
+          </div>
+          <h3 class="text-sm font-bold text-white group-hover:text-amber-300 transition-colors mb-1">Referral Order</h3>
+          <p class="text-xs text-gray-400">Invite fellow VTubers and streamers to explore the 3D Asset Store catalog.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Spend Your Stardust Rewards Catalog -->
+    <section class="space-y-8">
+      <div class="text-center space-y-2">
+        <span class="px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono-code font-bold uppercase tracking-widest">
+          REWARDS
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-sora font-extrabold text-white">Spend Your Stardust</h2>
+      </div>
+
+      <div id="vip-rewards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered dynamically by vip.js -->
+      </div>
+    </section>
+
+    <!-- 6. VIP FAQ Accordion -->
+    <section class="max-w-3xl mx-auto space-y-6">
+      <div class="text-center space-y-2">
+        <h2 class="text-2xl font-sora font-extrabold text-white">VIP Royalty FAQ</h2>
+        <p class="text-xs text-gray-400">Common questions about point accrual and tier progression.</p>
+      </div>
+
+      <div class="space-y-4">
+        <details class="aura-glass rounded-2xl border border-purple-500/20 p-5 group cursor-pointer">
+          <summary class="text-sm font-bold text-white flex items-center justify-between group-hover:text-amber-300 transition-colors">
+            <span>Do stardust points ever expire?</span>
+            <span class="text-amber-400 font-mono-code">+</span>
+          </summary>
+          <p class="text-xs text-gray-300 mt-3 leading-relaxed border-t border-white/5 pt-3">
+            Never! Your stardust points remain tied to your guest profile and local storage permanently. They will never degrade or reset.
+          </p>
+        </details>
+
+        <details class="aura-glass rounded-2xl border border-purple-500/20 p-5 group cursor-pointer">
+          <summary class="text-sm font-bold text-white flex items-center justify-between group-hover:text-amber-300 transition-colors">
+            <span>Can I stack redeemed discount codes on top of store sales?</span>
+            <span class="text-amber-400 font-mono-code">+</span>
+          </summary>
+          <p class="text-xs text-gray-300 mt-3 leading-relaxed border-t border-white/5 pt-3">
+            You can apply one promotional discount code per checkout order. Point earnings accrue independently on the post-discount subtotal!
+          </p>
+        </details>
+
+        <details class="aura-glass rounded-2xl border border-purple-500/20 p-5 group cursor-pointer">
+          <summary class="text-sm font-bold text-white flex items-center justify-between group-hover:text-amber-300 transition-colors">
+            <span>How fast do points appear on my dashboard?</span>
+            <span class="text-amber-400 font-mono-code">+</span>
+          </summary>
+          <p class="text-xs text-gray-300 mt-3 leading-relaxed border-t border-white/5 pt-3">
+            Points credit instantly upon completing any checkout order or earning action in the studio workspace.
+          </p>
+        </details>
+
+        <details class="aura-glass rounded-2xl border border-purple-500/20 p-5 group cursor-pointer">
+          <summary class="text-sm font-bold text-white flex items-center justify-between group-hover:text-amber-300 transition-colors">
+            <span>What is Orion status and how do I unlock it?</span>
+            <span class="text-amber-400 font-mono-code">+</span>
+          </summary>
+          <p class="text-xs text-gray-300 mt-3 leading-relaxed border-t border-white/5 pt-3">
+            Orion is our top concierge VIP tier unlocked at 2,000 points. Orion members enjoy 15% automatic store discounts, annual free stinger transitions, and a private Discord art director channel.
+          </p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="aura-glass border-t border-amber-500/20 py-12 px-4 mt-20">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-gray-400">
+      <div>
+        © 2026 Aura Artistry Studio. All rights reserved.
+      </div>
+
+      <div class="flex items-center gap-6 font-mono-code">
+        <a href="../index.html" class="hover:text-white transition-colors">About Studio Story</a>
+        <a href="help.html" class="hover:text-cyan-300 transition-colors">Help & Knowledge Base</a>
+        <a href="affiliates.html" class="hover:text-emerald-300 transition-colors">Affiliate Partner Hub</a>
+        <a href="vip.html" class="text-amber-400 font-bold">Royalty Rewards</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Modules -->
+  <script type="module" src="../js/chatbot.js"></script>
+  <script type="module" src="../js/vip.js"></script>
+</body>
+</html>

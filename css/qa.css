@@ -1,0 +1,141 @@
+/* introduced by prompt nineteen */
+/* Aura Artistry — Dev QA Self-Test Runner & Launch Checklist Styling System */
+
+/* QA Report Modal Backdrop & Shell */
+#aura-qa-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(5, 0, 8, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.aura-qa-panel {
+  width: 100%;
+  max-width: 840px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  background: rgba(15, 10, 25, 0.95);
+  border: 1px solid rgba(168, 85, 247, 0.4);
+  border-radius: 1.25rem;
+  box-shadow: 0 25px 50px -12px rgba(168, 85, 247, 0.25);
+  overflow: hidden;
+}
+
+/* Modal Sticky Category Header & Rows */
+.aura-qa-category-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(25, 15, 40, 0.95);
+  backdrop-filter: blur(8px);
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid rgba(168, 85, 247, 0.3);
+  font-family: 'Fira Code', monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #c084fc;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.aura-qa-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-family: 'Fira Code', monospace;
+  font-size: 0.75rem;
+  transition: background-color 0.15s ease;
+}
+
+.aura-qa-row:hover {
+  background: rgba(168, 85, 247, 0.08);
+}
+
+/* QA Result Badges */
+.aura-qa-pass {
+  color: #4ade80;
+  background: rgba(74, 222, 128, 0.15);
+  border: 1px solid rgba(74, 222, 128, 0.3);
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.375rem;
+  font-weight: 700;
+}
+
+.aura-qa-warn {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.15);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.375rem;
+  font-weight: 700;
+}
+
+.aura-qa-fail {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.15);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.375rem;
+  font-weight: 700;
+}
+
+/* Web Vitals Dev Chip */
+#aura-vitals-chip {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  background: rgba(15, 10, 25, 0.9);
+  border: 1px solid rgba(34, 211, 238, 0.4);
+  border-radius: 9999px;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.7rem;
+  color: #e0f2fe;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+}
+
+.aura-vitals-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+}
+
+/* Print Styles for Launch Meeting */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print, #aura-qa-modal, #chat-launcher-btn, #chat-modal-shell, #aura-toast-container, #aura-vitals-chip {
+    display: none !important;
+  }
+
+  .aura-card, .aura-glass {
+    background: #ffffff !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+    color: #000000 !important;
+  }
+
+  a[href^="http"]:after, a[href^="pages/"]:after {
+    content: " (" attr(href) ")";
+    font-size: 0.75rem;
+    color: #555555;
+  }
+}

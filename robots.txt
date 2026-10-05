@@ -1,0 +1,6 @@
+# Aura Artistry — Robots Exclusion Standard
+# Domain Constant: https://auraartistry.com
+User-agent: *
+Allow: /
+
+Sitemap: https://auraartistry.com/sitemap.xml

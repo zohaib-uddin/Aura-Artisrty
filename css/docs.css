@@ -1,0 +1,94 @@
+/* introduced by prompt twenty */
+/* Aura Artistry Owner Manual & Documentation CSS */
+
+/* 72-character line length max container for optimal readability */
+.doc-prose {
+  max-width: 72ch;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.7;
+}
+
+/* Headings scroll margin for sticky header offsets */
+[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* Do and Don't Chips */
+.chip-do {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.15rem 0.5rem;
+  background: rgba(16, 185, 129, 0.2);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: #34d399;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 0.375rem;
+}
+
+.chip-dont {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.15rem 0.5rem;
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #f87171;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 0.375rem;
+}
+
+/* Monospace Code Snippet Block Container */
+.doc-code-block {
+  position: relative;
+  background: #0a0512;
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  border-radius: 0.75rem;
+  padding: 1.25rem 1rem 1rem 1rem;
+  font-family: 'Fira Code', 'JetBrains Mono', monospace;
+  font-size: 0.8125rem;
+  color: #e9d5ff;
+  overflow-x: auto;
+  margin-top: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.doc-code-filename {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: #fbbf24;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Print Media Query Rules */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  header, nav, #chat-launcher-btn, .no-print {
+    display: none !important;
+  }
+  .doc-card, .doc-code-block {
+    background: #f9fafb !important;
+    border: 1px solid #d1d5db !important;
+    color: #111827 !important;
+    box-shadow: none !important;
+  }
+  .text-white, .text-purple-200, .text-cyan-300, .text-amber-300 {
+    color: #111827 !important;
+  }
+  a[href]:after {
+    content: " (" attr(href) ")";
+    font-size: 80%;
+  }
+}

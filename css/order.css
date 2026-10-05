@@ -1,0 +1,107 @@
+/* introduced by prompt fourteen */
+/* Aura Artistry — Custom Order Studio Styles */
+
+/* Blueprint Mood Background */
+.mood-blueprint {
+  background-color: #07030e;
+  background-image: 
+    radial-gradient(circle at 20% 20%, rgba(168, 85, 247, 0.18), transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(6, 182, 212, 0.18), transparent 50%),
+    linear-gradient(rgba(168, 85, 247, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(6, 182, 212, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+  position: relative;
+}
+
+.mood-blueprint::before {
+  content: "🔧 📐 🛠️ 📏 🔧 📐";
+  position: absolute;
+  top: 8%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  opacity: 0.03;
+  font-size: 3rem;
+  letter-spacing: 6rem;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* Progress Rail Steps */
+.step-rail-item {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.step-node-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 800;
+  font-size: 0.8rem;
+  transition: all 0.3s ease;
+}
+
+.step-completed .step-node-icon {
+  background: #10b981;
+  color: #000;
+  border: 2px solid #34d399;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.5);
+}
+
+.step-active .step-node-icon {
+  background: linear-gradient(135deg, #a855f7, #06b6d4);
+  color: #fff;
+  border: 2px solid #22d3ee;
+  box-shadow: 0 0 16px rgba(6, 182, 212, 0.8);
+  animation: cometPulse 1.8s infinite ease-in-out;
+}
+
+.step-locked .step-node-icon {
+  background: rgba(15, 6, 12, 0.6);
+  color: #6b7280;
+  border: 1px solid rgba(107, 114, 128, 0.3);
+  opacity: 0.6;
+}
+
+/* Theme Swatch Dynamic Recoloring */
+.theme-swatch-nebula {
+  --summary-accent-border: rgba(168, 85, 247, 0.5);
+  --summary-accent-bg: rgba(168, 85, 247, 0.1);
+  --summary-accent-text: #c084fc;
+}
+
+.theme-swatch-aurora {
+  --summary-accent-border: rgba(16, 185, 129, 0.5);
+  --summary-accent-bg: rgba(16, 185, 129, 0.1);
+  --summary-accent-text: #34d399;
+}
+
+.theme-swatch-sunset {
+  --summary-accent-border: rgba(244, 63, 94, 0.5);
+  --summary-accent-bg: rgba(244, 63, 94, 0.1);
+  --summary-accent-text: #fb7185;
+}
+
+.theme-swatch-noir {
+  --summary-accent-border: rgba(212, 212, 216, 0.4);
+  --summary-accent-bg: rgba(255, 255, 255, 0.05);
+  --summary-accent-text: #e4e4e7;
+}
+
+/* Wizard Step Slide Transitions */
+.wizard-step-panel {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+
+.wizard-step-hidden {
+  display: none !important;
+  opacity: 0;
+  transform: translateY(12px);
+}

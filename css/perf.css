@@ -1,0 +1,113 @@
+/* introduced by prompt sixteen */
+/* Aura Artistry — Site-Wide Performance, High Contrast & Print Optimization Stylesheet */
+
+/* Below-The-Fold Render Optimization */
+.below-fold,
+.aura-lazy-section {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 600px;
+}
+
+/* Shimmer Loading Placeholder for 3D Viewports */
+.aura-shimmer-placeholder {
+  background: linear-gradient(
+    90deg,
+    rgba(15, 7, 32, 0.8) 0%,
+    rgba(59, 130, 246, 0.15) 50%,
+    rgba(15, 7, 32, 0.8) 100%
+  );
+  background-size: 200% 100%;
+  animation: auraShimmer 2s infinite ease-in-out;
+}
+
+@keyframes auraShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* High Contrast & Forced-Colors Mode Overrides */
+@media (prefers-contrast: more), .aura-high-contrast {
+  body {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+  }
+
+  .aura-glass {
+    background: #0d061a !important;
+    border: 2px solid #22d3ee !important;
+    box-shadow: none !important;
+  }
+
+  button, a {
+    text-decoration: underline;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #ff00ff !important;
+    outline-offset: 4px !important;
+  }
+}
+
+@media (forced-colors: active) {
+  *:focus-visible {
+    outline: 3px solid Highlight !important;
+  }
+
+  .aura-glass, button, input, select, textarea {
+    border: 1px solid CanvasText !important;
+  }
+}
+
+/* Print Stylesheet */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 12pt;
+  }
+
+  /* Hide non-essential interactive elements in print */
+  nav, footer, button, .aura-rocket-btn, #chat-modal-shell, #command-palette-shell, #aura-canvas-bg, .no-print {
+    display: none !important;
+  }
+
+  /* Expand containers */
+  main, section, article {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: transparent !important;
+  }
+
+  /* Print link hrefs explicitly */
+  a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    color: #444444;
+  }
+
+  a[href^="#"]::after,
+  a[href^="javascript:"]::after {
+    content: "";
+  }
+}
+
+/* NoScript Static Banner & Fallback Styling */
+.aura-noscript-banner {
+  background: linear-gradient(90deg, #581c87, #1e1b4b);
+  color: #f3e8ff;
+  border-bottom: 2px solid #a855f7;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  font-family: monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  position: relative;
+  z-index: 9999;
+}
+
+noscript .aura-hidden-noscript {
+  display: block !important;
+}

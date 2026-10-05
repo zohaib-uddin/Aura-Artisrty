@@ -1,0 +1,241 @@
+<!-- introduced by prompt fourteen -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Portal Cockpit — Mission Control | Aura Artistry</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Aura Artistry Styles -->
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/portal.css">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Sora', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#020b0a] text-white font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen">
+
+  <!-- Navigation Header -->
+  <header class="fixed top-0 left-0 right-0 z-40 aura-glass border-b border-cyan-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="../index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl aura-gradient-nebula flex items-center justify-center font-mono-code font-black text-xl text-black shadow-lg group-hover:scale-105 transition-transform">
+          🚀
+        </div>
+        <div>
+          <div class="font-black text-lg tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-cyan-300 via-emerald-200 to-indigo-300">
+            AURA ARTISTRY
+          </div>
+          <div class="text-[10px] font-mono-code text-emerald-400 tracking-widest">CLIENT PORTAL</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-5 text-xs font-mono-code font-semibold tracking-wider text-cyan-200/80">
+        <a href="../index.html#shop" class="hover:text-cyan-300 transition-colors">3D STORE</a>
+        <a href="kits.html" class="hover:text-cyan-300 transition-colors">KITS</a>
+        <a href="drops.html" class="hover:text-cyan-300 transition-colors">DROPS</a>
+        <a href="stories.html" class="hover:text-cyan-300 transition-colors">STORIES</a>
+        <a href="portfolio.html" class="hover:text-cyan-300 transition-colors">PORTFOLIO</a>
+        <a href="vip.html" class="hover:text-cyan-300 transition-colors">VIP PASS</a>
+        <a href="custom-order.html" class="hover:text-cyan-300 transition-colors">STUDIO</a>
+        <a href="portal.html" class="text-cyan-400 border-b-2 border-cyan-400 pb-1 font-bold">PORTAL</a>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-3">
+        <a href="custom-order.html" class="px-3 py-1.5 bg-cyan-500 text-black font-mono-code font-bold text-xs rounded-xl hover:bg-cyan-400 transition-colors flex items-center gap-1.5">
+          <span>🔧</span>
+          <span>New Mission</span>
+        </a>
+        <button id="chat-launcher-btn" class="px-3 py-1.5 bg-cyan-950/40 hover:bg-cyan-900/60 text-cyan-300 border border-cyan-500/30 rounded-xl text-xs font-mono-code flex items-center gap-2 transition-colors">
+          <span>🤖</span>
+          <span class="hidden sm:inline">Ask Pilot</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Root -->
+  <main id="portal-root" class="mood-cockpit pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-16">
+    
+    <!-- Portal Hero -->
+    <section class="text-center space-y-4 relative py-2">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-950/80 border border-cyan-500/40 text-cyan-300 text-xs font-mono-code font-bold tracking-widest shadow-xl">
+        <span class="animate-pulse">🛰️</span>
+        <span>CLIENT PORTAL // COCKPIT</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight uppercase leading-none">
+        Welcome Back, <span id="callsign-display-title" class="bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-emerald-300 to-teal-200">GUEST PILOT</span>
+      </h1>
+
+      <!-- Callsign Editor Form -->
+      <div class="flex items-center justify-center gap-2 pt-1 max-w-sm mx-auto">
+        <div class="relative w-full">
+          <input type="text" id="callsign-input-field" maxlength="16" value="GUEST PILOT" class="w-full bg-black/80 border border-cyan-500/40 rounded-xl px-4 py-2 text-center text-xs font-mono-code font-bold text-cyan-300 uppercase focus:outline-none focus:border-cyan-400 shadow-inner" />
+          <span class="absolute right-3 top-2.5 text-[10px] font-mono-code text-cyan-300/50">CALLSIGN</span>
+        </div>
+        <button id="save-callsign-btn" class="px-3 py-2 bg-cyan-500/20 border border-cyan-400/50 hover:bg-cyan-500/30 text-cyan-300 rounded-xl text-xs font-mono-code font-bold transition-colors">
+          ✎ Save
+        </button>
+      </div>
+    </section>
+
+    <!-- Stat Chips Grid -->
+    <section class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <a href="#orders" class="stat-cockpit-card block text-left">
+        <div class="text-[10px] font-mono-code text-cyan-300/70 uppercase">Active Orders</div>
+        <div id="stat-active-orders-count" class="text-3xl font-black text-cyan-300 font-mono-code mt-1">0</div>
+        <div class="text-[10px] font-mono-code text-cyan-400/80 mt-1">View Missions ↓</div>
+      </a>
+
+      <a href="vip.html" class="stat-cockpit-card block text-left">
+        <div class="text-[10px] font-mono-code text-emerald-300/70 uppercase">Lifetime PTS</div>
+        <div id="stat-lifetime-pts-count" class="text-3xl font-black text-emerald-400 font-mono-code mt-1">0</div>
+        <div class="text-[10px] font-mono-code text-emerald-400/80 mt-1">VIP Rewards →</div>
+      </a>
+
+      <a href="../index.html#shop" class="stat-cockpit-card block text-left">
+        <div class="text-[10px] font-mono-code text-amber-300/70 uppercase">Collected Variants</div>
+        <div id="stat-collected-variants-count" class="text-3xl font-black text-amber-300 font-mono-code mt-1">0</div>
+        <div class="text-[10px] font-mono-code text-amber-400/80 mt-1">Foil Vault →</div>
+      </a>
+
+      <a href="../index.html#cart" class="stat-cockpit-card block text-left">
+        <div class="text-[10px] font-mono-code text-purple-300/70 uppercase">Cart Items</div>
+        <div id="stat-cart-items-count" class="text-3xl font-black text-purple-300 font-mono-code mt-1">0</div>
+        <div class="text-[10px] font-mono-code text-purple-400/80 mt-1">Checkout Cart →</div>
+      </a>
+    </section>
+
+    <!-- Orders Section -->
+    <section id="orders" class="space-y-6">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-cyan-500/20 pb-4">
+        <div>
+          <div class="text-xs font-mono-code text-cyan-400 font-bold tracking-wider">MISSION CONTROL LOGS</div>
+          <h2 class="text-2xl sm:text-3xl font-black text-white">Your Orders & Missions</h2>
+        </div>
+
+        <button id="advance-demo-status-btn" class="px-4 py-2 rounded-xl bg-cyan-950/80 border border-cyan-500/40 text-cyan-300 font-mono-code text-xs font-bold hover:bg-cyan-900/60 transition-colors flex items-center gap-2">
+          <span>⚡ Advance Demo Status</span>
+        </button>
+      </div>
+
+      <!-- Orders List Container -->
+      <div id="portal-orders-list" class="space-y-6">
+        <!-- Dynamically rendered by portal.js -->
+      </div>
+    </section>
+
+    <!-- Downloads Shelf Section -->
+    <section class="space-y-6">
+      <div class="border-b border-cyan-500/20 pb-4">
+        <div class="text-xs font-mono-code text-emerald-400 font-bold tracking-wider">DELIVERED ASSETS</div>
+        <h2 class="text-2xl sm:text-3xl font-black text-white">Downloads Shelf</h2>
+        <p class="text-xs font-mono-code text-cyan-200/70 mt-1">
+          Instant download packages, press kits, and commercial IP licenses for delivered missions.
+        </p>
+      </div>
+
+      <div id="downloads-shelf-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <!-- Dynamically rendered by portal.js -->
+      </div>
+    </section>
+
+    <!-- Collections & Badges Row -->
+    <section class="space-y-4">
+      <div class="border-b border-cyan-500/20 pb-2">
+        <div class="text-xs font-mono-code text-amber-300 font-bold tracking-wider">VAULT COLLECTIONS & NOTIFICATIONS</div>
+        <h3 class="text-lg font-bold text-white">Collected Badges & Vault Items</h3>
+      </div>
+
+      <div id="collections-chips-row" class="flex flex-wrap items-center gap-3">
+        <!-- Dynamically rendered by portal.js -->
+      </div>
+    </section>
+
+    <!-- Local Notifications Panel -->
+    <section class="space-y-4">
+      <div class="flex items-center justify-between border-b border-cyan-500/20 pb-2">
+        <div class="text-xs font-mono-code text-cyan-300 font-bold tracking-wider">SYSTEM ACTIVITY LOG</div>
+        <button id="clear-notifications-btn" class="text-[10px] font-mono-code text-cyan-300/70 hover:text-cyan-300 border border-cyan-500/30 px-2.5 py-1 rounded-lg">
+          Clear Logs
+        </button>
+      </div>
+
+      <div id="notifications-panel-list" class="space-y-2.5 max-h-64 overflow-y-auto pr-1">
+        <!-- Dynamically rendered by portal.js -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-cyan-500/20 bg-black/60 py-12 text-xs font-mono-code text-cyan-400/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg aura-gradient-nebula flex items-center justify-center text-black font-bold text-sm">
+          🚀
+        </div>
+        <span>AURA ARTISTRY CLIENT PORTAL v1.4.0</span>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <a href="custom-order.html" class="text-cyan-300 hover:text-white">Studio Wizard</a>
+        <a href="portal.html" class="text-cyan-300 hover:text-white">Client Portal</a>
+        <a href="drops.html" class="text-cyan-300 hover:text-white">Drops Vault</a>
+        <a href="stories.html" class="text-cyan-300 hover:text-white">Stories & Reviews</a>
+      </div>
+
+      <div>
+        © 2026 Aura Artistry. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chat Shell Modal -->
+  <div id="chat-modal-shell" class="fixed bottom-6 right-6 z-50 w-80 sm:w-96 aura-glass-floating rounded-2xl border border-cyan-500/40 p-4 hidden shadow-2xl space-y-3">
+    <div class="flex items-center justify-between border-b border-cyan-500/20 pb-2">
+      <div class="flex items-center gap-2">
+        <span class="text-lg">🤖</span>
+        <span class="font-bold text-xs text-white">Aura Pilot — Studio AI</span>
+      </div>
+      <button id="close-chat-btn" class="text-cyan-300 hover:text-white text-xs font-mono-code">✕</button>
+    </div>
+    <div id="chat-msg-body" class="h-60 overflow-y-auto space-y-2 text-xs font-mono-code text-cyan-200 pr-1">
+      <div class="bg-cyan-950/60 p-2.5 rounded-xl border border-cyan-500/30">
+        🤖 Aura Pilot: Welcome to your Client Portal! Need help downloading assets or tracking order status? Ask me anything!
+      </div>
+    </div>
+    <div class="flex gap-2">
+      <input type="text" id="chat-input-text" placeholder="Type a message..." class="flex-1 bg-cyan-950/80 border border-cyan-500/30 rounded-xl px-3 py-1.5 text-xs text-white focus:outline-none focus:border-cyan-400" />
+      <button id="send-chat-msg" class="px-3 py-1.5 bg-cyan-600 hover:bg-cyan-500 text-black rounded-xl text-xs font-bold font-mono-code">Send</button>
+    </div>
+  </div>
+
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>

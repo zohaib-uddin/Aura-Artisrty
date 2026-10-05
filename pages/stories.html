@@ -1,0 +1,325 @@
+<!-- introduced by prompt thirteen -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voices From The Orbit — Testimonials & Case Studies | Aura Artistry</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Aura Artistry Styles -->
+  <link rel="stylesheet" href="../css/components.css">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Sora', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#0b020a] text-white font-sans antialiased selection:bg-pink-500 selection:text-white min-h-screen">
+
+  <!-- Navigation Header -->
+  <header class="fixed top-0 left-0 right-0 z-40 aura-glass border-b border-pink-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="../index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl aura-gradient-nebula flex items-center justify-center font-mono-code font-black text-xl text-black shadow-lg group-hover:scale-105 transition-transform">
+          💖
+        </div>
+        <div>
+          <div class="font-black text-lg tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-pink-300 via-purple-200 to-indigo-300">
+            AURA ARTISTRY
+          </div>
+          <div class="text-[10px] font-mono-code text-pink-400 tracking-widest">TRANSMISSION LOGS</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-6 text-xs font-mono-code font-semibold tracking-wider text-pink-200/80">
+        <a href="../index.html#shop" class="hover:text-pink-300 transition-colors">3D STORE</a>
+        <a href="kits.html" class="hover:text-pink-300 transition-colors">BUNDLE KITS</a>
+        <a href="drops.html" class="hover:text-pink-300 transition-colors">DROPS</a>
+        <a href="stories.html" class="text-pink-400 border-b-2 border-pink-400 pb-1 font-bold">STORIES</a>
+        <a href="portfolio.html" class="hover:text-pink-300 transition-colors">PORTFOLIO</a>
+        <a href="comic-reader.html" class="hover:text-pink-300 transition-colors">COMIC</a>
+        <a href="vip.html" class="hover:text-pink-300 transition-colors">VIP PASS</a>
+        <a href="help.html" class="hover:text-pink-300 transition-colors">HELP KNOWLEDGE BASE</a>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-3">
+        <button id="chat-launcher-btn" class="px-3 py-1.5 bg-pink-950/40 hover:bg-pink-900/60 text-pink-300 border border-pink-500/30 rounded-xl text-xs font-mono-code flex items-center gap-2 transition-colors">
+          <span>🤖</span>
+          <span class="hidden sm:inline">Ask Pilot</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Root -->
+  <main id="stories-root" class="mood-love pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-20">
+    
+    <!-- Hero Section -->
+    <section class="text-center space-y-6 relative py-4">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-pink-950/80 border border-pink-500/40 text-pink-300 text-xs font-mono-code font-bold tracking-widest shadow-xl">
+        <span class="animate-pulse">📡</span>
+        <span>TRANSMISSION LOG // CLIENT LOVE</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight uppercase leading-none">
+        Voices From The <span class="bg-clip-text text-transparent bg-gradient-to-r from-pink-400 via-purple-300 to-indigo-400">Orbit</span>
+      </h1>
+
+      <p class="text-sm sm:text-base font-mono-code text-pink-200/80 max-w-2xl mx-auto leading-relaxed">
+        Real creator transmissions, Discord reviews, and deep-space case studies from VTubers, streamers, and studio partners across the globe.
+      </p>
+
+      <!-- Stat Chips Row -->
+      <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-8 pt-2">
+        <div class="px-5 py-2.5 rounded-2xl aura-glass border border-pink-500/30 flex items-center gap-3">
+          <span class="text-2xl">⭐</span>
+          <div class="text-left">
+            <div class="text-lg font-black text-amber-300 font-mono-code" id="stat-rating">4.9 / 5.0</div>
+            <div class="text-[10px] font-mono-code text-pink-300/70">AVG SATISFACTION</div>
+          </div>
+        </div>
+
+        <div class="px-5 py-2.5 rounded-2xl aura-glass border border-pink-500/30 flex items-center gap-3">
+          <span class="text-2xl">💬</span>
+          <div class="text-left">
+            <div class="text-lg font-black text-pink-300 font-mono-code" id="stat-transmissions">320+</div>
+            <div class="text-[10px] font-mono-code text-pink-300/70">TRANSMISSIONS</div>
+          </div>
+        </div>
+
+        <div class="px-5 py-2.5 rounded-2xl aura-glass border border-pink-500/30 flex items-center gap-3">
+          <span class="text-2xl">👑</span>
+          <div class="text-left">
+            <div class="text-lg font-black text-emerald-400 font-mono-code" id="stat-recommend">98%</div>
+            <div class="text-[10px] font-mono-code text-pink-300/70">RECOMMEND RATE</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Space Case Studies Section -->
+    <section class="space-y-8 pt-4">
+      <div class="flex items-center justify-between border-b border-pink-500/20 pb-4">
+        <div>
+          <div class="text-xs font-mono-code text-pink-400 font-bold tracking-wider uppercase">CASE FILES</div>
+          <h2 class="text-2xl sm:text-3xl font-black text-white">Deep Space Case Studies</h2>
+        </div>
+        <div class="hidden sm:block text-xs font-mono-code text-pink-300/70">
+          Impact data verified on-chain & Twitch analytics
+        </div>
+      </div>
+
+      <div id="case-studies-list" class="space-y-8">
+        <!-- Dynamically rendered by stories.js -->
+      </div>
+    </section>
+
+    <!-- Video Testimonials Row -->
+    <section class="space-y-6 pt-4">
+      <div class="text-center space-y-2">
+        <div class="inline-block px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 font-mono-code font-bold text-xs border border-purple-400/30">
+          CREATOR HIGHLIGHTS
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-black text-white">Interactive Video Transcripts</h2>
+        <p class="text-xs font-mono-code text-pink-200/70 max-w-lg mx-auto">
+          Click any video thumbnail to launch the live typewriter transcript player!
+        </p>
+      </div>
+
+      <div id="video-testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Dynamically rendered by stories.js -->
+      </div>
+    </section>
+
+    <!-- Testimonial Wall Section -->
+    <section class="space-y-8 pt-4">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-pink-500/20 pb-4">
+        <div>
+          <div class="text-xs font-mono-code text-pink-400 font-bold tracking-wider">DISCORD & COMMUNITY LOGS</div>
+          <h2 class="text-2xl sm:text-3xl font-black text-white">Transmission Wall</h2>
+        </div>
+
+        <!-- Filter Pill Tabs -->
+        <div id="platform-filter-pills" class="flex flex-wrap items-center gap-2">
+          <button data-filter="All" class="filter-tab-btn active px-3.5 py-1.5 rounded-full text-xs font-mono-code font-bold bg-pink-500 text-black border border-pink-400 transition-all">All</button>
+          <button data-filter="Discord" class="filter-tab-btn px-3.5 py-1.5 rounded-full text-xs font-mono-code bg-black/60 text-pink-300 border border-pink-500/30 hover:bg-pink-500/20 transition-all">Discord</button>
+          <button data-filter="Reddit" class="filter-tab-btn px-3.5 py-1.5 rounded-full text-xs font-mono-code bg-black/60 text-pink-300 border border-pink-500/30 hover:bg-pink-500/20 transition-all">Reddit</button>
+          <button data-filter="Twitter" class="filter-tab-btn px-3.5 py-1.5 rounded-full text-xs font-mono-code bg-black/60 text-pink-300 border border-pink-500/30 hover:bg-pink-500/20 transition-all">Twitter</button>
+        </div>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div id="testimonial-masonry-container" class="testimonial-masonry">
+        <!-- Dynamically rendered by stories.js -->
+      </div>
+    </section>
+
+    <!-- Visitor Transmission Form -->
+    <section id="leave-transmission-section" class="pt-6">
+      <div class="aura-glass p-8 sm:p-12 rounded-3xl border border-pink-500/40 max-w-3xl mx-auto space-y-8 shadow-2xl">
+        <div class="text-center space-y-2">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-950 text-pink-300 font-mono-code font-bold text-xs border border-pink-500/40">
+            <span>✍️</span>
+            <span>PUBLIC TRANSMISSION PORTAL</span>
+          </div>
+          <h3 class="text-2xl sm:text-3xl font-black text-white">Leave Your Transmission</h3>
+          <p class="text-xs font-mono-code text-pink-200/70">
+            Share your experience with Aura Artistry. Your review will render instantly as a pending transmission on this device!
+          </p>
+        </div>
+
+        <form id="transmission-form" class="space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <!-- Name Input -->
+            <div class="space-y-2">
+              <label for="form-author-name" class="block text-xs font-mono-code text-pink-300 font-bold">Your Creator Name *</label>
+              <input type="text" id="form-author-name" required placeholder="e.g. AstraStreamer" class="w-full bg-black/60 border border-pink-500/30 rounded-2xl px-4 py-3 text-xs text-white placeholder-pink-300/40 focus:outline-none focus:border-pink-400 font-mono-code" />
+            </div>
+
+            <!-- Platform Select -->
+            <div class="space-y-2">
+              <label for="form-platform-select" class="block text-xs font-mono-code text-pink-300 font-bold">Community Platform *</label>
+              <select id="form-platform-select" class="w-full bg-black/60 border border-pink-500/30 rounded-2xl px-4 py-3 text-xs text-white focus:outline-none focus:border-pink-400 font-mono-code">
+                <option value="Discord">Discord Server</option>
+                <option value="Reddit">Reddit Community</option>
+                <option value="Twitter">Twitter / X</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Interactive Star Rating Radio Group -->
+          <div class="space-y-2">
+            <label class="block text-xs font-mono-code text-pink-300 font-bold">Your Rating *</label>
+            <div id="star-rating-radiogroup" role="radiogroup" aria-label="Rating from 1 to 5 stars" class="flex items-center gap-2 pt-1">
+              <button type="button" role="radio" aria-checked="false" aria-label="1 star" data-star="1" class="star-btn text-2xl text-zinc-600 hover:scale-125 transition-transform">★</button>
+              <button type="button" role="radio" aria-checked="false" aria-label="2 stars" data-star="2" class="star-btn text-2xl text-zinc-600 hover:scale-125 transition-transform">★</button>
+              <button type="button" role="radio" aria-checked="false" aria-label="3 stars" data-star="3" class="star-btn text-2xl text-zinc-600 hover:scale-125 transition-transform">★</button>
+              <button type="button" role="radio" aria-checked="false" aria-label="4 stars" data-star="4" class="star-btn text-2xl text-zinc-600 hover:scale-125 transition-transform">★</button>
+              <button type="button" role="radio" aria-checked="true" aria-label="5 stars" data-star="5" class="star-btn text-2xl text-amber-400 hover:scale-125 transition-transform">★</button>
+            </div>
+            <input type="hidden" id="form-rating-val" value="5" />
+          </div>
+
+          <!-- Message Input -->
+          <div class="space-y-2">
+            <label for="form-message-text" class="block text-xs font-mono-code text-pink-300 font-bold">Transmission Message *</label>
+            <textarea id="form-message-text" required rows="4" placeholder="Tell the galaxy about your custom 3D asset or commission experience..." class="w-full bg-black/60 border border-pink-500/30 rounded-2xl p-4 text-xs text-white placeholder-pink-300/40 focus:outline-none focus:border-pink-400 font-mono-code leading-relaxed"></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="w-full py-4 rounded-2xl bg-gradient-to-r from-pink-500 via-purple-600 to-indigo-600 hover:brightness-110 text-white font-mono-code font-black text-xs tracking-wider shadow-xl transition-all flex items-center justify-center gap-2">
+            <span>📡 SEND TRANSMISSION</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Quick View Case Study Modal -->
+  <div id="case-modal-overlay" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
+    <div id="case-modal-content" class="aura-glass-floating p-6 sm:p-10 rounded-3xl border border-pink-500/40 max-w-3xl w-full max-h-[85vh] overflow-y-auto space-y-6 shadow-2xl relative">
+      <button id="close-case-modal-btn" class="absolute top-6 right-6 text-pink-300 hover:text-white text-base font-mono-code font-bold">✕ CLOSE</button>
+      <div id="case-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Typewriter Transcript Modal -->
+  <div id="transcript-modal-overlay" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="aura-glass-floating p-6 sm:p-8 rounded-3xl border border-purple-500/40 max-w-2xl w-full space-y-6 shadow-2xl relative">
+      <button id="close-transcript-modal-btn" class="absolute top-6 right-6 text-pink-300 hover:text-white text-xs font-mono-code font-bold">✕ CLOSE</button>
+      
+      <div class="flex items-center gap-3 border-b border-pink-500/20 pb-4">
+        <span class="text-2xl">📹</span>
+        <div>
+          <h3 id="transcript-title" class="font-bold text-white text-base">Video Transmission Transcript</h3>
+          <div id="transcript-author" class="text-xs font-mono-code text-pink-300/80">Verified Client</div>
+        </div>
+      </div>
+
+      <!-- Typewriter Output Box -->
+      <div class="p-5 rounded-2xl bg-black/80 border border-purple-500/30 h-48 overflow-y-auto font-mono-code text-xs text-pink-200 leading-relaxed space-y-2">
+        <p id="transcript-text-output" class="whitespace-pre-wrap"></p>
+      </div>
+
+      <!-- Modal Controls -->
+      <div class="flex items-center justify-between pt-2">
+        <button id="skip-transcript-btn" class="px-4 py-2 rounded-xl bg-pink-950/60 border border-pink-500/30 text-pink-300 hover:text-white font-mono-code text-xs font-bold transition-colors">
+          ⚡ Skip Animation
+        </button>
+
+        <button id="copy-transcript-btn" class="px-4 py-2 rounded-xl bg-purple-600/80 hover:bg-purple-500 text-white font-mono-code text-xs font-bold transition-colors flex items-center gap-2">
+          📋 Copy Transcript
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-pink-500/20 bg-black/60 py-12 text-xs font-mono-code text-pink-400/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg aura-gradient-nebula flex items-center justify-center text-black font-bold text-sm">
+          💖
+        </div>
+        <span>AURA ARTISTRY STORIES ENGINE v1.3.0</span>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <a href="drops.html" class="text-pink-300 hover:text-white">Drops Vault</a>
+        <a href="stories.html" class="text-pink-300 hover:text-white">Stories & Reviews</a>
+        <a href="portfolio.html" class="text-pink-300 hover:text-white">Portfolio Vault</a>
+        <a href="vip.html" class="text-pink-300 hover:text-white">VIP Pass</a>
+      </div>
+
+      <div>
+        © 2026 Aura Artistry. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chat Shell Modal -->
+  <div id="chat-modal-shell" class="fixed bottom-6 right-6 z-50 w-80 sm:w-96 aura-glass-floating rounded-2xl border border-pink-500/40 p-4 hidden shadow-2xl space-y-3">
+    <div class="flex items-center justify-between border-b border-pink-500/20 pb-2">
+      <div class="flex items-center gap-2">
+        <span class="text-lg">🤖</span>
+        <span class="font-bold text-xs text-white">Aura Pilot — Studio AI</span>
+      </div>
+      <button id="close-chat-btn" class="text-pink-300 hover:text-white text-xs font-mono-code">✕</button>
+    </div>
+    <div id="chat-msg-body" class="h-60 overflow-y-auto space-y-2 text-xs font-mono-code text-pink-200 pr-1">
+      <div class="bg-pink-950/60 p-2.5 rounded-xl border border-pink-500/30">
+        🤖 Aura Pilot: Welcome to Stories! Need help leaving a review or exploring custom case studies? Ask me anything!
+      </div>
+    </div>
+    <div class="flex gap-2">
+      <input type="text" id="chat-input-text" placeholder="Type a message..." class="flex-1 bg-pink-950/80 border border-pink-500/30 rounded-xl px-3 py-1.5 text-xs text-white focus:outline-none focus:border-pink-400" />
+      <button id="send-chat-msg" class="px-3 py-1.5 bg-pink-600 hover:bg-pink-500 text-white rounded-xl text-xs font-bold font-mono-code">Send</button>
+    </div>
+  </div>
+
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>

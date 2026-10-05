@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Royalty-Free 3D Store | Aura Artistry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/shop.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+      body { font-family: 'Space Grotesk', sans-serif; }
+      .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+    </style>
+  </head>
+  <body class="bg-[#050008] text-white min-h-screen relative overflow-x-hidden">
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-40 aura-glass border-b border-white/10 px-6 py-4 flex items-center justify-between">
+      <a href="../index.html" class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-xl aura-gradient-nebula flex items-center justify-center font-bold text-white shadow-lg">A</div>
+        <span class="font-extrabold text-lg text-white tracking-tight">AURA <span class="text-amber-400 font-mono-code text-xs">SHOP</span></span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 font-mono-code text-xs">
+        <a href="../index.html" class="text-gray-300 hover:text-white">Home</a>
+        <a href="shop.html" class="text-amber-400 font-bold border-b-2 border-amber-400 pb-1">3D Store</a>
+        <a href="kits.html" class="text-gray-300 hover:text-white">Bundle Builder</a>
+      </nav>
+
+      <div class="flex items-center gap-3 font-mono-code text-xs">
+        <div class="loyalty-points-pill bg-amber-500/10 border border-amber-500/30 text-amber-300 px-3 py-1.5 rounded-full font-bold">
+          300 PTS
+        </div>
+        <a href="kits.html" class="px-4 py-2 rounded-xl aura-btn-primary font-bold text-white shadow-lg">
+          3D Kit Builder
+        </a>
+      </div>
+    </header>
+
+    <!-- Shop Hero -->
+    <section class="py-20 px-6 max-w-7xl mx-auto text-center relative">
+      <div class="absolute inset-0 bg-amber-500/10 blur-[150px] rounded-full pointer-events-none"></div>
+      
+      <span class="inline-block font-mono-code text-xs text-amber-400 font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 mb-4">
+        DIGITAL 3D ASSET MARKETPLACE
+      </span>
+      <h1 class="text-5xl md:text-6xl font-extrabold text-white mb-4 tracking-tight">
+        Royalty-Free <span class="bg-gradient-to-r from-purple-400 via-pink-400 to-amber-400 bg-clip-text text-transparent">3D Store</span>
+      </h1>
+      <p class="text-gray-300 text-sm md:text-base max-w-2xl mx-auto font-mono-code">
+        Instant digital downloads for creators, streamers, and motion designers. 100% commercial usage rights included.
+      </p>
+    </section>
+
+    <!-- Toolbar: Search, Filters, Sort -->
+    <section class="max-w-7xl mx-auto px-6 mb-10 space-y-6">
+      <div class="flex flex-col md:flex-row gap-4 items-center justify-between aura-glass p-4 rounded-2xl border border-white/10">
+        <!-- Search -->
+        <input 
+          type="text" 
+          id="shop-search" 
+          placeholder="search 3D avatars, overlays..." 
+          class="w-full md:w-80 bg-black/50 border border-white/10 rounded-xl px-4 py-2.5 text-xs font-mono-code text-white focus:outline-none focus:border-amber-400"
+        />
+
+        <!-- Sort Select -->
+        <select id="shop-sort" class="bg-black/50 border border-white/10 rounded-xl px-4 py-2.5 text-xs font-mono-code text-amber-300 focus:outline-none">
+          <option value="Featured">Featured First</option>
+          <option value="Price Low-High">Price: Low to High</option>
+          <option value="Price High-Low">Price: High to Low</option>
+          <option value="Top Rated">Top Rated</option>
+        </select>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none font-mono-code text-xs">
+        <button class="category-tab-btn active px-4 py-2 rounded-xl border border-white/10 text-white font-bold" data-category="All Assets">All Assets</button>
+        <button class="category-tab-btn px-4 py-2 rounded-xl border border-white/10 text-gray-400 hover:text-white" data-category="3D PFPs & Avatars">3D PFPs & Avatars</button>
+        <button class="category-tab-btn px-4 py-2 rounded-xl border border-white/10 text-gray-400 hover:text-white" data-category="Stream Overlays">Stream Overlays</button>
+        <button class="category-tab-btn px-4 py-2 rounded-xl border border-white/10 text-gray-400 hover:text-white" data-category="VTuber Rigs">VTuber Rigs</button>
+        <button class="category-tab-btn px-4 py-2 rounded-xl border border-white/10 text-gray-400 hover:text-white" data-category="Motion Graphics">Motion Graphics</button>
+        <button class="category-tab-btn px-4 py-2 rounded-xl border border-white/10 text-gray-400 hover:text-white" data-category="Brand Kits">Brand Kits</button>
+      </div>
+    </section>
+
+    <!-- Product Grid -->
+    <main class="max-w-7xl mx-auto px-6 mb-20">
+      <div id="product-grid-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Injected by shop.js -->
+      </div>
+    </main>
+
+    <!-- Compare Tray Floating -->
+    <div id="compare-tray" class="fixed bottom-6 right-6 z-40 aura-glass-floating p-4 rounded-2xl border border-amber-400/50 hidden items-center gap-4 shadow-2xl">
+      <!-- Injected by shop.js -->
+    </div>
+
+    <!-- Recently Viewed Strip -->
+    <section id="recently-viewed-strip" class="max-w-7xl mx-auto px-6 mb-20 hidden">
+      <!-- Injected by shop.js -->
+    </section>
+
+    <!-- Scripts -->
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

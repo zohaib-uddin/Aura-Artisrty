@@ -1,0 +1,144 @@
+/* introduced by prompt thirteen */
+/* Aura Artistry — Time-Gated Drops & Countdown Engine Styles */
+
+/* Mood Urge Background Effect */
+.mood-urge {
+  background-color: #0d0305;
+  background-image: 
+    radial-gradient(circle at 20% 20%, rgba(249, 115, 22, 0.15), transparent 45%),
+    radial-gradient(circle at 80% 80%, rgba(168, 85, 247, 0.12), transparent 40%),
+    repeating-linear-gradient(45deg, rgba(249, 115, 22, 0.03) 0px, rgba(249, 115, 22, 0.03) 2px, transparent 2px, transparent 12px);
+  position: relative;
+}
+
+/* Floating Tick & Lightning Glyphs */
+.mood-urge::before {
+  content: "⏱ ⚡ ⏱ ⚡ ⏱ ⚡";
+  position: absolute;
+  top: 5%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  opacity: 0.04;
+  font-size: 3rem;
+  letter-spacing: 5rem;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* Monospace Countdown Tile */
+.countdown-tile {
+  background: rgba(15, 6, 12, 0.85);
+  border: 1px solid rgba(249, 115, 22, 0.35);
+  box-shadow: inset 0 0 15px rgba(249, 115, 22, 0.1), 0 8px 24px rgba(0, 0, 0, 0.6);
+  border-radius: 1rem;
+  padding: 0.75rem 1rem;
+  min-width: 4rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.countdown-tile-digit {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 800;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: #fb923c;
+  display: inline-block;
+  transition: transform 0.2s ease-in-out, opacity 0.2s ease-in-out;
+}
+
+.digit-flip {
+  transform: rotateX(360deg) scale(1.1);
+  color: #f43f5e;
+}
+
+/* Colon Blink */
+.colon-blink {
+  animation: colonBlink 1s infinite;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #f97316;
+}
+
+@keyframes colonBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.2; }
+}
+
+/* Urgent Pulse Ring for Final Seconds */
+.urgent-pulse-ring {
+  animation: urgentPulse 1s infinite alternate;
+}
+
+@keyframes urgentPulse {
+  0% { box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.7); }
+  100% { box-shadow: 0 0 0 12px rgba(244, 63, 94, 0); }
+}
+
+/* Stock Bar Component */
+.stock-bar-container {
+  height: 0.85rem;
+  width: 100%;
+  background: rgba(20, 10, 25, 0.8);
+  border: 1px solid rgba(249, 115, 22, 0.3);
+  border-radius: 9999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.stock-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #8b5cf6 0%, #f97316 60%, #f43f5e 100%);
+  border-radius: 9999px;
+  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+/* Comet Effect at Fill Edge */
+.stock-bar-fill::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 12px;
+  background: #ffffff;
+  border-radius: 9999px;
+  box-shadow: 0 0 10px #ffffff, 0 0 20px #f97316;
+  animation: cometGlow 1.5s infinite alternate;
+}
+
+@keyframes cometGlow {
+  0% { opacity: 0.6; transform: scaleY(0.8); }
+  100% { opacity: 1; transform: scaleY(1.2); }
+}
+
+/* Waitlist Ribbon & Grayscale Past Drop */
+.past-drop-card {
+  filter: grayscale(0.5);
+  transition: all 0.3s ease;
+}
+
+.past-drop-card:hover {
+  filter: grayscale(0);
+}
+
+.sold-out-ribbon {
+  background: linear-gradient(135deg, #ef4444, #991b1b);
+  color: #ffffff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 0.25rem 2rem;
+  position: absolute;
+  top: 1rem;
+  right: -2rem;
+  transform: rotate(45deg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  letter-spacing: 0.1em;
+}

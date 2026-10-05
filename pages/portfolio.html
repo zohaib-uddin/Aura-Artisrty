@@ -1,0 +1,315 @@
+<!-- introduced by prompt twelve -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master Portfolio Showcase Vault — Aura Artistry</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Aura Artistry Styles -->
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/gallery.css">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Sora', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#06030c] text-white font-sans antialiased selection:bg-purple-500 selection:text-white min-h-screen">
+
+  <!-- Header Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-40 aura-glass border-b border-purple-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="../index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl aura-gradient-nebula flex items-center justify-center font-mono-code font-black text-xl text-white shadow-lg group-hover:scale-105 transition-transform">
+          ⚡
+        </div>
+        <div>
+          <div class="font-black text-lg tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-white via-purple-200 to-purple-400">
+            AURA ARTISTRY
+          </div>
+          <div class="text-[10px] font-mono-code text-purple-400 tracking-widest">3D STUDIO VAULT</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-6 text-xs font-mono-code font-semibold tracking-wider text-purple-200">
+        <a href="../index.html#shop" class="hover:text-amber-400 transition-colors">3D STORE</a>
+        <a href="kits.html" class="hover:text-amber-400 transition-colors">BUNDLE KITS</a>
+        <a href="vip.html" class="hover:text-amber-400 transition-colors">VIP PASS</a>
+        <a href="portfolio.html" class="text-amber-400 border-b-2 border-amber-400 pb-1 font-bold">PORTFOLIO</a>
+        <a href="comic-reader.html" class="hover:text-amber-400 transition-colors">COMIC</a>
+        <a href="help.html" class="hover:text-amber-400 transition-colors">HELP CENTER</a>
+        <a href="affiliates.html" class="hover:text-amber-400 transition-colors">AFFILIATES</a>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-3">
+        <button id="chat-launcher-btn" class="px-3 py-1.5 bg-purple-900/40 hover:bg-purple-800/60 text-purple-300 border border-purple-500/30 rounded-xl text-xs font-mono-code flex items-center gap-2 transition-colors">
+          <span>🤖</span>
+          <span class="hidden sm:inline">Ask Pilot</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Root -->
+  <main id="portfolio-gallery-root" class="mood-vault pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-16">
+    
+    <!-- Hero Section -->
+    <section class="text-center space-y-6 relative py-6">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-950/80 border border-purple-500/40 text-purple-300 text-xs font-mono-code font-bold tracking-widest shadow-xl">
+        <span class="animate-pulse text-amber-400">✨</span>
+        <span>THE VAULT // ALL WORKS</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight uppercase leading-none">
+        Portfolio <span class="bg-clip-text text-transparent aura-gradient-nebula">Showcase</span>
+      </h1>
+
+      <p class="text-sm sm:text-base font-mono-code text-purple-300/80 max-w-2xl mx-auto leading-relaxed">
+        Every piece we have launched across sixteen disciplines, one vault. Filter, inspect, upvote, and commission similar custom works.
+      </p>
+
+      <!-- Stat Chips -->
+      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+        <div class="px-4 py-2 rounded-xl bg-purple-950/60 border border-purple-500/30 font-mono-code text-xs font-bold text-amber-300 shadow-lg">
+          🔥 <span id="stat-works-count">0 Works</span>
+        </div>
+        <div class="px-4 py-2 rounded-xl bg-purple-950/60 border border-purple-500/30 font-mono-code text-xs font-bold text-cyan-300 shadow-lg">
+          🎨 <span id="stat-disciplines-count">0 Disciplines</span>
+        </div>
+        <div class="px-4 py-2 rounded-xl bg-purple-950/60 border border-purple-500/30 font-mono-code text-xs font-bold text-pink-300 shadow-lg">
+          ⭐ <span id="stat-rating-count">4.9 ⭐</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Spotlight Wall -->
+    <section class="space-y-6">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-purple-500/20 pb-4">
+        <div>
+          <div class="text-xs font-mono-code text-amber-400 font-bold tracking-wider">FEATURED // TOP 5</div>
+          <h2 class="text-2xl font-black text-white">3D Spotlight Wall</h2>
+        </div>
+        <div class="flex items-center gap-3">
+          <span id="spotlight-counter" class="text-xs font-mono-code text-purple-300 bg-purple-950/80 px-3 py-1 rounded-lg border border-purple-500/30">1 / 5 SPOTLIGHT</span>
+          <div class="flex gap-1.5">
+            <button id="spotlight-prev-btn" class="p-2 bg-purple-900/50 hover:bg-purple-800 text-purple-200 border border-purple-500/30 rounded-xl transition-colors">←</button>
+            <button id="spotlight-next-btn" class="p-2 bg-purple-900/50 hover:bg-purple-800 text-purple-200 border border-purple-500/30 rounded-xl transition-colors">→</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Spotlight Carousel Stage -->
+      <div class="spotlight-3d-stage relative h-80 sm:h-96 w-full max-w-4xl mx-auto flex items-center justify-center">
+        <div id="spotlight-carousel-container" class="relative w-full max-w-lg h-72 sm:h-80">
+          <!-- Dynamically populated by gallery.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Hall of Fame Leaderboard -->
+    <section class="space-y-6">
+      <div class="text-center space-y-2">
+        <div class="inline-block px-3 py-1 rounded-full bg-amber-500/10 text-amber-300 font-mono-code font-bold text-xs border border-amber-400/30">MOST LOVED</div>
+        <h2 class="text-2xl sm:text-3xl font-black text-white">Hall Of Fame</h2>
+      </div>
+
+      <div id="hall-of-fame-podium" class="podium-container max-w-3xl mx-auto pt-6">
+        <!-- Dynamically rendered by gallery.js -->
+      </div>
+    </section>
+
+    <!-- Filter & Toolbar Section -->
+    <section class="space-y-6 pt-6">
+      <div class="aura-glass-floating p-6 rounded-3xl border border-purple-500/30 space-y-6 shadow-2xl">
+        
+        <!-- Search & Sort Row -->
+        <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+          
+          <!-- Search Input -->
+          <div class="relative w-full md:w-96">
+            <input type="text" id="vault-search-input" placeholder="Search works, tags, or categories..." class="w-full bg-purple-950/60 border border-purple-500/30 rounded-xl px-4 py-2.5 pl-10 text-xs font-mono-code text-white placeholder-purple-400/60 focus:outline-none focus:border-amber-400 transition-colors" />
+            <span class="absolute left-3.5 top-3 text-purple-400 text-xs">🔍</span>
+          </div>
+
+          <!-- Filters & View Mode -->
+          <div class="flex flex-wrap items-center gap-3 w-full md:w-auto justify-end">
+            <!-- Rarity Select -->
+            <select id="vault-rarity-select" class="bg-purple-950/80 border border-purple-500/30 rounded-xl px-3 py-2 text-xs font-mono-code text-purple-200 focus:outline-none focus:border-amber-400">
+              <option value="All">All Rarities</option>
+              <option value="Rare">Rare</option>
+              <option value="Epic">Epic</option>
+              <option value="Legendary">Legendary</option>
+            </select>
+
+            <!-- Sort Select -->
+            <select id="vault-sort-select" class="bg-purple-950/80 border border-purple-500/30 rounded-xl px-3 py-2 text-xs font-mono-code text-purple-200 focus:outline-none focus:border-amber-400">
+              <option value="Newest">Newest First</option>
+              <option value="Most Voted">Most Voted</option>
+              <option value="Price High-Low">Highest Rating</option>
+            </select>
+
+            <!-- View Toggle Buttons -->
+            <div class="flex items-center bg-purple-950/80 border border-purple-500/30 rounded-xl p-1 gap-1">
+              <button id="view-mode-grid-btn" class="px-3 py-1 rounded-lg text-xs font-mono-code font-bold transition-colors">Grid</button>
+              <button id="view-mode-masonry-btn" class="px-3 py-1 rounded-lg text-xs font-mono-code font-bold transition-colors">Masonry</button>
+            </div>
+
+            <!-- Live Count Chip -->
+            <span id="vault-live-count" class="px-3 py-2 rounded-xl bg-purple-900/40 border border-purple-500/30 text-xs font-mono-code font-bold text-amber-300">
+              36 WORKS LOADED
+            </span>
+          </div>
+
+        </div>
+
+        <!-- Scrollable Category Pill Radiogroup -->
+        <div class="overflow-x-auto scrollbar-none pb-1">
+          <div class="flex items-center gap-2 min-w-max">
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="All" checked class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">All</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="PFP" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">PFP</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Overlays" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Overlays</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Emotes" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Emotes</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Banners" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Banners</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Logos" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Logos</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Mascots" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Mascots</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Furry" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Furry</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Tattoo" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Tattoo</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Clothing" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Clothing</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="NFT" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">NFT</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Web" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Web</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="App UI" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">App UI</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Comics" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Comics</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Books" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Books</span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="vault-category" value="Game Art" class="peer sr-only" />
+              <span class="px-3.5 py-1.5 rounded-xl text-xs font-mono-code font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 peer-checked:bg-purple-600 peer-checked:text-white peer-checked:border-purple-400 transition-all block">Game Art</span>
+            </label>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Master Portfolio Grid -->
+    <section>
+      <div id="vault-master-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 w-full">
+        <!-- Dynamically rendered by gallery.js -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-purple-500/20 bg-black/60 py-12 text-xs font-mono-code text-purple-400/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg aura-gradient-nebula flex items-center justify-center text-white font-bold text-sm">
+          ⚡
+        </div>
+        <span>AURA ARTISTRY STUDIO VAULT v1.2.0</span>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <a href="portfolio.html" class="text-purple-300 hover:text-white">Portfolio Vault</a>
+        <a href="comic-reader.html" class="text-purple-300 hover:text-white">Motion Comic</a>
+        <a href="vip.html" class="text-purple-300 hover:text-white">VIP Pass</a>
+        <a href="help.html" class="text-purple-300 hover:text-white">Help KB</a>
+      </div>
+
+      <div>
+        © 2026 Aura Artistry. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chat Shell Modal -->
+  <div id="chat-modal-shell" class="fixed bottom-6 right-6 z-50 w-80 sm:w-96 aura-glass-floating rounded-2xl border border-purple-500/40 p-4 hidden shadow-2xl space-y-3">
+    <div class="flex items-center justify-between border-b border-purple-500/20 pb-2">
+      <div class="flex items-center gap-2">
+        <span class="text-lg">🤖</span>
+        <span class="font-bold text-xs text-white">Aura Pilot — Studio AI</span>
+      </div>
+      <button id="close-chat-btn" class="text-purple-300 hover:text-white text-xs font-mono-code">✕</button>
+    </div>
+    <div id="chat-msg-body" class="h-60 overflow-y-auto space-y-2 text-xs font-mono-code text-purple-200 pr-1">
+      <div class="bg-purple-950/60 p-2.5 rounded-xl border border-purple-500/30">
+        🤖 Aura Pilot: Welcome to the Portfolio Showcase Vault! Ask me anything about our 3D works, categories, or motion comic.
+      </div>
+    </div>
+    <div class="flex gap-2">
+      <input type="text" id="chat-input-text" placeholder="Type a message..." class="flex-1 bg-purple-950/80 border border-purple-500/30 rounded-xl px-3 py-1.5 text-xs text-white focus:outline-none focus:border-amber-400" />
+      <button id="send-chat-msg" class="px-3 py-1.5 bg-purple-600 hover:bg-purple-500 text-white rounded-xl text-xs font-bold font-mono-code">Send</button>
+    </div>
+  </div>
+
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>

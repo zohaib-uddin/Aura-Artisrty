@@ -1,0 +1,6 @@
+{
+  "name": "Aura Artistry Studio",
+  "description": "3D cinematic studio portfolio with interactive astronomical WebGL background, manifesto about view, real-time shader laboratory, and creator asset showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

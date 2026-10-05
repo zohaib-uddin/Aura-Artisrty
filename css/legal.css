@@ -1,0 +1,112 @@
+/* introduced by prompt fifteen */
+/* Aura Artistry — Legal Pages & Transparent Orbit Styles */
+
+.legal-prose {
+  max-width: 70ch;
+  line-height: 1.7;
+}
+
+.legal-card {
+  background: rgba(10, 5, 18, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(6, 182, 212, 0.2);
+  border-left: 3px solid #06b6d4;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+  scroll-margin-top: 100px;
+}
+
+.legal-card:hover {
+  border-color: rgba(6, 182, 212, 0.4);
+  box-shadow: 0 10px 40px rgba(6, 182, 212, 0.15);
+}
+
+.legal-card-gold {
+  border-left-color: #f59e0b;
+}
+
+.legal-card-gold:hover {
+  border-color: rgba(245, 158, 11, 0.4);
+  box-shadow: 0 10px 40px rgba(245, 158, 11, 0.15);
+}
+
+.legal-num-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  color: #06b6d4;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+}
+
+.legal-num-badge-gold {
+  color: #f59e0b;
+}
+
+.legal-tldr-pill {
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  color: #fbbf24;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  padding: 0.625rem 1.25rem;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.15);
+}
+
+.legal-toc-chip {
+  display: block;
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.625rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #9ca3af;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.2s ease;
+}
+
+.legal-toc-chip:hover {
+  color: #22d3ee;
+  background: rgba(6, 182, 212, 0.1);
+  border-color: rgba(6, 182, 212, 0.3);
+}
+
+/* Print Stylesheet for Pristine Paper Printing */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  header, footer, #chat-launcher-btn, .aura-rocket-btn, #drop-teaser-banner, .no-print, nav, #command-palette-shell {
+    display: none !important;
+  }
+
+  .legal-card {
+    background: none !important;
+    border: 1px solid #333333 !important;
+    border-left: 4px solid #000000 !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
+
+  .legal-tldr-pill {
+    background: #fdf6e3 !important;
+    color: #000000 !important;
+    border: 1px solid #b58900 !important;
+  }
+
+  a {
+    color: #000000 !important;
+    text-decoration: underline !important;
+  }
+}

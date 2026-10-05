@@ -1,0 +1,94 @@
+/* introduced by prompt fifteen */
+/* Command Palette Component Styles */
+
+#command-palette-shell {
+  transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.palette-overlay {
+  background: rgba(3, 0, 7, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.palette-dialog {
+  background: rgba(14, 8, 26, 0.95);
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8), 0 0 30px rgba(168, 85, 247, 0.25);
+  border-radius: 1.25rem;
+  overflow: hidden;
+}
+
+.palette-input-wrapper {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.palette-input {
+  background: transparent;
+  color: #fff;
+  outline: none;
+}
+
+.palette-input::placeholder {
+  color: rgba(156, 163, 175, 0.7);
+}
+
+.palette-row {
+  height: 2.75rem; /* 44px */
+  padding: 0 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 0.75rem;
+  transition: all 0.15s ease;
+  cursor: pointer;
+  border-left: 3px solid transparent;
+}
+
+.palette-row:hover,
+.palette-row.is-selected {
+  background: rgba(168, 85, 247, 0.15);
+  border-left-color: #06b6d4;
+  box-shadow: inset 0 0 12px rgba(6, 182, 212, 0.15);
+}
+
+.palette-row.is-selected .palette-title {
+  color: #22d3ee;
+}
+
+.palette-chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.375rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #9ca3af;
+  text-transform: uppercase;
+}
+
+.palette-row.is-selected .palette-chip {
+  background: rgba(6, 182, 212, 0.2);
+  border-color: rgba(6, 182, 212, 0.4);
+  color: #67e8f9;
+}
+
+.recent-chip {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #d1d5db;
+  font-size: 0.75rem;
+  border-radius: 9999px;
+  padding: 0.25rem 0.75rem;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.recent-chip:hover {
+  background: rgba(168, 85, 247, 0.2);
+  border-color: rgba(168, 85, 247, 0.4);
+  color: #fff;
+}

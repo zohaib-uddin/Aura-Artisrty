@@ -1,0 +1,232 @@
+<!-- introduced by prompt fifteen -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Aura Artistry Studio</title>
+  <meta name="description" content="Transparent Orbit Privacy Policy for Aura Artistry. Complete clarity on client local storage, cookies, zero tracking, and device controls." />
+  <meta name="theme-color" content="#050008" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Sora:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CDN & Stylesheets -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/legal.css" />
+  <link rel="stylesheet" href="../css/palette.css" />
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+    .font-sora { font-family: 'Sora', sans-serif; }
+    
+    .mood-calm {
+      background-color: #040108;
+      background-image: 
+        radial-gradient(circle at 20% 20%, rgba(6, 182, 212, 0.12), transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(59, 130, 246, 0.12), transparent 50%),
+        radial-gradient(rgba(6, 182, 212, 0.05) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 28px 28px;
+    }
+  </style>
+</head>
+<body class="bg-[#040108] text-white selection:bg-cyan-500/30 selection:text-cyan-200 overflow-x-hidden min-h-screen mood-calm">
+
+  <!-- Header Navigation Bar -->
+  <header class="sticky top-0 z-40 aura-glass border-b border-cyan-500/20 px-4 lg:px-8 py-3.5">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="../index.html" class="flex items-center gap-2.5 text-white hover:opacity-90 transition-opacity">
+        <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-cyan-400 via-blue-600 to-purple-500 p-0.5 shadow-[0_0_15px_rgba(6,182,212,0.4)]">
+          <div class="w-full h-full bg-[#040108] rounded-[10px] flex items-center justify-center text-cyan-300 font-bold text-xs">
+            ✨
+          </div>
+        </div>
+        <span class="font-sora text-sm font-extrabold tracking-wide">AURA ARTISTRY</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-xs font-mono-code font-bold">
+        <a href="../index.html" class="text-gray-300 hover:text-white transition-colors">HOME</a>
+        <a href="shop.html" class="text-gray-300 hover:text-amber-300 transition-colors">3D STORE</a>
+        <a href="custom-order.html" class="text-cyan-400 hover:text-cyan-300 transition-colors">STUDIO WIZARD</a>
+        <a href="portal.html" class="text-emerald-400 hover:text-emerald-300 transition-colors">PORTAL</a>
+        <a href="privacy.html" class="text-cyan-300 border-b border-cyan-400 pb-0.5">PRIVACY</a>
+        <a href="terms.html" class="text-gray-300 hover:text-amber-300 transition-colors">TERMS</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button id="nav-search-btn" class="px-3.5 py-1.5 rounded-xl aura-glass text-xs font-mono-code text-cyan-300 border border-cyan-500/30 hover:border-cyan-400 transition-all flex items-center gap-2">
+          <span>🔍</span>
+          <span class="hidden sm:inline">SEARCH</span>
+          <kbd class="hidden md:inline-block px-1.5 py-0.5 text-[10px] bg-white/10 rounded text-gray-400">⌘K</kbd>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Legal Container -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
+
+    <!-- Privacy Header & TL;DR Banner -->
+    <section class="space-y-6 text-center max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-mono-code font-bold tracking-widest uppercase">
+        🛡️ LEGAL // TRANSPARENT ORBIT
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl font-sora font-extrabold text-white tracking-tight leading-tight">
+        Privacy <span class="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent">Policy</span>
+      </h1>
+
+      <div class="flex items-center justify-center gap-3 text-xs font-mono-code text-gray-400">
+        <span>LAST UPDATED: AUGUST 2026</span>
+        <span>•</span>
+        <span class="text-cyan-400 font-bold">CLIENT-ONLY PERSISTENCE</span>
+      </div>
+
+      <!-- TL;DR Gold Pill -->
+      <div class="pt-2">
+        <div class="legal-tldr-pill">
+          <span>⚡</span>
+          <span>TL;DR: Your preferences and data stay in your device browser localStorage only. Nothing leaves your browser.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Grid: Left Sticky TOC + Right Legal Cards -->
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+
+      <!-- Left Column: Sticky Table of Contents -->
+      <aside class="lg:col-span-1">
+        <div class="sticky top-24 aura-glass p-5 rounded-2xl border border-cyan-500/30 space-y-3">
+          <div class="text-xs font-mono-code font-bold text-cyan-400 uppercase tracking-wider">
+            TABLE OF CONTENTS
+          </div>
+          <nav class="space-y-1.5">
+            <a href="#section-1" class="legal-toc-chip">01. What We Store</a>
+            <a href="#section-2" class="legal-toc-chip">02. What We Never Collect</a>
+            <a href="#section-3" class="legal-toc-chip">03. Cookies & Local Data</a>
+            <a href="#section-4" class="legal-toc-chip">04. Third-Party Services</a>
+            <a href="#section-5" class="legal-toc-chip">05. Your Controls</a>
+            <a href="#section-6" class="legal-toc-chip">06. Contact Studio</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Right Column: Legal Section Cards (~70ch line length) -->
+      <div class="lg:col-span-3 space-y-8 legal-prose">
+
+        <!-- 01. WHAT WE STORE -->
+        <section id="section-1" class="legal-card space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="legal-num-badge">01. WHAT WE STORE</span>
+            <span class="text-xs font-mono-code text-cyan-400 bg-cyan-950/40 px-2.5 py-1 rounded-full border border-cyan-500/30">CLIENT-SIDE LOCALSTORAGE</span>
+          </div>
+          <h2 class="text-xl font-sora font-extrabold text-white">Browser Local Storage</h2>
+          <p class="text-sm text-gray-300">
+            Aura Artistry is built on a client-first architectural model. We store your preferences, shopping cart items, saved quote drafts, VIP Stardust Points balance, custom callsign tag, and review votes exclusively in your web browser's <code class="text-cyan-300 font-mono-code">localStorage</code> keys (<code class="text-cyan-300 font-mono-code">auraPrefs</code>, <code class="text-cyan-300 font-mono-code">auraCart</code>, <code class="text-cyan-300 font-mono-code">auraDraftOrder</code>).
+          </p>
+          <p class="text-sm text-gray-300">
+            These records are stored locally on your device so that your cart and pilot callsign remain available when you return to our studio web pages in future sessions.
+          </p>
+        </section>
+
+        <!-- 02. WHAT WE NEVER COLLECT -->
+        <section id="section-2" class="legal-card space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="legal-num-badge">02. WHAT WE NEVER COLLECT</span>
+            <span class="text-xs font-mono-code text-emerald-400 bg-emerald-950/40 px-2.5 py-1 rounded-full border border-emerald-500/30">ZERO TELEMETRY</span>
+          </div>
+          <h2 class="text-xl font-sora font-extrabold text-white">Zero Server Telemetry & Tracking</h2>
+          <p class="text-sm text-gray-300">
+            We do not collect passwords, payment cards, social security identifiers, real names, or behavioral tracking profiles. Because this application operates without a centralized server database, your interactions are private and isolated to your local device sandbox.
+          </p>
+          <p class="text-sm text-gray-300">
+            When you build a custom quote in our Studio Wizard or submit a public testimonial on our Stories page, the submissions are converted into local data objects or instant mailto actions.
+          </p>
+        </section>
+
+        <!-- 03. COOKIES & LOCAL DATA -->
+        <section id="section-3" class="legal-card space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="legal-num-badge">03. COOKIES & LOCAL DATA</span>
+            <span class="text-xs font-mono-code text-purple-400 bg-purple-950/40 px-2.5 py-1 rounded-full border border-purple-500/30">TRANSPARENT CHOICES</span>
+          </div>
+          <h2 class="text-xl font-sora font-extrabold text-white">Cookie Consent & Local Data</h2>
+          <p class="text-sm text-gray-300">
+            Our studio website uses zero invasive advertising or cross-site tracking cookies. The optional cookie consent banner stores your choice (<code class="text-purple-300 font-mono-code">auraCookieConsent</code>) in browser storage so the prompt does not reappear.
+          </p>
+        </section>
+
+        <!-- 04. THIRD-PARTY SERVICES -->
+        <section id="section-4" class="legal-card space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="legal-num-badge">04. THIRD-PARTY SERVICES</span>
+            <span class="text-xs font-mono-code text-amber-400 bg-amber-950/40 px-2.5 py-1 rounded-full border border-amber-500/30">CDN & FONTS ONLY</span>
+          </div>
+          <h2 class="text-xl font-sora font-extrabold text-white">Third-Party CDNs & Asset Loaders</h2>
+          <p class="text-sm text-gray-300">
+            To provide fast 60fps rendering, high-resolution 3D asset previews, and clean typography, our studio loads static assets from reputable Content Delivery Networks:
+          </p>
+          <ul class="list-disc list-inside text-sm text-gray-300 space-y-1.5 font-mono-code text-xs">
+            <li>Google Fonts CDN (Space Grotesk, Sora, JetBrains Mono typography)</li>
+            <li>Tailwind CSS CDN (Utility framework stylesheets)</li>
+            <li>Unsplash CDN (High-resolution 3D preview render artwork)</li>
+          </ul>
+        </section>
+
+        <!-- 05. YOUR CONTROLS -->
+        <section id="section-5" class="legal-card space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="legal-num-badge">05. YOUR CONTROLS</span>
+            <span class="text-xs font-mono-code text-cyan-400 bg-cyan-950/40 px-2.5 py-1 rounded-full border border-cyan-500/30">1-CLICK CLEAR</span>
+          </div>
+          <h2 class="text-xl font-sora font-extrabold text-white">Full Client Control & Data Wiping</h2>
+          <p class="text-sm text-gray-300">
+            You retain absolute sovereignty over your stored browser data. You can inspect or clear all stored studio keys at any time through your browser's Developer Tools or by visiting our Client Pilot Portal. Clearing site data resets your cockpit callsign, cart, and preferences to factory default.
+          </p>
+        </section>
+
+        <!-- 06. CONTACT STUDIO -->
+        <section id="section-6" class="legal-card space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="legal-num-badge">06. CONTACT STUDIO</span>
+            <span class="text-xs font-mono-code text-emerald-400 bg-emerald-950/40 px-2.5 py-1 rounded-full border border-emerald-500/30">PRIVACY OFFICERS</span>
+          </div>
+          <h2 class="text-xl font-sora font-extrabold text-white">Privacy Inquiries</h2>
+          <p class="text-sm text-gray-300">
+            For questions regarding transparent orbit data policies or to discuss custom data privacy agreements (including commercial NDAs), reach our studio directors:
+          </p>
+          <div class="pt-2">
+            <a href="mailto:privacy@auraartistry.com" class="px-5 py-2.5 rounded-xl bg-cyan-500/20 border border-cyan-400 text-cyan-300 font-mono-code font-bold text-xs hover:bg-cyan-500/30 transition-all inline-flex items-center gap-2">
+              <span>✉️</span>
+              <span>privacy@auraartistry.com</span>
+            </a>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="aura-glass border-t border-cyan-500/20 py-10 px-4 mt-20">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-gray-400">
+      <div>
+        © 2026 Aura Artistry Studio. Transparent Orbit Data Architecture.
+      </div>
+      <div class="flex items-center gap-6 font-mono-code">
+        <a href="privacy.html" class="text-cyan-300 font-bold">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-amber-300 transition-colors">Terms of Service</a>
+        <a href="help.html" class="hover:text-white transition-colors">Help Center</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="../js/palette.js"></script>
+  <script type="module" src="../js/chatbot.js"></script>
+</body>
+</html>
