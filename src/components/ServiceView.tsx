@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import { AURA_SERVICES, WEBSITE_TIERS } from '../data/auraData';
 import { AuraService } from '../types';
 import {
@@ -10,7 +11,8 @@ import {
   MessageCircle, ExternalLink, ArrowRight, Play, Filter, Grid3X3,
   Clock, DollarSign, Users, Target, Briefcase, Lightbulb, Wrench,
   FileText, Palette as PaletteIcon, Monitor, Server, Database,
-  Lock, Cloud, Cpu, Headphones, Video, Camera, PenTool, Scissors, AlertCircle
+  Lock, Cloud, Cpu, Headphones, Video, Camera, PenTool, Scissors, AlertCircle,
+  ZoomIn, ZoomOut, RotateCcw
 } from 'lucide-react';
 
 import { getServicePricing } from '../data/serviceTiers';
@@ -577,22 +579,23 @@ const AnimatedImageCard: React.FC<{
   return (
     <div
       ref={ref}
-      className={`transition-all duration-600 ease-out ${
+      className={`aura-protected-wrap transition-all duration-600 ease-out ${
         isVisible ? 'translate-x-0 translate-y-0 opacity-100 scale-100' : animationClasses[animType]
       }`}
       style={{ transitionDelay: `${delay}ms` }}
       onClick={onClick}
+      onContextMenu={(e) => e.preventDefault()}
+      onDragStart={(e) => e.preventDefault()}
     >
-      {/* svc-pf-card = hover pe one-shot shake + blink, koi purple overlay NAHI */}
-      <div className="svc-pf-card relative w-full aspect-square overflow-hidden cursor-pointer">
+      {/* svc-pf-card = hover pe one-shot shake + blink, protected from right-click / open in new tab */}
+      <div className="svc-pf-card relative w-full aspect-square overflow-hidden cursor-pointer aura-protected-wrap">
         <img
           src={src}
           alt={alt}
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover aura-protected-img"
           loading="lazy"
           draggable={false}
         />
-        {/* ❌ Purple overlay (bg-purple-500/20 animate-pulse) YAHAN SE HATA DIYA */}
       </div>
     </div>
   );
@@ -703,6 +706,43 @@ export const ServiceView: React.FC<ServiceViewProps> = ({
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [lightboxImages, setLightboxImages] = useState<string[]>([]);
   const [lightboxSectionTitle, setLightboxSectionTitle] = useState('');
+  const [zoomLevel, setZoomLevel] = useState<number>(1);
+  const [isDraggingImage, setIsDraggingImage] = useState<boolean>(false);
+
+  const modalScrollRef = useRef<HTMLDivElement | null>(null);
+  const dragStateRef = useRef<{ x: number; y: number; moved: boolean } | null>(null);
+  const pinchStateRef = useRef<{ dist: number; startZoom: number } | null>(null);
+  const suppressNextZoomClickRef = useRef<boolean>(false);
+
+  const clampZoom = (val: number) => Math.min(3.5, Math.max(0.5, Math.round(val * 100) / 100));
+
+  const resetZoomAndScroll = useCallback(() => {
+    setZoomLevel(1);
+    setIsDraggingImage(false);
+    dragStateRef.current = null;
+    if (modalScrollRef.current) {
+      modalScrollRef.current.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
+    }
+  }, []);
+
+  useEffect(() => {
+    setZoomLevel(1);
+    setIsDraggingImage(false);
+    dragStateRef.current = null;
+    if (modalScrollRef.current) {
+      modalScrollRef.current.scrollTop = 0;
+      modalScrollRef.current.scrollLeft = 0;
+    }
+  }, [lightboxIndex]);
+
+  useEffect(() => {
+    if (lightboxIndex === null) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [lightboxIndex]);
 
   const currentProjectImages = useMemo<string[]>(() => {
     const customList = CATEGORY_PROJECT_GALLERIES[activeService.slug];
@@ -741,11 +781,17 @@ export const ServiceView: React.FC<ServiceViewProps> = ({
         setLightboxIndex((prev) => (prev !== null ? (prev + 1) % lightboxImages.length : 0));
       } else if (e.key === 'Escape') {
         setLightboxIndex(null);
+      } else if (e.key === '+' || e.key === '=') {
+        setZoomLevel((z) => clampZoom(z + 0.25));
+      } else if (e.key === '-') {
+        setZoomLevel((z) => clampZoom(z - 0.25));
+      } else if (e.key === '0') {
+        resetZoomAndScroll();
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [lightboxIndex, lightboxImages.length]);
+  }, [lightboxIndex, lightboxImages.length, resetZoomAndScroll]);
 
   const [openFaqId, setOpenFaqId] = useState<string | null>('faq-1');
 
@@ -1032,14 +1078,19 @@ const handleContactSubmit = async (e: React.FormEvent) => {
 
     {/* Right Column: FEATURED CATEGORY IMAGE SHOWCASE */}
     <div className="lg:col-span-5 flex items-center justify-center relative">
-      <div className="w-full max-w-sm sm:max-w-lg h-64 sm:h-96 lg:h-[450px] overflow-hidden relative group cursor-pointer bg-[#0A0612] rounded-xl sm:rounded-2xl animate-slide-in-curve animate-float-card">
+      <div
+        className="aura-protected-wrap w-full max-w-sm sm:max-w-lg h-64 sm:h-96 lg:h-[450px] overflow-hidden relative group cursor-pointer bg-[#0A0612] rounded-xl sm:rounded-2xl animate-slide-in-curve animate-float-card"
+        onContextMenu={(e) => e.preventDefault()}
+        onDragStart={(e) => e.preventDefault()}
+      >
         <img 
           src={categoryHeroImage} 
           alt={activeService.title}
-          className="w-full h-full object-cover animate-float-image filter brightness-95 group-hover:brightness-100"
+          draggable={false}
+          className="w-full h-full object-cover animate-float-image filter brightness-95 group-hover:brightness-100 aura-protected-img"
           style={{ animationDelay: '0.5s' }}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0A0612] via-transparent to-transparent opacity-80" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0A0612] via-transparent to-transparent opacity-80 pointer-events-none" />
       </div>
     </div>
   </div>
@@ -1245,60 +1296,228 @@ const handleContactSubmit = async (e: React.FormEvent) => {
           ))}
 
           {/* ==========================================
-              LIGHTBOX MODAL
+              LIGHTBOX MODAL (Portal mounted, below navbar clearance, fixed responsive box, zoom/pan, left-side scroll, protected)
           ========================================== */}
-          {lightboxIndex !== null && (
+          {lightboxIndex !== null && typeof document !== 'undefined' && createPortal(
             <div
               role="dialog"
               aria-modal="true"
-              className="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-8 animate-in fade-in duration-200"
+              aria-label="Portfolio Image Preview"
+              className="fixed inset-0 z-[9990] bg-black/88 backdrop-blur-md flex items-center justify-center pt-[76px] sm:pt-[88px] pb-3 sm:pb-6 px-2.5 sm:px-6 animate-in fade-in duration-200 aura-protected-wrap"
               onClick={() => setLightboxIndex(null)}
+              onContextMenu={(e) => e.preventDefault()}
+              onDragStart={(e) => e.preventDefault()}
             >
+              {/* Fixed, completely responsive modal frame across Mobile, Tablet & Desktop */}
               <div
-                className="relative max-w-5xl w-full max-h-[90vh] flex flex-col items-center justify-center"
+                className="relative w-[95vw] sm:w-[90vw] md:w-[84vw] lg:w-[78vw] max-w-5xl h-[calc(100dvh-6.25rem)] sm:h-[calc(100dvh-7.5rem)] md:h-[80dvh] max-h-[760px] min-h-[380px] flex flex-col rounded-2xl sm:rounded-3xl overflow-hidden border border-purple-500/45 shadow-[0_0_60px_rgba(168,85,247,0.45)] bg-[#0A0612]"
                 onClick={(e) => e.stopPropagation()}
+                onContextMenu={(e) => e.preventDefault()}
               >
-                <button
-                  onClick={() => setLightboxIndex(null)}
-                  className="absolute -top-12 right-0 p-2 text-gray-300 hover:text-white bg-white/10 hover:bg-white/20 rounded-full transition-colors font-mono-code text-xs flex items-center gap-1 z-20"
-                >
-                  <X className="w-5 h-5" />
-                  <span>CLOSE</span>
-                </button>
-                <div className="relative w-full max-h-[80vh] flex items-center justify-center rounded-3xl overflow-hidden border border-purple-500/40 shadow-[0_0_60px_rgba(168,85,247,0.4)] bg-[#0A0612]">
-                  <img
-                    src={lightboxImages[lightboxIndex]}
-                    alt={`Project Image ${lightboxIndex + 1}`}
-                    className="max-h-[78vh] w-auto max-w-full object-contain rounded-2xl"
+                {/* Sticky Top Header Bar — Close Cut Button (no text) always accessible, never behind navbar */}
+                <div className="shrink-0 flex items-center justify-between gap-2 px-3 sm:px-5 py-2.5 sm:py-3 bg-[#120A1E]/95 border-b border-purple-500/25 z-30">
+                  <div className="flex items-center gap-2 min-w-0">
+                    <span className="px-2 py-0.5 rounded-full bg-purple-500/15 border border-purple-500/35 font-mono-code text-[10px] sm:text-xs text-purple-300 font-bold shrink-0">
+                      {lightboxIndex + 1} / {lightboxImages.length}
+                    </span>
+                    <span className="font-mono-code text-[10px] sm:text-xs font-bold text-white truncate">
+                      {lightboxSectionTitle}
+                    </span>
+                  </div>
+
+                  {/* Animated CSS Cross Cut Button (NO "CLOSE" text) */}
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIndex(null)}
+                    aria-label="Close preview"
+                    className="aura-modal-close-btn shrink-0"
                   />
                 </div>
-                <button
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    setLightboxIndex((lightboxIndex - 1 + lightboxImages.length) % lightboxImages.length);
-                  }}
-                  className="absolute left-2 sm:-left-12 top-1/2 -translate-y-1/2 p-3.5 rounded-full bg-purple-900/80 hover:bg-purple-600 border border-purple-400 text-white shadow-xl transition-all hover:scale-110 z-20"
-                  aria-label="Previous Image"
-                >
-                  <ChevronLeft className="w-6 h-6" />
-                </button>
-                <button
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    setLightboxIndex((lightboxIndex + 1) % lightboxImages.length);
-                  }}
-                  className="absolute right-2 sm:-right-12 top-1/2 -translate-y-1/2 p-3.5 rounded-full bg-purple-900/80 hover:bg-purple-600 border border-purple-400 text-white shadow-xl transition-all hover:scale-110 z-20"
-                  aria-label="Next Image"
-                >
-                  <ChevronRight className="w-6 h-6" />
-                </button>
-                <div className="mt-4 px-4 py-1.5 rounded-full bg-[#0A0612]/90 border border-purple-500/30 font-mono-code text-xs text-purple-300 flex items-center gap-3">
-                  <span>PROJECT {lightboxIndex + 1} OF {lightboxImages.length}</span>
-                  <span className="text-gray-500">•</span>
-                  <span className="text-white font-bold">{lightboxSectionTitle}</span>
+
+                {/* Main Image Card Viewport — Fixed Height, Left-Side Scrollbar, Zoom & Drag-Pan */}
+                <div className="relative flex-1 min-h-0 bg-[#06030c] overflow-hidden">
+                  {/* Scrollable + Zoomable + Pannable Surface */}
+                  <div
+                    ref={modalScrollRef}
+                    className={`w-full h-full overflow-auto aura-modal-scroll-left aura-protected-wrap select-none ${
+                      zoomLevel > 1
+                        ? isDraggingImage
+                          ? 'cursor-grabbing'
+                          : 'cursor-grab'
+                        : 'cursor-zoom-in'
+                    }`}
+                    onContextMenu={(e) => e.preventDefault()}
+                    onDragStart={(e) => e.preventDefault()}
+                    onWheel={(e) => {
+                      if (e.ctrlKey || e.metaKey) {
+                        e.preventDefault();
+                        const delta = e.deltaY < 0 ? 0.2 : -0.2;
+                        setZoomLevel((z) => clampZoom(z + delta));
+                      }
+                    }}
+                    onMouseDown={(e) => {
+                      if (e.button !== 0) return;
+                      dragStateRef.current = { x: e.clientX, y: e.clientY, moved: false };
+                      if (zoomLevel > 1) {
+                        setIsDraggingImage(true);
+                      }
+                    }}
+                    onMouseMove={(e) => {
+                      if (!dragStateRef.current || zoomLevel <= 1) return;
+                      const dx = e.clientX - dragStateRef.current.x;
+                      const dy = e.clientY - dragStateRef.current.y;
+                      if (Math.abs(dx) > 3 || Math.abs(dy) > 3) {
+                        dragStateRef.current.moved = true;
+                      }
+                      if (modalScrollRef.current) {
+                        modalScrollRef.current.scrollBy({ left: -dx, top: -dy });
+                      }
+                      dragStateRef.current.x = e.clientX;
+                      dragStateRef.current.y = e.clientY;
+                    }}
+                    onMouseUp={() => {
+                      if (dragStateRef.current?.moved) {
+                        suppressNextZoomClickRef.current = true;
+                      }
+                      dragStateRef.current = null;
+                      setIsDraggingImage(false);
+                    }}
+                    onMouseLeave={() => {
+                      dragStateRef.current = null;
+                      setIsDraggingImage(false);
+                    }}
+                    onTouchStart={(e) => {
+                      if (e.touches.length === 2) {
+                        const dx = e.touches[0].clientX - e.touches[1].clientX;
+                        const dy = e.touches[0].clientY - e.touches[1].clientY;
+                        pinchStateRef.current = { dist: Math.hypot(dx, dy), startZoom: zoomLevel };
+                      }
+                    }}
+                    onTouchMove={(e) => {
+                      if (e.touches.length === 2 && pinchStateRef.current) {
+                        const dx = e.touches[0].clientX - e.touches[1].clientX;
+                        const dy = e.touches[0].clientY - e.touches[1].clientY;
+                        const dist = Math.hypot(dx, dy);
+                        const ratio = dist / Math.max(1, pinchStateRef.current.dist);
+                        setZoomLevel(clampZoom(pinchStateRef.current.startZoom * ratio));
+                      }
+                    }}
+                    onTouchEnd={() => {
+                      pinchStateRef.current = null;
+                    }}
+                    onClick={() => {
+                      if (suppressNextZoomClickRef.current) {
+                        suppressNextZoomClickRef.current = false;
+                        return;
+                      }
+                      if (zoomLevel <= 1) {
+                        setZoomLevel(1.75);
+                      }
+                    }}
+                    onDoubleClick={() => {
+                      if (zoomLevel > 1) {
+                        resetZoomAndScroll();
+                      } else {
+                        setZoomLevel(2);
+                      }
+                    }}
+                  >
+                    <div className="min-w-full min-h-full flex p-3 sm:p-6">
+                      <div
+                        className="m-auto flex items-center justify-center transition-[width] duration-150 ease-out"
+                        style={
+                          zoomLevel > 1
+                            ? { width: `${zoomLevel * 100}%`, maxWidth: 'none' }
+                            : { width: '100%', maxWidth: `${zoomLevel * 100}%` }
+                        }
+                      >
+                        <img
+                          src={lightboxImages[lightboxIndex]}
+                          alt={`Project Image ${lightboxIndex + 1}`}
+                          draggable={false}
+                          className="w-auto max-w-full h-auto rounded-xl sm:rounded-2xl shadow-[0_12px_40px_rgba(0,0,0,0.8)] aura-protected-img"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Previous / Next Navigation Arrows — Safely inside viewport on all screen sizes */}
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setLightboxIndex((lightboxIndex - 1 + lightboxImages.length) % lightboxImages.length);
+                    }}
+                    className="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 p-2.5 sm:p-3 rounded-full bg-[#120A1E]/85 hover:bg-purple-600 border border-purple-400/50 text-white shadow-xl transition-all hover:scale-110 active:scale-95 z-30 backdrop-blur-md"
+                    aria-label="Previous Image"
+                  >
+                    <ChevronLeft className="w-5 h-5" />
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setLightboxIndex((lightboxIndex + 1) % lightboxImages.length);
+                    }}
+                    className="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 p-2.5 sm:p-3 rounded-full bg-[#120A1E]/85 hover:bg-purple-600 border border-purple-400/50 text-white shadow-xl transition-all hover:scale-110 active:scale-95 z-30 backdrop-blur-md"
+                    aria-label="Next Image"
+                  >
+                    <ChevronRight className="w-5 h-5" />
+                  </button>
+
+                  {/* Floating In-Card Zoom & Pan Controls Toolbar */}
+                  <div
+                    className="absolute bottom-3 left-1/2 -translate-x-1/2 z-30 flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full bg-[#120A1E]/90 border border-purple-500/40 backdrop-blur-md shadow-[0_8px_25px_rgba(0,0,0,0.75)]"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setZoomLevel((z) => clampZoom(z - 0.25))}
+                      disabled={zoomLevel <= 0.5}
+                      className="p-1.5 rounded-full text-gray-200 hover:text-white hover:bg-purple-600/40 disabled:opacity-35 disabled:pointer-events-none transition-colors"
+                      aria-label="Zoom out"
+                      title="Zoom Out (-)"
+                    >
+                      <ZoomOut className="w-4 h-4" />
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={resetZoomAndScroll}
+                      className="px-2 py-0.5 rounded-full font-mono-code text-[11px] sm:text-xs font-bold text-purple-200 hover:text-white hover:bg-white/10 transition-colors min-w-[48px] text-center"
+                      title="Reset Zoom (0)"
+                    >
+                      {Math.round(zoomLevel * 100)}%
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => setZoomLevel((z) => clampZoom(z + 0.25))}
+                      disabled={zoomLevel >= 3.5}
+                      className="p-1.5 rounded-full text-gray-200 hover:text-white hover:bg-purple-600/40 disabled:opacity-35 disabled:pointer-events-none transition-colors"
+                      aria-label="Zoom in"
+                      title="Zoom In (+)"
+                    >
+                      <ZoomIn className="w-4 h-4" />
+                    </button>
+
+                    <div className="w-px h-4 bg-white/15 mx-0.5" />
+
+                    <button
+                      type="button"
+                      onClick={resetZoomAndScroll}
+                      className="p-1.5 rounded-full text-gray-300 hover:text-pink-300 hover:bg-pink-500/20 transition-colors"
+                      aria-label="Reset view"
+                      title="Reset View"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
                 </div>
               </div>
-            </div>
+            </div>,
+            document.body
           )}
 
           {/* ==========================================

@@ -31,15 +31,42 @@ const assetFallbackPlugin = (): Plugin => ({
   }
 });
 
+const htaccessContent = `<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d [OR]
+  RewriteCond %{REQUEST_FILENAME} -l
+  RewriteRule ^ - [L]
+
+  RewriteRule ^index\\.html$ - [L]
+  RewriteRule . /index.html [L]
+</IfModule>
+`;
+
+const htaccessGeneratorPlugin = (): Plugin => ({
+  name: 'generate-htaccess-plugin',
+  closeBundle() {
+    const outDir = path.resolve(__dirname, 'dist');
+    if (fs.existsSync(outDir)) {
+      fs.writeFileSync(path.join(outDir, '.htaccess'), htaccessContent, 'utf-8');
+    }
+  },
+});
+
 export default defineConfig(() => {
   return {
-    plugins: [assetFallbackPlugin(), react(), tailwindcss()],
+    plugins: [assetFallbackPlugin(), react(), tailwindcss(), htaccessGeneratorPlugin()],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
       },
     },
     server: {
+      host: '0.0.0.0',
+      port: 3000,
+      allowedHosts: true as const,
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
       // Do not modifyâfile watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',

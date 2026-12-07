@@ -79,7 +79,9 @@ const PORTFOLIO_STYLES = `
     object-fit: contain;           /* show full image, no cropping */
     pointer-events: none;          /* hover stays on parent card div */
     user-select: none;
+    -webkit-user-select: none;
     -webkit-user-drag: none;
+    -webkit-touch-callout: none;
     transition: filter 0.25s ease;
   }
 
@@ -137,10 +139,9 @@ export const PortfolioSection: React.FC = () => {
         {PORTFOLIO_IMAGES.map((src, index) => (
           <div
             key={index}
-            className="aura-pf-card"
-            // ❌ No onClick — not clickable
-            // ❌ No border — clean
-            // ✅ animation fires ONCE per hover via CSS (no infinite)
+            className="aura-pf-card aura-protected-wrap"
+            onContextMenu={(e) => e.preventDefault()}
+            onDragStart={(e) => e.preventDefault()}
           >
             <img
               src={src}

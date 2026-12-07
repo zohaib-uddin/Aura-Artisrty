@@ -68,11 +68,16 @@ export const GallerySection: React.FC<GallerySectionProps> = ({
               className="group aura-glass rounded-2xl overflow-hidden border-white/10 hover:border-purple-400/80 transition-all duration-300 flex flex-col justify-between"
             >
               {/* Image & Overlay Area */}
-              <div className="relative h-48 sm:h-64 overflow-hidden bg-[#0A0612]">
+              <div
+                className="relative h-48 sm:h-64 overflow-hidden bg-[#0A0612] aura-protected-wrap"
+                onContextMenu={(e) => e.preventDefault()}
+                onDragStart={(e) => e.preventDefault()}
+              >
                 <img
                   src={item.imageUrl}
                   alt={item.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  draggable={false}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 aura-protected-img"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#120A1E] via-transparent to-black/40 opacity-70" />
 

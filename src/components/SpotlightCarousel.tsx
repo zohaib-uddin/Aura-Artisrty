@@ -118,7 +118,9 @@ export const SpotlightCarousel: React.FC<SpotlightCarouselProps> = ({
               <div
                 key={item.id}
                 onClick={() => setActiveIndex(index)}
-                className={`absolute w-[85%] sm:w-[620px] h-full rounded-3xl overflow-hidden aura-glass border-purple-500/40 transition-all duration-700 ease-out cursor-pointer shadow-[0_25px_60px_rgba(0,0,0,0.9)] ${
+                onContextMenu={(e) => e.preventDefault()}
+                onDragStart={(e) => e.preventDefault()}
+                className={`aura-protected-wrap absolute w-[85%] sm:w-[620px] h-full rounded-3xl overflow-hidden aura-glass border-purple-500/40 transition-all duration-700 ease-out cursor-pointer shadow-[0_25px_60px_rgba(0,0,0,0.9)] ${
                   isCenter ? 'ring-2 ring-purple-500/60 shadow-[0_0_40px_rgba(168,85,247,0.3)]' : ''
                 }`}
                 style={{
@@ -131,7 +133,8 @@ export const SpotlightCarousel: React.FC<SpotlightCarouselProps> = ({
                 <img
                   src={item.image}
                   alt={item.title}
-                  className="w-full h-full object-cover"
+                  draggable={false}
+                  className="w-full h-full object-cover aura-protected-img"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0A0612] via-[#0A0612]/40 to-transparent" />
 
