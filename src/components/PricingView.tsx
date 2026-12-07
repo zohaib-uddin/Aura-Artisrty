@@ -527,7 +527,7 @@ const handleCommissionSubmit = async (e: React.FormEvent) => {
         {/* ══════════════════════════════════════════════════════════
             4. DIGITAL COMICS & EBOOK PRICING
         ══════════════════════════════════════════════════════════ */}
-        <section className="aura-glass rounded-3xl p-8 sm:p-12 border border-purple-500/30 space-y-8 relative overflow-hidden">
+        {/* <section className="aura-glass rounded-3xl p-8 sm:p-12 border border-purple-500/30 space-y-8 relative overflow-hidden">
           <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-white/10">
             <div>
               <span className="font-mono-code text-xs text-purple-400 font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30">DIGITAL PUBLISHING RATES</span>
@@ -592,7 +592,7 @@ const handleCommissionSubmit = async (e: React.FormEvent) => {
           <button onClick={() => openCommissionModal('Digital Comic Book Creation')} className="w-full py-4 rounded-2xl bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white font-bold text-sm font-mono-code uppercase transition-all shadow-lg flex items-center justify-center gap-2">
             <span>Commission Your Digital Comic</span><ArrowRight className="w-4 h-4" />
           </button>
-        </section>
+        </section> */}
 
         {/* ══════════════════════════════════════════════════════════
             5. SERVICE VOYAGE PACKAGES
@@ -771,7 +771,7 @@ const handleCommissionSubmit = async (e: React.FormEvent) => {
         {/* ══════════════════════════════════════════════════════════
             8. ROYALTY REWARDS
         ══════════════════════════════════════════════════════════ */}
-        <section className="aura-glass rounded-3xl p-8 sm:p-12 border border-purple-500/30 space-y-8 mb-20">
+        {/* <section className="aura-glass rounded-3xl p-8 sm:p-12 border border-purple-500/30 space-y-8 mb-20">
           <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-white/10">
             <div>
               <span className="font-mono-code text-xs text-amber-300 font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30">VIP PASS</span>
@@ -802,8 +802,9 @@ const handleCommissionSubmit = async (e: React.FormEvent) => {
               </div>
             </div>
           </div>
-        </section>
+        </section> */}
       </div>
+      <br></br>
 
       {/* ══════════════════════════════════════════════════════════
           COMMISSION REQUEST MODAL (Google Sheets Integration)

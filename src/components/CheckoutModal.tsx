@@ -233,7 +233,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
             </a>
 
             <a
-              href={`mailto:contact@auraartistry.com?subject=${emailSubject}&body=${emailBody}`}
+              href={`mailto:support.auraartistry@gmail.com?subject=${emailSubject}&body=${emailBody}`}
               onClick={handleConfirm}
               className="py-3 rounded-xl bg-purple-600/80 hover:bg-purple-600 text-white font-mono-code text-xs font-bold flex items-center justify-center gap-1.5 border border-purple-400/40 shadow-lg transition-all text-center"
             >

@@ -121,193 +121,193 @@ export const SERVICE_PRICING: ServicePricing[] = [
       ]},
     ],
   },
-  {
-    slug: 'stream-overlays', title: 'Overlay & Stream Design', badge: 'STREAMING',
-    desc: '60fps animated screens, stinger transitions, alert boxes & custom chatboxes.',
-    tiers: [
-      { price: 89, delivery: '4 Days', revisions: 2, features: [
-        ...inc('Stream Overlay', 'Starting/Ending Screen', 'Basic Panels', 'OBS Import', '3 Overlay Scenes', 'Webcam Overlay', 'PNG + WebM Export', 'Basic Color Customization', 'Stream Title Templates', 'Basic Panel Graphics'),
-        ...exc('Animated Overlay', 'Alerts', 'Webcam Frame', 'Stinger Transition'),
-      ]},
-      { price: 149, delivery: '5–7 Days', revisions: 5, features: [
-        ...inc('Animated Overlay', 'Alerts', 'Webcam Frame', 'Chatbox', 'Stinger Transition', 'BRB/Starting Screens', 'Custom Sound FX', '6 Overlay Scenes', '3 Twitch Sub Badges', '3 Custom Emotes', 'Stream Panels', 'Donation Tracker', 'Social Media Banner Pack'),
-        ...exc('Multiple Scenes', '60FPS Animations', 'Custom HUD'),
-      ]},
-      { price: 249, delivery: '8–10 Days', revisions: 15, features: [
-        ...inc('Complete Animated Stream Package', 'Multiple Scenes', '60FPS Animations', 'Alerts', 'Chatbox', 'Stingers', 'Custom HUD', 'Emote Integration', 'Multi-Platform Setup', '10+ Overlay Scenes', 'Fully Animated Alerts', 'Full Widget Suite', 'All Screen States', 'All Formats + Source Files', 'Stinger Package (5 transitions)', 'Custom Sound FX (15+)', 'Goal + Poll + Timer Widgets', '10 Twitch Sub Badges', '10 Custom Emotes', 'Interactive Stream Deck Plugin', 'Custom OBS Profile', 'Animated Logo Intro', 'Stream Starting Countdown', 'Raid/Host Animations'),
-      ]},
-    ],
-  },
-  {
-    slug: 'digital-marketing', title: 'Digital Marketing', badge: 'MARKETING',
-    desc: 'Multi-channel digital marketing strategies that drive real conversions and measurable ROI.',
-    tiers: [
-      { price: 150, delivery: '5 Days', revisions: 2, features: [
-        ...inc('Social Media Strategy', 'Basic Content Plan', 'Hashtag Research', 'Profile Optimization', 'Google Search Console Setup', 'Basic Competitor Analysis', 'Monthly Ranking Report', 'XML Sitemap', 'Robots.txt Optimization'),
-        ...exc('Competitor Research', 'SEO Basics', 'Campaign Planning', 'Analytics'),
-      ]},
-      { price: 350, delivery: '10 Days', revisions: 5, features: [
-        ...inc('Content Strategy', 'Competitor Research', 'SEO Basics', 'Social Calendar', 'Campaign Planning', 'Profile Optimization', 'Hashtag Strategy', 'Google Ads Setup', '5 Ad Creatives', 'Backlink Acquisition (10)', 'Content Calendar (3 months)', 'Email Marketing Setup', 'Schema Markup', 'Monthly Analytics Reports'),
-        ...exc('Paid Campaign Strategy', 'Analytics/Reporting', 'Full Digital Strategy'),
-      ]},
-      { price: 700, delivery: '15 Days', revisions: 15, features: [
-        ...inc('Full Digital Strategy', 'SEO/Content Planning', 'Competitor Analysis', 'Paid Campaign Strategy', 'Analytics/Reporting Framework', 'Social Calendar', 'Influencer Outreach', '100+ Target Keywords', '15 Ad Creatives', 'Backlink Acquisition (30+)', 'Content Calendar (12 months)', 'Email Marketing Automation', 'Social Media Management', 'Conversion Rate Optimization', 'Advanced Analytics Dashboard', 'Influencer Partnerships', 'PR & Press Release', 'Video Marketing Strategy', 'TikTok/Reels Strategy', 'Podcast Marketing', 'Affiliate Program', 'Retargeting Campaigns', 'Dedicated Account Manager'),
-      ]},
-    ],
-  },
-  {
-    slug: 'video-animation', title: '3D Motion Graphics', badge: 'MOTION',
-    desc: 'Cinematic camera movement, particle FX, sound design & 4K video render.',
-    tiers: [
-      { price: 200, delivery: '5–7 Days', revisions: 2, features: [
-        ...inc('15-sec 3D Animation', 'Basic Camera Movement', 'Simple FX', '1080p Render', 'Royalty-Free Music', 'Standard Sound FX', 'Color Grading', 'Web-Ready Export', 'Basic Transitions'),
-        ...exc('Particle FX', 'Sound Design', '4K Render', 'Character Loops'),
-      ]},
-      { price: 400, delivery: '8–12 Days', revisions: 5, features: [
-        ...inc('30-sec Animation', 'Advanced Camera Work', 'Particle FX', 'Sound Design', '4K Render', 'Color Grading', '3 Scenes', 'Dynamic Camera Movement', 'Licensed Music Track', 'Multiple Camera Angles', 'Particle FX + Lighting'),
-        ...exc('Fluid Simulation', 'Character Loops', '60-sec Cinematic'),
-      ]},
-      { price: 700, delivery: '15–25 Days', revisions: 15, features: [
-        ...inc('60-sec Cinematic Animation', 'Fluid Simulation', 'Character Loops', 'Advanced FX', '4K Render', 'Original Score', 'Multi-Angle Cuts', '6+ Scenes', 'Cinematic Camera + Tracking', '4K HDR Render', '15s + 30s + 60s Cuts', 'Full Particle + VFX Suite', 'Custom Sound Design + Foley', '4K HDR + Vertical Cuts', 'Multi-Angle + Behind-Scenes', 'Motion Graphics Elements', 'Text Animations', 'Logo Animation', 'Social Media Cuts', 'Custom Music Composition'),
-      ]},
-    ],
-  },
-  {
-    slug: 'seo-optimization', title: 'Media SEO & Asset Delivery', badge: 'SEO',
-    desc: 'SEO optimization, asset compression, CDN delivery & performance optimization.',
-    tiers: [
-      { price: 100, delivery: '4 Days', revisions: 2, features: [
-        ...inc('WebP Conversion', 'Basic GLTF Compression', 'Asset Organization', 'JPG/PNG Optimization', 'Basic Image Compression', 'Asset Tagging', 'File Naming Convention'),
-        ...exc('CDN Configuration', 'Caching', 'AVIF Optimization'),
-      ]},
-      { price: 250, delivery: '6–8 Days', revisions: 5, features: [
-        ...inc('Advanced WebP Optimization', 'GLTF Compression', 'CDN Configuration', 'Caching', 'Asset Organization', 'Performance Report', 'Image Lazy Loading', 'Browser Caching Setup', 'Asset Versioning', 'Compression Audit'),
-        ...exc('Full Asset Pipeline', 'AVIF Optimization', '3D Asset Optimization'),
-      ]},
-      { price: 500, delivery: '10–14 Days', revisions: 15, features: [
-        ...inc('Full Asset Pipeline', 'Optimized GLTF/3D Assets', 'WebP/AVIF Optimization', 'CDN Delivery', 'Caching & Performance Optimization', 'Analytics Setup', 'Automated Compression', 'Multi-Format Export', 'Asset CDN Configuration', 'Performance Monitoring', 'Core Web Vitals Optimization', 'Lighthouse 90+ Score', 'Automated Asset Delivery', 'API-Based Asset Serving', 'Edge Caching', 'Real-Time Analytics', 'Custom Compression Profiles', 'Batch Processing', 'Priority Support'),
-      ]},
-    ],
-  },
-  {
-    slug: 'content-creation', title: 'Social Video & Reels', badge: 'VIDEO',
-    desc: 'TikTok/Reels vertical edits, subtitles, sound FX, meme overlays & montage.',
-    tiers: [
-      { price: 50, priceNote: '/ 1 Video', delivery: '4 Days', revisions: 2, features: [
-        ...inc('1 Vertical Video', 'Basic Cuts', 'Captions', 'Music', '9:16 Format', 'Platform Sizing', 'Basic Color Correction', 'MP4 Export'),
-        ...exc('Transitions', 'Sound FX', 'Hooks', 'Motion Graphics'),
-      ]},
-      { price: 150, priceNote: '/ 3 Videos', delivery: '6–8 Days', revisions: 5, features: [
-        ...inc('3 Short-Form Videos', 'Captions', 'Transitions', 'Sound FX', 'Hooks', 'Platform Sizing', 'Trend Research', 'Thumbnail Design', 'Color Grading', 'Music Licensing'),
-        ...exc('Animated Captions', 'Motion Graphics', '7 Videos'),
-      ]},
-      { price: 250, priceNote: '/ 7 Videos', delivery: '10–14 Days', revisions: 15, features: [
-        ...inc('7 Videos', 'Advanced Editing', 'Animated Captions', 'Motion Graphics', 'Sound Design', 'Platform Optimization', 'TikTok/Reels/Shorts Ready', 'Custom Thumbnails', 'Hook Strategy', 'A/B Testing', 'Content Calendar', 'Trend Analysis', 'Viral Format Adaptation', 'Custom Sound Design', 'Platform-Specific Edits', 'Analytics Tracking', 'Hashtag Strategy', 'Posting Schedule', 'Priority Support', 'Unlimited Revisions'),
-      ]},
-    ],
-  },
-  {
-    slug: 'social-branding', title: 'Social Kit & Headers', badge: 'BRANDING',
-    desc: 'YouTube, Twitter, Twitch banners, offline screens & thumbnail templates.',
-    tiers: [
-      { price: 100, delivery: '4 Days', revisions: 2, features: [
-        ...inc('1 Platform Header', 'Profile Assets', 'Matching Visuals', 'Web-Ready Formats', 'PNG + JPG Export', 'Basic Color Scheme', 'Profile Picture Design'),
-        ...exc('Multi-Platform Headers', 'Templates', 'Offline Screens'),
-      ]},
-      { price: 150, delivery: '5–6 Days', revisions: 5, features: [
-        ...inc('YouTube/X/Twitch/Discord Headers', 'Matching Visuals', 'Basic Templates', 'Profile Assets', '4 Platform Headers', 'Banner Designs', 'Profile Picture Suite', 'Color Consistency'),
-        ...exc('Offline Screens', 'Thumbnail Templates', 'Complete Kit'),
-      ]},
-      { price: 200, delivery: '7–9 Days', revisions: 15, features: [
-        ...inc('Complete Multi-Platform Kit', 'Headers', 'Banners', 'Offline Screens', 'Thumbnail Templates', 'Profile Assets', 'All Major Platforms', 'Consistent Branding', 'Custom Thumbnail Templates', 'Stream Offline Screens', 'BRB/Starting Screens', 'Highlight Covers', 'Story Templates', 'Post Templates', 'Carousel Templates', 'Animated Elements', 'Source Files (PSD/AI)', 'Brand Guidelines', 'Commercial License', 'Unlimited Revisions'),
-      ]},
-    ],
-  },
-  {
-    slug: 'furry-art', title: 'Furry Art', badge: 'AVATAR ART',
-    desc: 'Custom furry/VTuber character design, full-body illustration, expression sheet & VRM export.',
-    tiers: [
-      { price: 200, delivery: '5 Days', revisions: 2, features: [
-        ...inc('Custom Character', 'Bust/Half-Body Artwork', 'Basic Colors', 'High-Res PNG', 'Flat Color Rendering', 'Digital Sketch Approval', 'Simple Background', 'Commercial License', 'Web-Ready Export'),
-        ...exc('Full-Body', 'Expression Sheet', 'Reference Sheet', 'Badges/Avatars'),
-      ]},
-      { price: 350, delivery: '7–10 Days', revisions: 5, features: [
-        ...inc('Full-Body Character', 'Detailed Design', 'Expression Sheet', 'PSD Layers', 'Commercial License', 'Full Body + Dynamic Pose', 'Expression Sheet (6)', 'Cel-Shaded Rendering', 'Detailed Background Scene', 'PNG + PSD Layers', 'Print-Ready (300 DPI)', 'Social Media Variants'),
-        ...exc('Reference Sheet', 'Multiple Expressions', 'Badges/Avatars', 'VRM Export'),
-      ]},
-      { price: 600, delivery: '12–18 Days', revisions: 15, features: [
-        ...inc('Full Character Design', 'Reference Sheet', 'Multiple Expressions', 'Badges/Avatars', 'Commercial-Ready Files', 'VRM Export', 'Animated Loop', 'Full Body + Dynamic Action Pose', 'Fully Rendered Background', 'PNG + PSD + TIFF', 'Commercial + Resale License', 'Multiple Poses / Angles', 'Expression Sheet (12+)', 'Complete Reference Sheet', 'VRM / 3D Model Export', 'Animated Loop (GIF/WebM)', 'Cel-Shaded + Painted Hybrid', '4 Character Designs', 'Outfit Variants (3+)', 'Seasonal Variations', 'Custom Props & Weapons', 'Comic Panel Ready', 'Merchandise Mockups', 'Sticker Pack (10+)', 'Emote Pack'),
-      ]},
-    ],
-  },
-  {
-    slug: 'comic-books', title: 'Comic Books', badge: 'PUBLISHING',
-    desc: 'Full digital comics with cover art, character design, panel layout & online-ready formatting.',
-    tiers: [
-      { price: 299, priceNote: '/ 10 Pages', delivery: '7–10 Days', revisions: 2, features: [
-        ...inc('Cover + Up to 10 Pages', 'Basic Character Art', 'Panel Layouts', 'PDF + CBZ', 'Front Cover Art', '2 Character Designs', 'Commercial Rights', 'Black & White Inked', 'Standard Lettering', 'Basic SFX Bubbles'),
-        ...exc('Detailed Panels', 'Lettering', '50+ Pages', 'Digital-Ready Formatting'),
-      ]},
-      { price: 799, priceNote: '/ 50 Pages', delivery: '18–25 Days', revisions: 5, features: [
-        ...inc('Cover + Up to 50 Pages', 'Character Design', 'Detailed Panels', 'Lettering', 'Full Color', 'EPUB/Kindle', 'Front + Back Cover', '4 Character Designs', 'PDF + CBZ + EPUB', 'Full Commercial Rights', 'Professional Lettering', 'Custom SFX Design', 'Character Reference Sheets', 'Panel Layout Variations'),
-        ...exc('150 Pages', 'Cinematic Panels', 'Digital-Ready Formatting'),
-      ]},
-      { price: 1799, priceNote: '/ 150 Pages', delivery: '25–30 Days', revisions: 15, features: [
-        ...inc('Full 150-Page Issue', 'Cover Art', 'Character Designs', 'Cinematic Panels', 'Lettering', 'Digital-Ready Formatting', 'Marketing Kit', 'Full Wrap Cover + Variants', '6 Characters + Sheets', 'All Formats (PDF/CBZ/EPUB/PNG)', 'Commercial + Resale Rights', 'Full Color + Special FX', 'Kindle + ComiXology Ready', 'Full Wrap + Spine + Variants', 'Webtoon Vertical Scroll Export', 'Motion Comic Trailer (30s)', 'Sound FX Audio Layer', '8 Character Reference Sheets', 'World Building Bible', 'Cover Variants (4+)', 'Print-Ready (600 DPI CMYK)', 'Kickstarter Campaign Assets'),
-      ]},
-    ],
-  },
-  {
-    slug: 'e-books', title: 'E-Books & Indie Books', badge: 'PUBLISHING',
-    desc: 'Professional EPUB/Kindle formatting, 3D cover render, TOC & Amazon KDP optimization.',
-    tiers: [
-      { price: 200, delivery: '5–7 Days', revisions: 2, features: [
-        ...inc('eBook Formatting', 'Basic Cover', 'TOC', 'EPUB/KDP-Ready File', 'Front Cover & Spine', 'Kindle KDP Setup', '3D Digital Mockup', 'Basic Typography', 'Table of Contents', 'Metadata Optimization'),
-        ...exc('Professional Cover', 'Advanced Typography', '3D Cover Render', 'Print-Ready'),
-      ]},
-      { price: 400, delivery: '8–12 Days', revisions: 5, features: [
-        ...inc('Professional Cover', 'EPUB/Kindle Formatting', 'Typography', 'TOC', 'KDP Optimization', 'Interior Formatting', 'Up to 100 Pages', 'Advanced Typography', 'Custom Font Pairing', 'Chapter Headers', 'Drop Caps & Pull Quotes', 'Footnotes & Endnotes', 'Image Optimization (50+)'),
-        ...exc('3D Cover Render', 'Print-Ready Files', 'Advanced Typography'),
-      ]},
-      { price: 700, delivery: '15–20 Days', revisions: 15, features: [
-        ...inc('Premium Cover Design', '3D Cover Render', 'Full Interior Formatting', 'Advanced Typography', 'KDP Optimization', 'Print-Ready Files', 'Up to 250+ Pages', 'Premium Typography System', 'Custom Font Design', 'Chapter Headers (Custom Art)', 'Full Illustration Integration', 'Complex Layouts (Multi-Column)', 'Interactive Elements (ePub3)', 'Audiobook Setup (ACX)', 'Book Trailer Video (60s)', 'Amazon A+ Content', 'Book Marketing Kit', 'Press Release', 'Author Website Landing Page', 'Email Sequence (7 emails)', 'Launch Strategy Document', 'Beta Reader Report'),
-      ]},
-    ],
-  },
-  {
-    slug: 'indie-game', title: 'Indie Game Art', badge: 'GAME DEV',
-    desc: 'Unity/Unreal menus, inventory slots, health bars, minimap, sprite sheets & animated transitions.',
-    tiers: [
-      { price: 150, delivery: '6–8 Days', revisions: 2, features: [
-        ...inc('Basic Character/Prop Assets', 'Simple UI Elements', 'PNG Exports', 'Basic Icon Set', 'Button Designs', 'Health Bar', 'Inventory Slots', 'Web-Ready Formats'),
-        ...exc('Character Sheets', 'UI Kit', 'Sprite Assets', 'Style Guide'),
-      ]},
-      { price: 400, delivery: '12–18 Days', revisions: 5, features: [
-        ...inc('Character Sheets', 'Environment Props', 'UI Kit', 'Sprite Assets', 'Organized Exports', 'Game-Ready', 'Minimap Design', 'Menu Screens', 'HUD Elements', 'Icon Pack (50+)', 'Button States', 'Animated Transitions'),
-        ...exc('Complete Art Package', 'UI/HUD', 'Style Guide'),
-      ]},
-      { price: 900, delivery: '20–30 Days', revisions: 15, features: [
-        ...inc('Complete Art Package', 'Character Sheets', 'Environment Assets', 'UI/HUD', 'Sprite Sheets', 'Game-Ready Exports', 'Style Guide', 'Full UI/HUD Kit', 'Inventory System', 'Health Bars + Mana', 'Minimap + Compass', 'Main Menu Design', 'Settings Screens', 'Loading Screens', 'Pause Menu', 'Game Over Screens', 'Achievement Icons', 'Tutorial Graphics', 'Cutscene Storyboards', 'Character Portraits', 'Item Icons (200+)', 'Ability Icons', 'Marketing Assets', 'Steam Page Graphics'),
-      ]},
-    ],
-  },
-  {
-    slug: 'discord-bot', title: 'Discord Bot & Automation', badge: 'DEVELOPMENT',
-    desc: 'Custom slash commands, auto-moderation, verification flows, role management & cloud hosting.',
-    tiers: [
-      { price: 150, delivery: '4–6 Days', revisions: 2, features: [
-        ...inc('Custom Slash Commands', 'Basic Role Management', 'Simple Automation', 'GitHub Source', '3 Slash Commands', 'Auto-Moderation (basic)', 'Welcome Message', 'Role Assignment', 'Cloud Hosting (7 days)', 'Basic Logging', 'Help Command'),
-        ...exc('Auto-Moderation', 'Verification', 'Ticket Systems', '24/7 Hosting'),
-      ]},
-      { price: 300, delivery: '7–10 Days', revisions: 5, features: [
-        ...inc('Slash Commands', 'Auto-Moderation', 'Verification', 'Role Systems', 'Logging', '30-Day Hosting', '8 Slash Commands', 'Auto-Mod + Anti-Spam', 'Welcome + Goodbye + Logs', 'Reaction Roles + Auto-Assign', 'CAPTCHA Verification', 'Ticket System', 'Leveling System (XP)', 'Custom Commands (10)', 'Giveaway System', 'Reminder System', 'Starboard Feature'),
-        ...exc('Ticket Systems', 'Web3/Crypto Triggers', 'Database Integration', '24/7 Hosting'),
-      ]},
-      { price: 500, delivery: '12–18 Days', revisions: 15, features: [
-        ...inc('Advanced Automation', 'Moderation', 'Verification', 'Ticket Systems', 'Web3/Crypto Triggers', 'Database Integration', '24/7 Cloud Hosting', 'Custom Dashboard', 'Unlimited Slash Commands', 'Full Auto-Mod + AI Filter', 'Full Logging + Audit Trail', 'Advanced Role System', 'Lifetime Cloud Hosting', 'CAPTCHA + Phone Verify', 'Full Ticket + Transcript', 'Music + Radio + Queue', 'Custom Web Dashboard', '24/7 Hosting + SLA', 'Economy System (Coins/Shop)', 'Gamification (Quests/Achievements)', 'Polls & Surveys', 'Social Media Feeds', 'Twitch/YouTube Integration', 'AI Chat (Gemini API)', 'Image Generation', 'Multi-Language Support'),
-      ]},
-    ],
-  },
+  // {
+  //   slug: 'stream-overlays', title: 'Overlay & Stream Design', badge: 'STREAMING',
+  //   desc: '60fps animated screens, stinger transitions, alert boxes & custom chatboxes.',
+  //   tiers: [
+  //     { price: 89, delivery: '4 Days', revisions: 2, features: [
+  //       ...inc('Stream Overlay', 'Starting/Ending Screen', 'Basic Panels', 'OBS Import', '3 Overlay Scenes', 'Webcam Overlay', 'PNG + WebM Export', 'Basic Color Customization', 'Stream Title Templates', 'Basic Panel Graphics'),
+  //       ...exc('Animated Overlay', 'Alerts', 'Webcam Frame', 'Stinger Transition'),
+  //     ]},
+  //     { price: 149, delivery: '5–7 Days', revisions: 5, features: [
+  //       ...inc('Animated Overlay', 'Alerts', 'Webcam Frame', 'Chatbox', 'Stinger Transition', 'BRB/Starting Screens', 'Custom Sound FX', '6 Overlay Scenes', '3 Twitch Sub Badges', '3 Custom Emotes', 'Stream Panels', 'Donation Tracker', 'Social Media Banner Pack'),
+  //       ...exc('Multiple Scenes', '60FPS Animations', 'Custom HUD'),
+  //     ]},
+  //     { price: 249, delivery: '8–10 Days', revisions: 15, features: [
+  //       ...inc('Complete Animated Stream Package', 'Multiple Scenes', '60FPS Animations', 'Alerts', 'Chatbox', 'Stingers', 'Custom HUD', 'Emote Integration', 'Multi-Platform Setup', '10+ Overlay Scenes', 'Fully Animated Alerts', 'Full Widget Suite', 'All Screen States', 'All Formats + Source Files', 'Stinger Package (5 transitions)', 'Custom Sound FX (15+)', 'Goal + Poll + Timer Widgets', '10 Twitch Sub Badges', '10 Custom Emotes', 'Interactive Stream Deck Plugin', 'Custom OBS Profile', 'Animated Logo Intro', 'Stream Starting Countdown', 'Raid/Host Animations'),
+  //     ]},
+  //   ],
+  // },
+  // {
+  //   slug: 'digital-marketing', title: 'Digital Marketing', badge: 'MARKETING',
+  //   desc: 'Multi-channel digital marketing strategies that drive real conversions and measurable ROI.',
+  //   tiers: [
+  //     { price: 150, delivery: '5 Days', revisions: 2, features: [
+  //       ...inc('Social Media Strategy', 'Basic Content Plan', 'Hashtag Research', 'Profile Optimization', 'Google Search Console Setup', 'Basic Competitor Analysis', 'Monthly Ranking Report', 'XML Sitemap', 'Robots.txt Optimization'),
+  //       ...exc('Competitor Research', 'SEO Basics', 'Campaign Planning', 'Analytics'),
+  //     ]},
+  //     { price: 350, delivery: '10 Days', revisions: 5, features: [
+  //       ...inc('Content Strategy', 'Competitor Research', 'SEO Basics', 'Social Calendar', 'Campaign Planning', 'Profile Optimization', 'Hashtag Strategy', 'Google Ads Setup', '5 Ad Creatives', 'Backlink Acquisition (10)', 'Content Calendar (3 months)', 'Email Marketing Setup', 'Schema Markup', 'Monthly Analytics Reports'),
+  //       ...exc('Paid Campaign Strategy', 'Analytics/Reporting', 'Full Digital Strategy'),
+  //     ]},
+  //     { price: 700, delivery: '15 Days', revisions: 15, features: [
+  //       ...inc('Full Digital Strategy', 'SEO/Content Planning', 'Competitor Analysis', 'Paid Campaign Strategy', 'Analytics/Reporting Framework', 'Social Calendar', 'Influencer Outreach', '100+ Target Keywords', '15 Ad Creatives', 'Backlink Acquisition (30+)', 'Content Calendar (12 months)', 'Email Marketing Automation', 'Social Media Management', 'Conversion Rate Optimization', 'Advanced Analytics Dashboard', 'Influencer Partnerships', 'PR & Press Release', 'Video Marketing Strategy', 'TikTok/Reels Strategy', 'Podcast Marketing', 'Affiliate Program', 'Retargeting Campaigns', 'Dedicated Account Manager'),
+  //     ]},
+  //   ],
+  // },
+  // {
+  //   slug: 'video-animation', title: '3D Motion Graphics', badge: 'MOTION',
+  //   desc: 'Cinematic camera movement, particle FX, sound design & 4K video render.',
+  //   tiers: [
+  //     { price: 200, delivery: '5–7 Days', revisions: 2, features: [
+  //       ...inc('15-sec 3D Animation', 'Basic Camera Movement', 'Simple FX', '1080p Render', 'Royalty-Free Music', 'Standard Sound FX', 'Color Grading', 'Web-Ready Export', 'Basic Transitions'),
+  //       ...exc('Particle FX', 'Sound Design', '4K Render', 'Character Loops'),
+  //     ]},
+  //     { price: 400, delivery: '8–12 Days', revisions: 5, features: [
+  //       ...inc('30-sec Animation', 'Advanced Camera Work', 'Particle FX', 'Sound Design', '4K Render', 'Color Grading', '3 Scenes', 'Dynamic Camera Movement', 'Licensed Music Track', 'Multiple Camera Angles', 'Particle FX + Lighting'),
+  //       ...exc('Fluid Simulation', 'Character Loops', '60-sec Cinematic'),
+  //     ]},
+  //     { price: 700, delivery: '15–25 Days', revisions: 15, features: [
+  //       ...inc('60-sec Cinematic Animation', 'Fluid Simulation', 'Character Loops', 'Advanced FX', '4K Render', 'Original Score', 'Multi-Angle Cuts', '6+ Scenes', 'Cinematic Camera + Tracking', '4K HDR Render', '15s + 30s + 60s Cuts', 'Full Particle + VFX Suite', 'Custom Sound Design + Foley', '4K HDR + Vertical Cuts', 'Multi-Angle + Behind-Scenes', 'Motion Graphics Elements', 'Text Animations', 'Logo Animation', 'Social Media Cuts', 'Custom Music Composition'),
+  //     ]},
+  //   ],
+  // },
+  // {
+  //   slug: 'seo-optimization', title: 'Media SEO & Asset Delivery', badge: 'SEO',
+  //   desc: 'SEO optimization, asset compression, CDN delivery & performance optimization.',
+  //   tiers: [
+  //     { price: 100, delivery: '4 Days', revisions: 2, features: [
+  //       ...inc('WebP Conversion', 'Basic GLTF Compression', 'Asset Organization', 'JPG/PNG Optimization', 'Basic Image Compression', 'Asset Tagging', 'File Naming Convention'),
+  //       ...exc('CDN Configuration', 'Caching', 'AVIF Optimization'),
+  //     ]},
+  //     { price: 250, delivery: '6–8 Days', revisions: 5, features: [
+  //       ...inc('Advanced WebP Optimization', 'GLTF Compression', 'CDN Configuration', 'Caching', 'Asset Organization', 'Performance Report', 'Image Lazy Loading', 'Browser Caching Setup', 'Asset Versioning', 'Compression Audit'),
+  //       ...exc('Full Asset Pipeline', 'AVIF Optimization', '3D Asset Optimization'),
+  //     ]},
+  //     { price: 500, delivery: '10–14 Days', revisions: 15, features: [
+  //       ...inc('Full Asset Pipeline', 'Optimized GLTF/3D Assets', 'WebP/AVIF Optimization', 'CDN Delivery', 'Caching & Performance Optimization', 'Analytics Setup', 'Automated Compression', 'Multi-Format Export', 'Asset CDN Configuration', 'Performance Monitoring', 'Core Web Vitals Optimization', 'Lighthouse 90+ Score', 'Automated Asset Delivery', 'API-Based Asset Serving', 'Edge Caching', 'Real-Time Analytics', 'Custom Compression Profiles', 'Batch Processing', 'Priority Support'),
+  //     ]},
+  //   ],
+  // },
+  // {
+  //   slug: 'content-creation', title: 'Social Video & Reels', badge: 'VIDEO',
+  //   desc: 'TikTok/Reels vertical edits, subtitles, sound FX, meme overlays & montage.',
+  //   tiers: [
+  //     { price: 50, priceNote: '/ 1 Video', delivery: '4 Days', revisions: 2, features: [
+  //       ...inc('1 Vertical Video', 'Basic Cuts', 'Captions', 'Music', '9:16 Format', 'Platform Sizing', 'Basic Color Correction', 'MP4 Export'),
+  //       ...exc('Transitions', 'Sound FX', 'Hooks', 'Motion Graphics'),
+  //     ]},
+  //     { price: 150, priceNote: '/ 3 Videos', delivery: '6–8 Days', revisions: 5, features: [
+  //       ...inc('3 Short-Form Videos', 'Captions', 'Transitions', 'Sound FX', 'Hooks', 'Platform Sizing', 'Trend Research', 'Thumbnail Design', 'Color Grading', 'Music Licensing'),
+  //       ...exc('Animated Captions', 'Motion Graphics', '7 Videos'),
+  //     ]},
+  //     { price: 250, priceNote: '/ 7 Videos', delivery: '10–14 Days', revisions: 15, features: [
+  //       ...inc('7 Videos', 'Advanced Editing', 'Animated Captions', 'Motion Graphics', 'Sound Design', 'Platform Optimization', 'TikTok/Reels/Shorts Ready', 'Custom Thumbnails', 'Hook Strategy', 'A/B Testing', 'Content Calendar', 'Trend Analysis', 'Viral Format Adaptation', 'Custom Sound Design', 'Platform-Specific Edits', 'Analytics Tracking', 'Hashtag Strategy', 'Posting Schedule', 'Priority Support', 'Unlimited Revisions'),
+  //     ]},
+  //   ],
+  // },
+  // {
+  //   slug: 'social-branding', title: 'Social Kit & Headers', badge: 'BRANDING',
+  //   desc: 'YouTube, Twitter, Twitch banners, offline screens & thumbnail templates.',
+  //   tiers: [
+  //     { price: 100, delivery: '4 Days', revisions: 2, features: [
+  //       ...inc('1 Platform Header', 'Profile Assets', 'Matching Visuals', 'Web-Ready Formats', 'PNG + JPG Export', 'Basic Color Scheme', 'Profile Picture Design'),
+  //       ...exc('Multi-Platform Headers', 'Templates', 'Offline Screens'),
+  //     ]},
+  //     { price: 150, delivery: '5–6 Days', revisions: 5, features: [
+  //       ...inc('YouTube/X/Twitch/Discord Headers', 'Matching Visuals', 'Basic Templates', 'Profile Assets', '4 Platform Headers', 'Banner Designs', 'Profile Picture Suite', 'Color Consistency'),
+  //       ...exc('Offline Screens', 'Thumbnail Templates', 'Complete Kit'),
+  //     ]},
+  //     { price: 200, delivery: '7–9 Days', revisions: 15, features: [
+  //       ...inc('Complete Multi-Platform Kit', 'Headers', 'Banners', 'Offline Screens', 'Thumbnail Templates', 'Profile Assets', 'All Major Platforms', 'Consistent Branding', 'Custom Thumbnail Templates', 'Stream Offline Screens', 'BRB/Starting Screens', 'Highlight Covers', 'Story Templates', 'Post Templates', 'Carousel Templates', 'Animated Elements', 'Source Files (PSD/AI)', 'Brand Guidelines', 'Commercial License', 'Unlimited Revisions'),
+  //     ]},
+  //   ],
+  // },
+  // {
+  //   slug: 'furry-art', title: 'Furry Art', badge: 'AVATAR ART',
+  //   desc: 'Custom furry/VTuber character design, full-body illustration, expression sheet & VRM export.',
+  //   tiers: [
+  //     { price: 200, delivery: '5 Days', revisions: 2, features: [
+  //       ...inc('Custom Character', 'Bust/Half-Body Artwork', 'Basic Colors', 'High-Res PNG', 'Flat Color Rendering', 'Digital Sketch Approval', 'Simple Background', 'Commercial License', 'Web-Ready Export'),
+  //       ...exc('Full-Body', 'Expression Sheet', 'Reference Sheet', 'Badges/Avatars'),
+  //     ]},
+  //     { price: 350, delivery: '7–10 Days', revisions: 5, features: [
+  //       ...inc('Full-Body Character', 'Detailed Design', 'Expression Sheet', 'PSD Layers', 'Commercial License', 'Full Body + Dynamic Pose', 'Expression Sheet (6)', 'Cel-Shaded Rendering', 'Detailed Background Scene', 'PNG + PSD Layers', 'Print-Ready (300 DPI)', 'Social Media Variants'),
+  //       ...exc('Reference Sheet', 'Multiple Expressions', 'Badges/Avatars', 'VRM Export'),
+  //     ]},
+  //     { price: 600, delivery: '12–18 Days', revisions: 15, features: [
+  //       ...inc('Full Character Design', 'Reference Sheet', 'Multiple Expressions', 'Badges/Avatars', 'Commercial-Ready Files', 'VRM Export', 'Animated Loop', 'Full Body + Dynamic Action Pose', 'Fully Rendered Background', 'PNG + PSD + TIFF', 'Commercial + Resale License', 'Multiple Poses / Angles', 'Expression Sheet (12+)', 'Complete Reference Sheet', 'VRM / 3D Model Export', 'Animated Loop (GIF/WebM)', 'Cel-Shaded + Painted Hybrid', '4 Character Designs', 'Outfit Variants (3+)', 'Seasonal Variations', 'Custom Props & Weapons', 'Comic Panel Ready', 'Merchandise Mockups', 'Sticker Pack (10+)', 'Emote Pack'),
+  //     ]},
+  //   ],
+  // },
+  // {
+  //   slug: 'comic-books', title: 'Comic Books', badge: 'PUBLISHING',
+  //   desc: 'Full digital comics with cover art, character design, panel layout & online-ready formatting.',
+  //   tiers: [
+  //     { price: 299, priceNote: '/ 10 Pages', delivery: '7–10 Days', revisions: 2, features: [
+  //       ...inc('Cover + Up to 10 Pages', 'Basic Character Art', 'Panel Layouts', 'PDF + CBZ', 'Front Cover Art', '2 Character Designs', 'Commercial Rights', 'Black & White Inked', 'Standard Lettering', 'Basic SFX Bubbles'),
+  //       ...exc('Detailed Panels', 'Lettering', '50+ Pages', 'Digital-Ready Formatting'),
+  //     ]},
+  //     { price: 799, priceNote: '/ 50 Pages', delivery: '18–25 Days', revisions: 5, features: [
+  //       ...inc('Cover + Up to 50 Pages', 'Character Design', 'Detailed Panels', 'Lettering', 'Full Color', 'EPUB/Kindle', 'Front + Back Cover', '4 Character Designs', 'PDF + CBZ + EPUB', 'Full Commercial Rights', 'Professional Lettering', 'Custom SFX Design', 'Character Reference Sheets', 'Panel Layout Variations'),
+  //       ...exc('150 Pages', 'Cinematic Panels', 'Digital-Ready Formatting'),
+  //     ]},
+  //     { price: 1799, priceNote: '/ 150 Pages', delivery: '25–30 Days', revisions: 15, features: [
+  //       ...inc('Full 150-Page Issue', 'Cover Art', 'Character Designs', 'Cinematic Panels', 'Lettering', 'Digital-Ready Formatting', 'Marketing Kit', 'Full Wrap Cover + Variants', '6 Characters + Sheets', 'All Formats (PDF/CBZ/EPUB/PNG)', 'Commercial + Resale Rights', 'Full Color + Special FX', 'Kindle + ComiXology Ready', 'Full Wrap + Spine + Variants', 'Webtoon Vertical Scroll Export', 'Motion Comic Trailer (30s)', 'Sound FX Audio Layer', '8 Character Reference Sheets', 'World Building Bible', 'Cover Variants (4+)', 'Print-Ready (600 DPI CMYK)', 'Kickstarter Campaign Assets'),
+  //     ]},
+  //   ],
+  // },
+  // {
+  //   slug: 'e-books', title: 'E-Books & Indie Books', badge: 'PUBLISHING',
+  //   desc: 'Professional EPUB/Kindle formatting, 3D cover render, TOC & Amazon KDP optimization.',
+  //   tiers: [
+  //     { price: 200, delivery: '5–7 Days', revisions: 2, features: [
+  //       ...inc('eBook Formatting', 'Basic Cover', 'TOC', 'EPUB/KDP-Ready File', 'Front Cover & Spine', 'Kindle KDP Setup', '3D Digital Mockup', 'Basic Typography', 'Table of Contents', 'Metadata Optimization'),
+  //       ...exc('Professional Cover', 'Advanced Typography', '3D Cover Render', 'Print-Ready'),
+  //     ]},
+  //     { price: 400, delivery: '8–12 Days', revisions: 5, features: [
+  //       ...inc('Professional Cover', 'EPUB/Kindle Formatting', 'Typography', 'TOC', 'KDP Optimization', 'Interior Formatting', 'Up to 100 Pages', 'Advanced Typography', 'Custom Font Pairing', 'Chapter Headers', 'Drop Caps & Pull Quotes', 'Footnotes & Endnotes', 'Image Optimization (50+)'),
+  //       ...exc('3D Cover Render', 'Print-Ready Files', 'Advanced Typography'),
+  //     ]},
+  //     { price: 700, delivery: '15–20 Days', revisions: 15, features: [
+  //       ...inc('Premium Cover Design', '3D Cover Render', 'Full Interior Formatting', 'Advanced Typography', 'KDP Optimization', 'Print-Ready Files', 'Up to 250+ Pages', 'Premium Typography System', 'Custom Font Design', 'Chapter Headers (Custom Art)', 'Full Illustration Integration', 'Complex Layouts (Multi-Column)', 'Interactive Elements (ePub3)', 'Audiobook Setup (ACX)', 'Book Trailer Video (60s)', 'Amazon A+ Content', 'Book Marketing Kit', 'Press Release', 'Author Website Landing Page', 'Email Sequence (7 emails)', 'Launch Strategy Document', 'Beta Reader Report'),
+  //     ]},
+  //   ],
+  // },
+  // {
+  //   slug: 'indie-game', title: 'Indie Game Art', badge: 'GAME DEV',
+  //   desc: 'Unity/Unreal menus, inventory slots, health bars, minimap, sprite sheets & animated transitions.',
+  //   tiers: [
+  //     { price: 150, delivery: '6–8 Days', revisions: 2, features: [
+  //       ...inc('Basic Character/Prop Assets', 'Simple UI Elements', 'PNG Exports', 'Basic Icon Set', 'Button Designs', 'Health Bar', 'Inventory Slots', 'Web-Ready Formats'),
+  //       ...exc('Character Sheets', 'UI Kit', 'Sprite Assets', 'Style Guide'),
+  //     ]},
+  //     { price: 400, delivery: '12–18 Days', revisions: 5, features: [
+  //       ...inc('Character Sheets', 'Environment Props', 'UI Kit', 'Sprite Assets', 'Organized Exports', 'Game-Ready', 'Minimap Design', 'Menu Screens', 'HUD Elements', 'Icon Pack (50+)', 'Button States', 'Animated Transitions'),
+  //       ...exc('Complete Art Package', 'UI/HUD', 'Style Guide'),
+  //     ]},
+  //     { price: 900, delivery: '20–30 Days', revisions: 15, features: [
+  //       ...inc('Complete Art Package', 'Character Sheets', 'Environment Assets', 'UI/HUD', 'Sprite Sheets', 'Game-Ready Exports', 'Style Guide', 'Full UI/HUD Kit', 'Inventory System', 'Health Bars + Mana', 'Minimap + Compass', 'Main Menu Design', 'Settings Screens', 'Loading Screens', 'Pause Menu', 'Game Over Screens', 'Achievement Icons', 'Tutorial Graphics', 'Cutscene Storyboards', 'Character Portraits', 'Item Icons (200+)', 'Ability Icons', 'Marketing Assets', 'Steam Page Graphics'),
+  //     ]},
+  //   ],
+  // },
+  // {
+  //   slug: 'discord-bot', title: 'Discord Bot & Automation', badge: 'DEVELOPMENT',
+  //   desc: 'Custom slash commands, auto-moderation, verification flows, role management & cloud hosting.',
+  //   tiers: [
+  //     { price: 150, delivery: '4–6 Days', revisions: 2, features: [
+  //       ...inc('Custom Slash Commands', 'Basic Role Management', 'Simple Automation', 'GitHub Source', '3 Slash Commands', 'Auto-Moderation (basic)', 'Welcome Message', 'Role Assignment', 'Cloud Hosting (7 days)', 'Basic Logging', 'Help Command'),
+  //       ...exc('Auto-Moderation', 'Verification', 'Ticket Systems', '24/7 Hosting'),
+  //     ]},
+  //     { price: 300, delivery: '7–10 Days', revisions: 5, features: [
+  //       ...inc('Slash Commands', 'Auto-Moderation', 'Verification', 'Role Systems', 'Logging', '30-Day Hosting', '8 Slash Commands', 'Auto-Mod + Anti-Spam', 'Welcome + Goodbye + Logs', 'Reaction Roles + Auto-Assign', 'CAPTCHA Verification', 'Ticket System', 'Leveling System (XP)', 'Custom Commands (10)', 'Giveaway System', 'Reminder System', 'Starboard Feature'),
+  //       ...exc('Ticket Systems', 'Web3/Crypto Triggers', 'Database Integration', '24/7 Hosting'),
+  //     ]},
+  //     { price: 500, delivery: '12–18 Days', revisions: 15, features: [
+  //       ...inc('Advanced Automation', 'Moderation', 'Verification', 'Ticket Systems', 'Web3/Crypto Triggers', 'Database Integration', '24/7 Cloud Hosting', 'Custom Dashboard', 'Unlimited Slash Commands', 'Full Auto-Mod + AI Filter', 'Full Logging + Audit Trail', 'Advanced Role System', 'Lifetime Cloud Hosting', 'CAPTCHA + Phone Verify', 'Full Ticket + Transcript', 'Music + Radio + Queue', 'Custom Web Dashboard', '24/7 Hosting + SLA', 'Economy System (Coins/Shop)', 'Gamification (Quests/Achievements)', 'Polls & Surveys', 'Social Media Feeds', 'Twitch/YouTube Integration', 'AI Chat (Gemini API)', 'Image Generation', 'Multi-Language Support'),
+  //     ]},
+  //   ],
+  // },
   {
     slug: 'ai-saas', title: 'AI SaaS Product & Web App', badge: 'AI & TECH',
     desc: 'Full-stack AI web app with Gemini API, user auth, subscription billing & dashboard.',

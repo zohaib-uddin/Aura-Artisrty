@@ -989,1006 +989,1006 @@ export const AURA_SERVICES: AuraService[] = [
       }
     ]
   },
-  {
-    id: 's7',
-    slug: 'stream-overlays',
-    title: 'Overlay & Stream Design',
-    description: 'Custom stream overlays and packages that enhance the visual appeal of your live streaming content; a professional and immersive streaming experience that captivates your audience and sets you apart from the rest.',
-    category: 'Streaming',
-    gradient: 'blurple',
-    iconName: 'Tv',
-    priceRange: '$150 - $450 USD',
-    popular: true,
-    badge: 'SERVICE // BROADCAST DECK',
-    heroCopy: 'custom stream overlays and packages that enhance the visual appeal of your live streaming content; a professional and immersive streaming experience that captivates your audience and sets you apart from the rest',
-    briefParagraphs: [
-      'Overlays tailored to your unique brand and streaming style create an immediate professional impression that retains viewers and drives channel subscriptions.',
-      'Branding elements like logos, colors, and graphics incorporated into webcam frames, chat boxes, alerts, and banners ensure a cohesive, television-grade broadcasting identity across OBS Studio, Streamlabs, and Twitch.'
-    ],
-    process: [
-      { number: '01', title: 'Brand Audit', description: 'Analyzing your channel logo, color palette, broadcast tone, and community culture.', iconName: 'Compass' },
-      { number: '02', title: 'Kit Design', description: 'Designing modular 1080p/4K webcam HUD frames, chat boxes, alert badges, and banner panels.', iconName: 'Layout' },
-      { number: '03', title: 'Animation Pass', description: 'Rendering smooth 60fps WEBM stinger transitions, reactive alert pops, and loop animations.', iconName: 'Film' },
-      { number: '04', title: 'OBS Setup Guide', description: 'One-click OBS scene collection import files, asset sizing docs, and video walkthroughs.', iconName: 'Radio' }
-    ],
-    faq: [
-      { id: 'faq-s1', question: 'Do you match my existing logo?', answer: 'Yes! We start with a full channel brand audit to seamlessly match your logo, typography, and color palette.' },
-      { id: 'faq-s2', question: 'Which software works with your overlays?', answer: 'Our overlay packages are 100% compatible with OBS Studio, Streamlabs Desktop, Twitch Studio, and vMix.' },
-      { id: 'faq-s3', question: 'Can I add individual scenes later?', answer: 'Absolutely. You can order standalone scenes or upgrade from a static package to fully animated 60fps loops anytime.' },
-      { id: 'faq-s4', question: 'Do animated overlays cause broadcast lag?', answer: 'No. All animated assets are encoded in lightweight GPU-accelerated WEBM files optimized for zero frame drop performance.' }
-    ],
-    mood: {
-      primaryGlow: '#22c55e',
-      secondaryGlow: '#8b5cf6',
-      particleGlyphs: ['📺', '📻', '⚡', '░', '▒', '▓'],
-      gridStyle: 'dots'
-    },
-    streamOverlayScenes: [
-      {
-        id: 'scene-1',
-        title: 'Starting Soon Screen',
-        sceneType: 'Starting Soon',
-        isAnimated: true,
-        staticPrice: 150,
-        animatedPrice: 250,
-        previewSkin: 'from-emerald-950 via-green-900 to-black',
-        layoutBlocks: ['COUNTDOWN TIMER 05:00', 'SOCIAL ROTATOR', 'COMMUNITY ALERTS BAR'],
-        contentsList: ['Animated WEBM 60FPS Screen', 'OBS Scene Collection Import', 'Custom Stinger Transition', 'Sound FX Loop']
-      },
-      {
-        id: 'scene-2',
-        title: 'Be Right Back Screen',
-        sceneType: 'Right Back',
-        isAnimated: true,
-        staticPrice: 150,
-        animatedPrice: 250,
-        previewSkin: 'from-purple-950 via-violet-900 to-black',
-        layoutBlocks: ['BRB VIDEO LOOP', 'CHAT BOX DOCK', 'SPOTIFY MUSIC HUD'],
-        contentsList: ['BRB WEBM Loop Screen', 'Transparent Chat Overlay', 'Music Widget Integration', 'Sound FX Loop']
-      },
-      {
-        id: 'scene-3',
-        title: 'Stream Ending Screen',
-        sceneType: 'Ending Soon',
-        isAnimated: false,
-        staticPrice: 150,
-        animatedPrice: 250,
-        previewSkin: 'from-teal-950 via-slate-900 to-black',
-        layoutBlocks: ['CREDITS ROLL', 'TOP DONATOR SLIDER', 'NEXT SCHEDULE DATE'],
-        contentsList: ['Stream End Card', 'Credits Roll Generator', 'Social Handles Banner', 'Matching Offline Graphics']
-      },
-      {
-        id: 'scene-4',
-        title: 'Intermission & Podcast',
-        sceneType: 'Intermission',
-        isAnimated: true,
-        staticPrice: 150,
-        animatedPrice: 250,
-        previewSkin: 'from-emerald-900 via-black to-purple-950',
-        layoutBlocks: ['WEBCAM FRAME 16:9', 'LIVE CHAT STREAM', 'RECENT SUB GOAL BAR'],
-        contentsList: ['Intermission Overlay', 'Chat Box Theme', 'Sub Goal Tracker', 'Guest Webcam Frame']
-      },
-      {
-        id: 'scene-5',
-        title: 'Pro Gameplay HUD',
-        sceneType: 'Gameplay HUD',
-        isAnimated: true,
-        staticPrice: 150,
-        animatedPrice: 250,
-        previewSkin: 'from-green-950 via-black to-slate-900',
-        layoutBlocks: ['COMPACT CAM HUD', 'MINI EVENT TICKER', 'KILL / WIN COUNTER'],
-        contentsList: ['Minimalist Webcam Frame', 'Mini Event Ticker Bar', 'Kill/Win Counter Asset', 'Alert Anchor Points']
-      },
-      {
-        id: 'scene-6',
-        title: 'Just Chatting Lounge',
-        sceneType: 'Just Chatting',
-        isAnimated: true,
-        staticPrice: 150,
-        animatedPrice: 250,
-        previewSkin: 'from-violet-900 via-purple-950 to-emerald-950',
-        layoutBlocks: ['CENTER CAM FRAME', 'FULL HEIGHT CHAT', 'TIP & SUB GOAL BARS'],
-        contentsList: ['Centered WebGL Frame', 'Full Height Chat Box', 'Tip & Sub Goal Bars', 'Background Particle Loop']
-      },
-      {
-        id: 'scene-7',
-        title: 'Reactive Alert Stack',
-        sceneType: 'Alert Stack',
-        isAnimated: true,
-        staticPrice: 150,
-        animatedPrice: 250,
-        previewSkin: 'from-fuchsia-950 via-pink-950 to-black',
-        layoutBlocks: ['FOLLOW POP', 'SUB ANIME FLASH', 'DONATION HYPER BURST'],
-        contentsList: ['8 Custom Reactive Alerts', 'Sound Effect SFX Pack', 'Browser Source URL', 'Streamlabs / Streamelements Config']
-      },
-      {
-        id: 'scene-8',
-        title: 'Offline Channel Banner',
-        sceneType: 'Offline',
-        isAnimated: false,
-        staticPrice: 150,
-        animatedPrice: 250,
-        previewSkin: 'from-slate-900 via-black to-emerald-950',
-        layoutBlocks: ['WEEKLY SCHEDULE GRID', 'DISCORD QR CODE', 'SERIES HIGHLIGHTS'],
-        contentsList: ['Twitch Offline Banner', 'YouTube Header Banner', 'Twitter/X Header Banner', 'Discord Server Banner']
-      }
-    ]
-  },
-  {
-    id: 's8',
-    slug: 'digital-marketing',
-    title: 'Digital Marketing',
-    description: 'In today\'s digital landscape, effective digital marketing is essential for businesses to reach and engage their target audience; comprehensive services to grow your online presence, drive traffic, and achieve your marketing goals; a customized strategy that aligns with your business objectives and delivers measurable results.',
-    category: 'Marketing',
-    gradient: 'aurora',
-    iconName: 'Megaphone',
-    priceRange: '$70 - $260/mo USD',
-    popular: true,
-    badge: 'SERVICE // GROWTH ENGINE',
-    heroCopy: 'in today\'s digital landscape, effective digital marketing is essential for businesses to reach and engage their target audience; comprehensive services to grow your online presence, drive traffic, and achieve your marketing goals; a customized strategy that aligns with your business objectives and delivers measurable results',
-    briefParagraphs: [
-      'Whether you need assistance with a specific channel or a comprehensive growth plan, we have the expertise to help your creative business or studio thrive.',
-      'Strategy plus content plus paid ad campaigns plus transparent reporting in one unified growth engine designed to convert casual scrollers into loyal customers.'
-    ],
-    process: [
-      { number: '01', title: 'Audit & Goals', description: 'Auditing current social presence, target demographics, competitor positioning, and conversion goals.', iconName: 'Compass' },
-      { number: '02', title: 'Strategy & Channels', description: 'Building custom multi-channel funnels across Meta, TikTok, Twitter/X, and YouTube.', iconName: 'Target' },
-      { number: '03', title: 'Content Engine', description: 'Producing 30 creative platform-native posts monthly with custom graphics and copywriting.', iconName: 'Zap' },
-      { number: '04', title: 'Ads & Optimization', description: 'Running targeted Meta and TikTok ad campaigns with A/B testing, trending audio, and hashtag strategies.', iconName: 'BarChart' },
-      { number: '05', title: 'Report & Scale', description: 'Monthly analytics review showing reach, click-through rates, ROAS, and next sprint roadmap.', iconName: 'TrendingUp' }
-    ],
-    faq: [
-      { id: 'faq-m1', question: 'How fast will I see results?', answer: 'Paid ad campaigns deliver traffic and leads within 24-48 hours, while organic social momentum builds substantially within 14 to 30 days.' },
-      { id: 'faq-m2', question: 'Do I need to provide photos or graphics?', answer: 'No! Our internal design studio creates all visual banners, 3D product renders, video reels, and post graphics.' },
-      { id: 'faq-m3', question: 'Is there a long-term contract?', answer: 'No. All marketing sprints run month-to-month so you maintain complete flexibility over your growth budget.' },
-      { id: 'faq-m4', question: 'Do you manage paid ad budgets directly?', answer: 'Yes, we set up, target, optimize, and report on Meta and TikTok ad campaigns within your agreed ad spend limits.' }
-    ],
-    mood: {
-      primaryGlow: '#06b6d4',
-      secondaryGlow: '#ec4899',
-      particleGlyphs: ['📊', '📈', '%', '🚀', '⚡', '🎯'],
-      gridStyle: 'dots'
-    },
-    marketingPackages: [
-      {
-        id: 'mp-1',
-        title: 'Twitter / X Growth Sprint',
-        platform: 'Twitter/X',
-        monthlyPrice: 120,
-        features: [
-          '30 creative posts a month',
-          'posting on marketplaces',
-          'engaging hashtags',
-          'organic reach',
-          'engaging post content',
-          'Daily engagement & reply threads',
-          'Monthly performance report'
-        ]
-      },
-      {
-        id: 'mp-2',
-        title: 'Facebook Fan & Ad Engine',
-        platform: 'Facebook',
-        monthlyPrice: 150,
-        features: [
-          '30 creative posts a month',
-          'posting on marketplaces',
-          'two meta ad campaigns',
-          'engaging hashtags',
-          'organic reach',
-          'engaging post content',
-          'ad campaigns',
-          'Facebook Group management'
-        ]
-      },
-      {
-        id: 'mp-3',
-        title: 'Instagram Reels & Grid Kit',
-        platform: 'Instagram',
-        monthlyPrice: 150,
-        features: [
-          '30 creative posts a month',
-          'posting on marketplaces',
-          'two meta ad campaigns',
-          'engaging hashtags',
-          'organic reach',
-          'engaging post content',
-          'ad campaigns',
-          'Carousel & Reels creative design'
-        ]
-      },
-      {
-        id: 'mp-4',
-        title: 'Social Media Full Stack',
-        platform: 'Full Stack',
-        monthlyPrice: 260,
-        badge: 'MOST POPULAR',
-        features: [
-          '30 creative posts a month',
-          'posting on marketplaces',
-          'two meta ad campaigns',
-          'engaging hashtags',
-          'organic reach',
-          'engaging post content',
-          'ad campaigns',
-          'Cross-platform syndication (X, FB, IG, TikTok)',
-          'Dedicated growth strategist & monthly call'
-        ]
-      }
-    ],
-    marketingCampaigns: [
-      {
-        id: 'mc-1',
-        title: 'Valkyrie VTuber Launch',
-        client: 'Valkyrie Channel',
-        platform: 'TikTok',
-        beforeStat: '1.2k reach',
-        afterStat: '84k reach',
-        metricLabel: '+6,900% Organic Views',
-        gradientSkin: 'from-pink-600 via-purple-700 to-indigo-950',
-        summary: 'Short-form viral 3D avatar clips paired with trending audio hooks and targeted hashtag syndication.',
-        tactics: ['Trending Audio Sync', '3D Clip Highlights', 'TikTok FYP Hashtags']
-      },
-      {
-        id: 'mc-2',
-        title: 'Aether Game Studio Drop',
-        client: 'Aether Games',
-        platform: 'Meta',
-        beforeStat: '1.4x ROAS',
-        afterStat: '4.8x ROAS',
-        metricLabel: '+340% Ad Conversion',
-        gradientSkin: 'from-cyan-600 via-blue-700 to-black',
-        summary: 'Targeted Facebook & Instagram video ad campaign featuring 3D gameplay trailers and retargeting funnels.',
-        tactics: ['Meta Pixel Funnel', 'Lookalike Audiences', 'A/B Creative Testing']
-      },
-      {
-        id: 'mc-3',
-        title: 'CyberKitsune Brand Blitz',
-        client: 'CyberKitsune Studio',
-        platform: 'X',
-        beforeStat: '250 retweets',
-        afterStat: '3.4k retweets',
-        metricLabel: '+1,260% X Engagement',
-        gradientSkin: 'from-amber-500 via-rose-600 to-purple-950',
-        summary: 'Interactive daily teaser threads, giveaway mechanics, and high-contrast motion graphic banners.',
-        tactics: ['Daily Thread Drops', 'Art Giveaway Funnel', 'Marketplace Cross-Posting']
-      },
-      {
-        id: 'mc-4',
-        title: 'Hyperion DAO Token Drop',
-        client: 'Hyperion Web3',
-        platform: 'YouTube',
-        beforeStat: '500 views',
-        afterStat: '18.2k views',
-        metricLabel: '+3,540% Subscriber Gain',
-        gradientSkin: 'from-emerald-600 via-teal-800 to-black',
-        summary: '3D cinematic explainer video series paired with YouTube Shorts and creator collaboration plugs.',
-        tactics: ['YouTube Shorts Engine', 'SEO Keyword Titles', 'Creator Collabs']
-      },
-      {
-        id: 'mc-5',
-        title: 'Kuro Streetwear Drop',
-        client: 'Vogue Cyberwear',
-        platform: 'Meta',
-        beforeStat: '$2.5k sales',
-        afterStat: '$28.4k sales',
-        metricLabel: '+1,036% Sales Volume',
-        gradientSkin: 'from-fuchsia-600 via-pink-700 to-purple-950',
-        summary: 'High-converting Instagram Carousel ads showcasing 3D streetwear renders and limited time discount countdowns.',
-        tactics: ['Instagram Reels Ads', 'Dynamic Carousel', 'FOMO Timer Offer']
-      },
-      {
-        id: 'mc-6',
-        title: 'Solaris VTuber World',
-        client: 'Solaris Media',
-        platform: 'TikTok',
-        beforeStat: '800 follows',
-        afterStat: '24.5k follows',
-        metricLabel: '+2,960% Follower Growth',
-        gradientSkin: 'from-violet-600 via-indigo-800 to-slate-950',
-        summary: 'Daily 15-second VTuber banter snippets with interactive comment reply videos and live stream promos.',
-        tactics: ['Video Comment Replies', 'Daily Post Cadence', 'Live Stream Plugs']
-      }
-    ]
-  },
-  {
-    id: 's9',
-    slug: 'video-animation',
-    title: '3D Motion Graphics',
-    description: 'Fluid simulation, character loops, VJ loops, and broadcast intros.',
-    category: 'Animation',
-    gradient: 'aurora',
-    iconName: 'Film',
-    priceRange: '$600 - $2,800',
-  },
-  {
-    id: 's10',
-    slug: 'seo-optimization',
-    title: 'Media SEO & Asset Delivery',
-    description: '3D GLTF compression, WebP optimization, and instant CDN asset delivery.',
-    category: 'Optimization',
-    gradient: 'gold',
-    iconName: 'Zap',
-    priceRange: '$200 - $800',
-  },
-  {
-    id: 's11',
-    slug: 'content-creation',
-    title: 'Social Video & Reels',
-    description: 'Short-form 3D vertical reels, TikTok hooks, and YouTube video openers.',
-    category: 'Social',
-    gradient: 'nebula',
-    iconName: 'Video',
-    priceRange: '$300 - $1,200',
-  },
-  {
-    id: 's12',
-    slug: 'social-branding',
-    title: 'Social Kit & Headers',
-    description: 'Matching header art for X/Twitter, YouTube, Discord server banners, and Reddit.',
-    category: 'Social',
-    gradient: 'blurple',
-    iconName: 'Share2',
-    priceRange: '$180 - $550',
-  },
-  {
-    id: 's13',
-    slug: 'furry-art',
-    title: 'Furry Art',
-    description: 'custom furry character design that turns your fursona into unforgettable art; reference sheets, avatars, and badges crafted with personality, story, and pride',
-    category: 'Avatars & Art',
-    gradient: 'sunset',
-    iconName: 'Sparkles',
-    popular: true,
-    badge: 'SERVICE // FURRY REALMS',
-    priceRange: '$150 - $270 USD',
-    heroCopy: 'custom furry character design that turns your fursona into unforgettable art; reference sheets, avatars, and badges crafted with personality, story, and pride',
-    briefParagraphs: [
-      'Express your fursona with precision craftsmanship. From full multi-view reference sheets to Discord emote badges and VTuber-ready VRM files, we bring your character to life.',
-      'Our studio specializes in anthro character design, vibrant fur gradient palettes, anatomical expression sheets, and high-resolution digital artwork.'
-    ],
-    process: [
-      { number: '01', title: 'Species & Soul', description: 'Defining species, personality traits, backstory lore, and custom color meaning.', iconName: 'Compass' },
-      { number: '02', title: 'Sketch Concepts', description: 'Three distinct silhouette directions exploring pose dynamics and anatomy.', iconName: 'PenTool' },
-      { number: '03', title: 'Full Ref Sheet', description: 'Front, side, and back orthographic views with expression row and hex palette chips.', iconName: 'Layers' },
-      { number: '04', title: 'Variants Kit', description: 'Avatar square crops, badge emotes, and VTuber-ready layer separation export.', iconName: 'Zap' }
-    ],
-    faq: [
-      { id: 'faq-f1', question: 'What views are included in a full ref sheet?', answer: 'Our standard reference sheet includes front view, back view, 3 head expression portraits, a close-up eye/paw detail box, and a 5-color palette chip row.' },
-      { id: 'faq-f2', question: 'Can I add custom accessories or clothing toggles?', answer: 'Yes! Toggles for jackets, weapons, jewelry, or alternate fur patterns can be added as modular layer options.' },
-      { id: 'faq-f3', question: 'Is the character export VTuber or VRM ready?', answer: 'We deliver clean, PSD/PNG layer-separated files ready for Live2D rigging or 3D VRM modeling in Blender.' },
-      { id: 'faq-f4', question: 'Do I own full commercial rights to my fursona art?', answer: '100% yes! You receive complete commercial rights to use your fursona on stream, merchandise, and social media.' }
-    ],
-    mood: {
-      primaryGlow: '#ec4899',
-      secondaryGlow: '#8b5cf6',
-      particleGlyphs: ['🐾', '✨', '🦊', '💖', '🐾', '✦'],
-      gridStyle: 'cyber'
-    },
-    furryCharacters: [
-      {
-        id: 'fc-1',
-        title: 'Cyber Kitsune Vixen',
-        species: 'fox',
-        rarity: 'MYTHIC',
-        upvotes: 284,
-        avatarIcon: '🦊',
-        bgGradient: 'from-pink-950 via-purple-900 to-indigo-950',
-        traits: [
-          { trait_type: 'Species', value: 'Cyber Fox' },
-          { trait_type: 'Ears', value: 'Neon Glowing Tips' },
-          { trait_type: 'Fur', value: 'Magenta-Cyan Gradient' }
-        ],
-        bustPriceUSD: 150,
-        fullBodyAddonUSD: 80,
-        chibiAddonUSD: 40
-      },
-      {
-        id: 'fc-2',
-        title: 'Aether Celestial Dragon',
-        species: 'dragon',
-        rarity: 'LEGENDARY',
-        upvotes: 219,
-        avatarIcon: '🐉',
-        bgGradient: 'from-amber-950 via-purple-950 to-slate-950',
-        traits: [
-          { trait_type: 'Species', value: 'Celestial Dragon' },
-          { trait_type: 'Horns', value: 'Crystal Obsidian' },
-          { trait_type: 'Fur', value: 'Deep Nebula Violet' }
-        ],
-        bustPriceUSD: 150,
-        fullBodyAddonUSD: 80,
-        chibiAddonUSD: 40
-      },
-      {
-        id: 'fc-3',
-        title: 'Neon Lynx Operative',
-        species: 'cat',
-        rarity: 'EPIC',
-        upvotes: 176,
-        avatarIcon: '🐱',
-        bgGradient: 'from-violet-950 via-pink-900 to-black',
-        traits: [
-          { trait_type: 'Species', value: 'Shadow Lynx' },
-          { trait_type: 'Visor', value: 'Tactical Holo-Mask' },
-          { trait_type: 'Fur', value: 'Charcoal Black & Gold' }
-        ],
-        bustPriceUSD: 150,
-        fullBodyAddonUSD: 80,
-        chibiAddonUSD: 40
-      },
-      {
-        id: 'fc-4',
-        title: 'Shadow Alpha Wolf',
-        species: 'wolf',
-        rarity: 'LEGENDARY',
-        upvotes: 312,
-        avatarIcon: '🐺',
-        bgGradient: 'from-blue-950 via-slate-900 to-purple-950',
-        traits: [
-          { trait_type: 'Species', value: 'Dire Wolf' },
-          { trait_type: 'Armor', value: 'Cybernetic Shoulder Plates' },
-          { trait_type: 'Fur', value: 'Silver Midnight Blue' }
-        ],
-        bustPriceUSD: 150,
-        fullBodyAddonUSD: 80,
-        chibiAddonUSD: 40
-      },
-      {
-        id: 'fc-5',
-        title: 'Abyssal Reef Shark',
-        species: 'shark',
-        rarity: 'RARE',
-        upvotes: 142,
-        avatarIcon: '🦈',
-        bgGradient: 'from-cyan-950 via-teal-900 to-black',
-        traits: [
-          { trait_type: 'Species', value: 'Bio-Luminescent Shark' },
-          { trait_type: 'Gills', value: 'Cyan Neon Tubes' },
-          { trait_type: 'Fur', value: 'Turquoise Scale Gradient' }
-        ],
-        bustPriceUSD: 150,
-        fullBodyAddonUSD: 80,
-        chibiAddonUSD: 40
-      },
-      {
-        id: 'fc-6',
-        title: 'Forest Druid Stag',
-        species: 'deer',
-        rarity: 'RARE',
-        upvotes: 128,
-        avatarIcon: '🦌',
-        bgGradient: 'from-emerald-950 via-stone-900 to-amber-950',
-        traits: [
-          { trait_type: 'Species', value: 'Ancient Stag' },
-          { trait_type: 'Antlers', value: 'Flora Glowing Moss' },
-          { trait_type: 'Fur', value: 'Warm Amber Chestnut' }
-        ],
-        bustPriceUSD: 150,
-        fullBodyAddonUSD: 80,
-        chibiAddonUSD: 40
-      },
-      {
-        id: 'fc-7',
-        title: 'Solaris Flame Kitsune',
-        species: 'fox',
-        rarity: 'EPIC',
-        upvotes: 198,
-        avatarIcon: '🦊',
-        bgGradient: 'from-orange-950 via-red-900 to-purple-950',
-        traits: [
-          { trait_type: 'Species', value: 'Nine-Tailed Kitsune' },
-          { trait_type: 'Tails', value: 'Plasma Fire Tails' },
-          { trait_type: 'Fur', value: 'Sunburst Crimson' }
-        ],
-        bustPriceUSD: 150,
-        fullBodyAddonUSD: 80,
-        chibiAddonUSD: 40
-      },
-      {
-        id: 'fc-8',
-        title: 'Giga-Chibi Neko Star',
-        species: 'cat',
-        rarity: 'COMMON',
-        upvotes: 245,
-        avatarIcon: '🐱',
-        bgGradient: 'from-fuchsia-950 via-pink-900 to-purple-950',
-        traits: [
-          { trait_type: 'Species', value: 'Chibi House Cat' },
-          { trait_type: 'Accessory', value: 'Star Potion Bell' },
-          { trait_type: 'Fur', value: 'Pastel Bubblegum Pink' }
-        ],
-        bustPriceUSD: 150,
-        fullBodyAddonUSD: 80,
-        chibiAddonUSD: 40
-      }
-    ]
-  },
-  {
-    id: 's14',
-    slug: 'comic-books',
-    title: 'Comic Books',
-    description: 'custom comic and manga issues that turn your story into collectible cinema; from single covers to full issues with panel-by-panel craft',
-    category: 'Comics & Manga',
-    gradient: 'gold',
-    iconName: 'BookOpen',
-    popular: true,
-    badge: 'SERVICE // COMIC FORGE',
-    priceRange: '$110 - $220 USD',
-    heroCopy: 'custom comic and manga issues that turn your story into collectible cinema; from single covers to full issues with panel-by-panel craft',
-    briefParagraphs: [
-      'Turn your original narrative into published cinematic sequential art. From variant covers to full digital comic issues and webtoon panel spreads.',
-      'We handle complete comic production: script break-downs, dynamic penciling, crisp digital inking, vibrant coloring, and custom letter bubbles.'
-    ],
-    process: [
-      { number: '01', title: 'Script & Storyboard', description: 'Page breakdown, pacing beats, panel count, and dramatic cliffhangers.', iconName: 'Compass' },
-      { number: '02', title: 'Panel Layout', description: 'Cinematic camera angles, focal points, and fluid reading composition.', iconName: 'Grid' },
-      { number: '03', title: 'Inks & Colors', description: 'Dynamic line weight, ink crosshatching, and evocative mood color palettes.', iconName: 'Feather' },
-      { number: '04', title: 'Lettering & Export', description: 'Custom dialogue bubbles, impact sound FX, PDF/CBR export plus web reader page.', iconName: 'CheckCircle' }
-    ],
-    faq: [
-      { id: 'faq-c1', question: 'What formats do you deliver for comic books?', answer: 'We deliver print-ready PDF (CMYK with bleed), digital CBR/CBZ reader files, and webtoon vertical scroll slices.' },
-      { id: 'faq-c2', question: 'How much does a full comic page cost versus a cover?', answer: 'Custom comic covers are $220 USD, while interior lined and colored comic pages are $140 USD per page (Manga art $110).' },
-      { id: 'faq-c3', question: 'Can I provide my own script and panel outlines?', answer: 'Yes! You can upload your script draft or rough thumbs, and our storyboard artist will optimize panel layout.' },
-      { id: 'faq-c4', question: 'Do you design custom sound FX and speech bubbles?', answer: 'Yes, every issue includes hand-drawn action lettering (BOOM, KABOW, WHAM) and stylized dialogue bubbles.' }
-    ],
-    mood: {
-      primaryGlow: '#eab308',
-      secondaryGlow: '#dc2626',
-      particleGlyphs: ['💬', '💥', '⚡', '📖', '✦', '⭐'],
-      gridStyle: 'dots'
-    },
-    comicCovers: [
-      {
-        id: 'cc-1',
-        issueNumber: '#01',
-        title: 'Aura Champions: Rebirth',
-        genreTag: 'Hero Landing',
-        rarity: 'FOIL 1/1',
-        coverPriceUSD: 220,
-        pagePriceUSD: 140,
-        bgGradient: 'from-amber-950 via-red-950 to-purple-950',
-        upvotes: 340,
-        panelsPreview: [
-          { panelNum: 1, caption: 'NEW TOKYO - 2088', speechBubble: 'The sky is falling... but we hold the line!' },
-          { panelNum: 2, caption: 'PLASMA IGNITION', speechBubble: 'Power at 100%. Engage thrusters!' },
-          { panelNum: 3, caption: 'FINAL IMPACT', speechBubble: 'FOR THE REALM!' }
-        ]
-      },
-      {
-        id: 'cc-2',
-        issueNumber: '#04',
-        title: 'Nebula Odyssey',
-        genreTag: 'Space Opera',
-        rarity: 'COLLECTOR',
-        coverPriceUSD: 220,
-        pagePriceUSD: 140,
-        bgGradient: 'from-blue-950 via-purple-950 to-indigo-950',
-        upvotes: 215,
-        panelsPreview: [
-          { panelNum: 1, caption: 'DEEP SPACE SECTOR 9', speechBubble: 'Probes detected unknown energy signature.' },
-          { panelNum: 2, caption: 'EVENT HORIZON', speechBubble: 'Jump drive engaged in 3... 2... 1...' },
-          { panelNum: 3, caption: 'FIRST CONTACT', speechBubble: 'Welcome to the void.' }
-        ]
-      },
-      {
-        id: 'cc-3',
-        issueNumber: '#02',
-        title: 'Cyber Noir Detective',
-        genreTag: 'Noir Cat',
-        rarity: 'LIMITED',
-        coverPriceUSD: 220,
-        pagePriceUSD: 140,
-        bgGradient: 'from-slate-950 via-zinc-900 to-purple-950',
-        upvotes: 189,
-        panelsPreview: [
-          { panelNum: 1, caption: 'RAIN ON 5TH AVENUE', speechBubble: 'In this city, secrets stay buried until the rain washes them up.' },
-          { panelNum: 2, caption: 'THE WHISPER', speechBubble: 'Check the ledger at midnight...' },
-          { panelNum: 3, caption: 'FOOTSTEPS', speechBubble: 'Looks like company arrived.' }
-        ]
-      },
-      {
-        id: 'cc-4',
-        issueNumber: '#07',
-        title: 'Titan Protocol',
-        genreTag: 'Mecha Dawn',
-        rarity: 'FIRST PRINT',
-        coverPriceUSD: 220,
-        pagePriceUSD: 140,
-        bgGradient: 'from-red-950 via-amber-950 to-black',
-        upvotes: 278,
-        panelsPreview: [
-          { panelNum: 1, caption: 'HANGAR BAY 03', speechBubble: 'Unit 01 online. All systems nominal.' },
-          { panelNum: 2, caption: 'CATAPULT LAUNCH', speechBubble: 'Clear the runway!' },
-          { panelNum: 3, caption: 'TITAN CLASH', speechBubble: 'Target locked!' }
-        ]
-      },
-      {
-        id: 'cc-5',
-        issueNumber: '#03',
-        title: 'Aether Sword Legends',
-        genreTag: 'Fantasy Quest',
-        rarity: 'COLLECTOR',
-        coverPriceUSD: 220,
-        pagePriceUSD: 140,
-        bgGradient: 'from-emerald-950 via-teal-950 to-purple-950',
-        upvotes: 164,
-        panelsPreview: [
-          { panelNum: 1, caption: 'THE WHISPERING FOREST', speechBubble: 'The ancient runes glow brighter as night falls.' },
-          { panelNum: 2, caption: 'BLADE DRAWN', speechBubble: 'By the light of the moon, I swear!' },
-          { panelNum: 3, caption: 'SPELLCASTING', speechBubble: 'Aetherium Shield!' }
-        ]
-      },
-      {
-        id: 'cc-6',
-        issueNumber: '#05',
-        title: 'Data Vault Heist',
-        genreTag: 'Cyber Heist',
-        rarity: 'LIMITED',
-        coverPriceUSD: 220,
-        pagePriceUSD: 140,
-        bgGradient: 'from-cyan-950 via-blue-950 to-black',
-        upvotes: 201,
-        panelsPreview: [
-          { panelNum: 1, caption: 'TOWER 88 - ROOFTOP', speechBubble: 'Lasers bypassed. We have 45 seconds.' },
-          { panelNum: 2, caption: 'JACK IN', speechBubble: 'Downloading core data now.' },
-          { panelNum: 3, caption: 'EXFILTRATION', speechBubble: 'Jump for the hover-cab!' }
-        ]
-      },
-      {
-        id: 'cc-7',
-        issueNumber: '#01',
-        title: 'Eclipse Bloodlines',
-        genreTag: 'Horror Moon',
-        rarity: 'FOIL 1/1',
-        coverPriceUSD: 220,
-        pagePriceUSD: 140,
-        bgGradient: 'from-purple-950 via-fuchsia-950 to-black',
-        upvotes: 310,
-        panelsPreview: [
-          { panelNum: 1, caption: 'FULL MOON MIDNIGHT', speechBubble: 'The curse awakens with the tide.' },
-          { panelNum: 2, caption: 'TRANSFORMATION', speechBubble: 'The shadows take form...' },
-          { panelNum: 3, caption: 'HUNTER DESTINY', speechBubble: 'Run!' }
-        ]
-      },
-      {
-        id: 'cc-8',
-        issueNumber: '#08',
-        title: 'Velocity League',
-        genreTag: 'Sports Underdog',
-        rarity: 'FIRST PRINT',
-        coverPriceUSD: 220,
-        pagePriceUSD: 140,
-        bgGradient: 'from-orange-950 via-amber-900 to-indigo-950',
-        upvotes: 145,
-        panelsPreview: [
-          { panelNum: 1, caption: 'FINAL ROUND - 10 SECONDS', speechBubble: 'One last lap. Leave everything on the track.' },
-          { panelNum: 2, caption: 'OVERDRIVE BOOST', speechBubble: 'N2O engaged!' },
-          { panelNum: 3, caption: 'VICTORY CROSSED', speechBubble: 'NEW RECORD!' }
-        ]
-      }
-    ]
-  },
-  {
-    id: 's15',
-    slug: 'e-books',
-    title: 'E-Books & Indie Books',
-    description: 'covers and interiors that make indie authors look shelved next to bestsellers; genre-true covers, clean typesetting, KDP-ready files',
-    category: 'Publishing',
-    gradient: 'aurora',
-    iconName: 'Book',
-    popular: true,
-    badge: 'SERVICE // INDIE PRESS',
-    priceRange: '$120 - $310 USD',
-    heroCopy: 'covers and interiors that make indie authors look shelved next to bestsellers; genre-true covers, clean typesetting, KDP-ready files',
-    briefParagraphs: [
-      'Give your manuscript the professional polish it deserves. Stand out in online bookstores with eye-catching cover design and beautifully formatted interiors.',
-      'Full publishing package delivery including high-res jacket wrap files for Amazon KDP, IngramSpark PDF prints, and reflowable EPUB files for Kindle and Apple Books.'
-    ],
-    process: [
-      { number: '01', title: 'Genre Research', description: 'Analyzing Amazon bestseller shelf trends, target audience expectations, and genre color tropes.', iconName: 'Compass' },
-      { number: '02', title: 'Cover Concept', description: 'Designing striking typography hierarchy, focal symbol graphics, and high-impact color palette.', iconName: 'Feather' },
-      { number: '03', title: 'Interior Typesetting', description: 'Formatting chapter openers, drop caps, header folios, running headers, and clean margins.', iconName: 'Layers' },
-      { number: '04', title: 'Print & EPUB Export', description: 'Generating Amazon KDP trim sizes, IngramSpark PDFs, and validated reflowable EPUB files.', iconName: 'CheckCircle' }
-    ],
-    faq: [
-      { id: 'faq-e1', question: 'What files are delivered for e-books and print books?', answer: 'We provide KDP print-ready jacket wraps (front, spine, back), reflowable EPUB for Kindle/Kobo, and interior PDF files.' },
-      { id: 'faq-e2', question: 'How much does a book cover cost versus interior typesetting?', answer: 'Standalone custom book covers are $120–$130 USD, while complete interior formatting & typesetting spreads are $180 USD.' },
-      { id: 'faq-e3', question: 'Can you handle custom trim sizes like 6x9 or 5.5x8.5?', answer: 'Yes! We format precise spine width calculations based on your paper stock and exact page count.' },
-      { id: 'faq-e4', question: 'Are chapter headers and drop caps custom designed?', answer: 'Yes, every book interior features custom vector chapter headers, elegant drop caps, and matching page folios.' }
-    ],
-    mood: {
-      primaryGlow: '#a855f7',
-      secondaryGlow: '#f59e0b',
-      particleGlyphs: ['🪶', '✻', '📖', '✨', '✒️', '✦'],
-      gridStyle: 'blueprint'
-    },
-    ebookSpines: [
-      {
-        id: 'eb-1',
-        title: 'The Astral Codex',
-        author: 'Evelyn Sterling',
-        genreTag: 'Sci-Fi Fantasy',
-        spineHeightPx: 240,
-        spineSkin: 'from-purple-900 via-indigo-950 to-black',
-        trimSize: '6" x 9"',
-        pageCount: 384,
-        coverPriceUSD: 130,
-        interiorSpreadUSD: 180,
-        deliverables: ['KDP Paperback Wrap', 'Kindle EPUB', 'Interior Formatting PDF'],
-        upvotes: 290
-      },
-      {
-        id: 'eb-2',
-        title: 'Cyberpunk Chronicles',
-        author: 'Marcus Vance',
-        genreTag: 'Cyberpunk',
-        spineHeightPx: 210,
-        spineSkin: 'from-cyan-950 via-blue-900 to-black',
-        trimSize: '5.5" x 8.5"',
-        pageCount: 312,
-        coverPriceUSD: 130,
-        interiorSpreadUSD: 180,
-        deliverables: ['KDP Hardcover Wrap', 'Reflowable EPUB', 'IngramSpark Print PDF'],
-        upvotes: 210
-      },
-      {
-        id: 'eb-3',
-        title: 'Echoes of Eternity',
-        author: 'Clara Thorne',
-        genreTag: 'Dark Fantasy',
-        spineHeightPx: 225,
-        spineSkin: 'from-amber-950 via-rose-950 to-purple-950',
-        trimSize: '6" x 9"',
-        pageCount: 420,
-        coverPriceUSD: 130,
-        interiorSpreadUSD: 180,
-        deliverables: ['Dust Jacket Wrap', 'Apple Books EPUB', 'Typeset PDF'],
-        upvotes: 185
-      },
-      {
-        id: 'eb-4',
-        title: 'Kingdoms of Dust',
-        author: 'Darian Frost',
-        genreTag: 'Epic Fantasy',
-        spineHeightPx: 195,
-        spineSkin: 'from-emerald-950 via-teal-900 to-black',
-        trimSize: '5" x 8"',
-        pageCount: 280,
-        coverPriceUSD: 130,
-        interiorSpreadUSD: 180,
-        deliverables: ['KDP Paperback Wrap', 'Kindle EPUB', 'Source InDesign File'],
-        upvotes: 156
-      },
-      {
-        id: 'eb-5',
-        title: 'Shadow & Starlight',
-        author: 'Aria Vane',
-        genreTag: 'Romantasy',
-        spineHeightPx: 235,
-        spineSkin: 'from-pink-950 via-purple-900 to-indigo-950',
-        trimSize: '6" x 9"',
-        pageCount: 396,
-        coverPriceUSD: 130,
-        interiorSpreadUSD: 180,
-        deliverables: ['Foil Embossed Wrap', 'Kindle EPUB', 'Chapter Icon Pack'],
-        upvotes: 340
-      },
-      {
-        id: 'eb-6',
-        title: 'The Clockwork Alchemist',
-        author: 'Gideon Cross',
-        genreTag: 'Steampunk',
-        spineHeightPx: 185,
-        spineSkin: 'from-orange-950 via-amber-900 to-black',
-        trimSize: '5.25" x 8"',
-        pageCount: 260,
-        coverPriceUSD: 130,
-        interiorSpreadUSD: 180,
-        deliverables: ['KDP Paperback Wrap', 'Reflowable EPUB', 'Print PDF'],
-        upvotes: 142
-      },
-      {
-        id: 'eb-7',
-        title: 'Neon Dynasty',
-        author: 'Sora Tanaka',
-        genreTag: 'Urban Fantasy',
-        spineHeightPx: 220,
-        spineSkin: 'from-fuchsia-950 via-purple-950 to-black',
-        trimSize: '5.5" x 8.5"',
-        pageCount: 340,
-        coverPriceUSD: 130,
-        interiorSpreadUSD: 180,
-        deliverables: ['Full Wrap PDF', 'Kindle EPUB', 'IngramSpark PDF'],
-        upvotes: 198
-      },
-      {
-        id: 'eb-8',
-        title: 'Rogue Starship',
-        author: 'Jaxom Cole',
-        genreTag: 'Space Opera',
-        spineHeightPx: 200,
-        spineSkin: 'from-blue-950 via-slate-900 to-indigo-950',
-        trimSize: '6" x 9"',
-        pageCount: 300,
-        coverPriceUSD: 130,
-        interiorSpreadUSD: 180,
-        deliverables: ['KDP Paperback Wrap', 'Reflowable EPUB', 'Interior PDF'],
-        upvotes: 172
-      },
-      {
-        id: 'eb-9',
-        title: 'Whispers in the Void',
-        author: 'Mina Hargrove',
-        genreTag: 'Cosmic Horror',
-        spineHeightPx: 215,
-        spineSkin: 'from-violet-950 via-zinc-900 to-black',
-        trimSize: '5.5" x 8.5"',
-        pageCount: 328,
-        coverPriceUSD: 130,
-        interiorSpreadUSD: 180,
-        deliverables: ['Hardcover Wrap', 'Kindle EPUB', 'Typeset PDF'],
-        upvotes: 225
-      },
-      {
-        id: 'eb-10',
-        title: 'The Dragon Scholar',
-        author: 'Kaelen Rhys',
-        genreTag: 'LitRPG / Progression',
-        spineHeightPx: 230,
-        spineSkin: 'from-amber-950 via-yellow-950 to-stone-900',
-        trimSize: '6" x 9"',
-        pageCount: 450,
-        coverPriceUSD: 130,
-        interiorSpreadUSD: 180,
-        deliverables: ['KDP Paperback Wrap', 'Kindle EPUB', 'Stat Block Layouts'],
-        upvotes: 312
-      }
-    ]
-  },
-  {
-    id: 's16',
-    slug: 'indie-game',
-    title: 'Indie Game Art',
-    description: 'character sheets, asset packs, and UI that give indie games an unforgettable look; engine-ready exports and a style bible included',
-    category: 'Game Art',
-    gradient: 'nebula',
-    iconName: 'Gamepad2',
-    popular: true,
-    badge: 'SERVICE // GAME SMITH',
-    priceRange: '$200 - $260 USD',
-    heroCopy: 'character sheets, asset packs, and UI that give indie games an unforgettable look; engine-ready exports and a style bible included',
-    briefParagraphs: [
-      'Engine-ready game art assets built for Unity, Godot, Unreal Engine, and GameMaker. Elevate your indie game with pixel-perfect sprites, tilemaps, and UI HUD kits.',
-      'Every package includes clean layer separation, texture atlases, modular tile sets, sprite sheets with animation metadata, and a comprehensive style bible.'
-    ],
-    process: [
-      { number: '01', title: 'Game Vision', description: 'Game genre analysis, camera perspective (2D top-down, side-scroller, isometric), and reference style mix.', iconName: 'Compass' },
-      { number: '02', title: 'Concept Sheets', description: 'Character turnarounds, prop silhouettes, environmental color keys, and animation keyframes.', iconName: 'PenTool' },
-      { number: '03', title: 'Asset Pack', description: 'Clean sprite sheets, seamless tilemaps, and UI icons with named layers in atlas layouts.', iconName: 'Layers' },
-      { number: '04', title: 'UI Kit & Export', description: 'HUD elements, health bars, main menus, engine-ready atlases plus a studio style bible.', iconName: 'Zap' }
-    ],
-    faq: [
-      { id: 'faq-g1', question: 'Which game engines are supported?', answer: 'Our asset packs are exported as texture atlases, PNG sprite sheets, and JSON metadata compatible with Unity, Godot, Unreal, GameMaker, and Construct.' },
-      { id: 'faq-g2', question: 'What is the price for asset packs versus character sheets?', answer: 'Engine-ready Asset Packs (128+ sprites/tiles) are $260 USD, while multi-pose Character Sheets are $200 USD.' },
-      { id: 'faq-g3', question: 'Do you provide animation sprite sheets for run cycles?', answer: 'Yes! Character sprite sheets include walk, run, jump, attack, and idle animation frames with frame timing data.' },
-      { id: 'faq-g4', question: 'Is a game style bible included with asset packs?', answer: 'Yes, every asset pack includes a PDF Style Bible detailing pixel resolution, color palettes, and tile collision grids.' }
-    ],
-    mood: {
-      primaryGlow: '#14b8a6',
-      secondaryGlow: '#f97316',
-      particleGlyphs: ['🟩', '➕', '🎮', '⚡', '▪️', '👾'],
-      gridStyle: 'cyber'
-    },
-    indieGamePacks: [
-      {
-        id: 'gp-1',
-        title: 'Platformer Hero Sprite Kit',
-        genreTag: '2D Action',
-        contentCount: '128 Sprites',
-        rarity: 'ENGINE READY',
-        packPriceUSD: 260,
-        characterSheetPriceUSD: 200,
-        bgGradient: 'from-teal-950 via-emerald-900 to-black',
-        previewAtlas: ['Idle 4f', 'Run 8f', 'Jump 6f', 'Attack 10f'],
-        upvotes: 310
-      },
-      {
-        id: 'gp-2',
-        title: 'Tavern & Village Tileset',
-        genreTag: 'RPG / Top-Down',
-        contentCount: '64 Tiles',
-        rarity: 'EPIC KIT',
-        packPriceUSD: 260,
-        characterSheetPriceUSD: 200,
-        bgGradient: 'from-amber-950 via-orange-950 to-stone-900',
-        previewAtlas: ['Wood Walls', 'Stone Floor', 'Furniture', 'Lighting'],
-        upvotes: 245
-      },
-      {
-        id: 'gp-3',
-        title: 'Sci-Fi HUD & Cyber UI Kit',
-        genreTag: 'Futuristic UI',
-        contentCount: '32 HUD Elements',
-        rarity: 'LEGENDARY ATLAS',
-        packPriceUSD: 260,
-        characterSheetPriceUSD: 200,
-        bgGradient: 'from-cyan-950 via-blue-900 to-purple-950',
-        previewAtlas: ['Health Bar', 'Minimap Ring', 'Weapon Slot', 'Dialogue Box'],
-        upvotes: 380
-      },
-      {
-        id: 'gp-4',
-        title: 'Cozy Farm & Crop Icons',
-        genreTag: 'Simulation',
-        contentCount: '96 Icons',
-        rarity: 'ENGINE READY',
-        packPriceUSD: 260,
-        characterSheetPriceUSD: 200,
-        bgGradient: 'from-green-950 via-emerald-900 to-amber-950',
-        previewAtlas: ['Seeds', 'Vegetables', 'Tools', 'Weather Icons'],
-        upvotes: 195
-      },
-      {
-        id: 'gp-5',
-        title: 'Dungeon Crawler Sprite Pack',
-        genreTag: 'Rogue-Like',
-        contentCount: '160 Sprites',
-        rarity: 'EPIC KIT',
-        packPriceUSD: 260,
-        characterSheetPriceUSD: 200,
-        bgGradient: 'from-purple-950 via-slate-900 to-black',
-        previewAtlas: ['Skeleton Warrior', 'Loot Chests', 'Trap Tiles', 'Magic FX'],
-        upvotes: 270
-      },
-      {
-        id: 'gp-6',
-        title: 'Space Shooter FX & Ships',
-        genreTag: 'Arcade Shmup',
-        contentCount: '80 VFX Atlases',
-        rarity: 'LEGENDARY ATLAS',
-        packPriceUSD: 260,
-        characterSheetPriceUSD: 200,
-        bgGradient: 'from-indigo-950 via-blue-950 to-black',
-        previewAtlas: ['Player Ship', 'Laser Beams', 'Explosions', 'Shield Ring'],
-        upvotes: 230
-      }
-    ]
-  },
-  {
-    id: 's17',
-    slug: 'discord-bot',
-    title: 'Discord Bot & Automation',
-    description: 'Custom Discord bots featuring slash command systems, automated moderation, verification flows, Web3/crypto triggers, and 24/7 cloud hosting.',
-    category: 'Bots & Automation',
-    gradient: 'nebula',
-    iconName: 'Bot',
-    popular: true,
-    badge: 'SERVICE // DISCORD BOT',
-    priceRange: '$350 - $2,200',
-    heroCopy: 'Elevate your community with custom Discord bots, slash commands, automated moderation, verification systems, and seamless 24/7 cloud deployment.',
-    briefParagraphs: [
-      'Transform your Discord server into an automated, high-engagement community hub. We engineer custom Node.js and Python Discord bots tailored to your guild.',
-      'From custom economy systems, ticket handling, and automated role assignment to live API feeds and Web3 verification, we handle build, hosting, and SLA maintenance.'
-    ],
-    process: [
-      { number: '01', title: 'Architecture & Scope', description: 'Defining bot commands, permissions hierarchy, database schemas, and external API integrations.', iconName: 'Compass' },
-      { number: '02', title: 'Bot Development', description: 'Writing clean Discord.js v14 TypeScript codebases with slash command builders and button interactions.', iconName: 'Code' },
-      { number: '03', title: 'Testing & Guild Deploy', description: 'Testing permission gates, rate limit handling, and multi-guild scalability in test servers.', iconName: 'Rocket' },
-      { number: '04', title: '24/7 Cloud Hosting', description: 'Deploying to high-availability VPS cloud instances with SSL, auto-restart triggers, and database backups.', iconName: 'ShieldCheck' }
-    ],
-    faq: [
-      { id: 'faq-db1', question: 'Will you host the Discord bot 24/7 for me?', answer: 'Yes! Our Pro and Enterprise packages include dedicated 24/7 cloud VPS hosting with 99.9% uptime guaranteed.' },
-      { id: 'faq-db2', question: 'Can the bot integrate with my website or database?', answer: 'Absolutely! We connect Discord bots directly to REST APIs, Firebase, PostgreSQL, Stripe, or Web3 wallets.' },
-      { id: 'faq-db3', question: 'Do you provide full source code?', answer: 'Yes, 100% full GitHub source code ownership is transferred to you upon project signoff.' }
-    ],
-    mood: {
-      primaryGlow: '#5865F2',
-      secondaryGlow: '#a855f7',
-      particleGlyphs: ['🤖', '⚡', '💬', '👑', '✦'],
-      gridStyle: 'cyber'
-    }
-  },
+  // {
+  //   id: 's7',
+  //   slug: 'stream-overlays',
+  //   title: 'Overlay & Stream Design',
+  //   description: 'Custom stream overlays and packages that enhance the visual appeal of your live streaming content; a professional and immersive streaming experience that captivates your audience and sets you apart from the rest.',
+  //   category: 'Streaming',
+  //   gradient: 'blurple',
+  //   iconName: 'Tv',
+  //   priceRange: '$150 - $450 USD',
+  //   popular: true,
+  //   badge: 'SERVICE // BROADCAST DECK',
+  //   heroCopy: 'custom stream overlays and packages that enhance the visual appeal of your live streaming content; a professional and immersive streaming experience that captivates your audience and sets you apart from the rest',
+  //   briefParagraphs: [
+  //     'Overlays tailored to your unique brand and streaming style create an immediate professional impression that retains viewers and drives channel subscriptions.',
+  //     'Branding elements like logos, colors, and graphics incorporated into webcam frames, chat boxes, alerts, and banners ensure a cohesive, television-grade broadcasting identity across OBS Studio, Streamlabs, and Twitch.'
+  //   ],
+  //   process: [
+  //     { number: '01', title: 'Brand Audit', description: 'Analyzing your channel logo, color palette, broadcast tone, and community culture.', iconName: 'Compass' },
+  //     { number: '02', title: 'Kit Design', description: 'Designing modular 1080p/4K webcam HUD frames, chat boxes, alert badges, and banner panels.', iconName: 'Layout' },
+  //     { number: '03', title: 'Animation Pass', description: 'Rendering smooth 60fps WEBM stinger transitions, reactive alert pops, and loop animations.', iconName: 'Film' },
+  //     { number: '04', title: 'OBS Setup Guide', description: 'One-click OBS scene collection import files, asset sizing docs, and video walkthroughs.', iconName: 'Radio' }
+  //   ],
+  //   faq: [
+  //     { id: 'faq-s1', question: 'Do you match my existing logo?', answer: 'Yes! We start with a full channel brand audit to seamlessly match your logo, typography, and color palette.' },
+  //     { id: 'faq-s2', question: 'Which software works with your overlays?', answer: 'Our overlay packages are 100% compatible with OBS Studio, Streamlabs Desktop, Twitch Studio, and vMix.' },
+  //     { id: 'faq-s3', question: 'Can I add individual scenes later?', answer: 'Absolutely. You can order standalone scenes or upgrade from a static package to fully animated 60fps loops anytime.' },
+  //     { id: 'faq-s4', question: 'Do animated overlays cause broadcast lag?', answer: 'No. All animated assets are encoded in lightweight GPU-accelerated WEBM files optimized for zero frame drop performance.' }
+  //   ],
+  //   mood: {
+  //     primaryGlow: '#22c55e',
+  //     secondaryGlow: '#8b5cf6',
+  //     particleGlyphs: ['📺', '📻', '⚡', '░', '▒', '▓'],
+  //     gridStyle: 'dots'
+  //   },
+  //   streamOverlayScenes: [
+  //     {
+  //       id: 'scene-1',
+  //       title: 'Starting Soon Screen',
+  //       sceneType: 'Starting Soon',
+  //       isAnimated: true,
+  //       staticPrice: 150,
+  //       animatedPrice: 250,
+  //       previewSkin: 'from-emerald-950 via-green-900 to-black',
+  //       layoutBlocks: ['COUNTDOWN TIMER 05:00', 'SOCIAL ROTATOR', 'COMMUNITY ALERTS BAR'],
+  //       contentsList: ['Animated WEBM 60FPS Screen', 'OBS Scene Collection Import', 'Custom Stinger Transition', 'Sound FX Loop']
+  //     },
+  //     {
+  //       id: 'scene-2',
+  //       title: 'Be Right Back Screen',
+  //       sceneType: 'Right Back',
+  //       isAnimated: true,
+  //       staticPrice: 150,
+  //       animatedPrice: 250,
+  //       previewSkin: 'from-purple-950 via-violet-900 to-black',
+  //       layoutBlocks: ['BRB VIDEO LOOP', 'CHAT BOX DOCK', 'SPOTIFY MUSIC HUD'],
+  //       contentsList: ['BRB WEBM Loop Screen', 'Transparent Chat Overlay', 'Music Widget Integration', 'Sound FX Loop']
+  //     },
+  //     {
+  //       id: 'scene-3',
+  //       title: 'Stream Ending Screen',
+  //       sceneType: 'Ending Soon',
+  //       isAnimated: false,
+  //       staticPrice: 150,
+  //       animatedPrice: 250,
+  //       previewSkin: 'from-teal-950 via-slate-900 to-black',
+  //       layoutBlocks: ['CREDITS ROLL', 'TOP DONATOR SLIDER', 'NEXT SCHEDULE DATE'],
+  //       contentsList: ['Stream End Card', 'Credits Roll Generator', 'Social Handles Banner', 'Matching Offline Graphics']
+  //     },
+  //     {
+  //       id: 'scene-4',
+  //       title: 'Intermission & Podcast',
+  //       sceneType: 'Intermission',
+  //       isAnimated: true,
+  //       staticPrice: 150,
+  //       animatedPrice: 250,
+  //       previewSkin: 'from-emerald-900 via-black to-purple-950',
+  //       layoutBlocks: ['WEBCAM FRAME 16:9', 'LIVE CHAT STREAM', 'RECENT SUB GOAL BAR'],
+  //       contentsList: ['Intermission Overlay', 'Chat Box Theme', 'Sub Goal Tracker', 'Guest Webcam Frame']
+  //     },
+  //     {
+  //       id: 'scene-5',
+  //       title: 'Pro Gameplay HUD',
+  //       sceneType: 'Gameplay HUD',
+  //       isAnimated: true,
+  //       staticPrice: 150,
+  //       animatedPrice: 250,
+  //       previewSkin: 'from-green-950 via-black to-slate-900',
+  //       layoutBlocks: ['COMPACT CAM HUD', 'MINI EVENT TICKER', 'KILL / WIN COUNTER'],
+  //       contentsList: ['Minimalist Webcam Frame', 'Mini Event Ticker Bar', 'Kill/Win Counter Asset', 'Alert Anchor Points']
+  //     },
+  //     {
+  //       id: 'scene-6',
+  //       title: 'Just Chatting Lounge',
+  //       sceneType: 'Just Chatting',
+  //       isAnimated: true,
+  //       staticPrice: 150,
+  //       animatedPrice: 250,
+  //       previewSkin: 'from-violet-900 via-purple-950 to-emerald-950',
+  //       layoutBlocks: ['CENTER CAM FRAME', 'FULL HEIGHT CHAT', 'TIP & SUB GOAL BARS'],
+  //       contentsList: ['Centered WebGL Frame', 'Full Height Chat Box', 'Tip & Sub Goal Bars', 'Background Particle Loop']
+  //     },
+  //     {
+  //       id: 'scene-7',
+  //       title: 'Reactive Alert Stack',
+  //       sceneType: 'Alert Stack',
+  //       isAnimated: true,
+  //       staticPrice: 150,
+  //       animatedPrice: 250,
+  //       previewSkin: 'from-fuchsia-950 via-pink-950 to-black',
+  //       layoutBlocks: ['FOLLOW POP', 'SUB ANIME FLASH', 'DONATION HYPER BURST'],
+  //       contentsList: ['8 Custom Reactive Alerts', 'Sound Effect SFX Pack', 'Browser Source URL', 'Streamlabs / Streamelements Config']
+  //     },
+  //     {
+  //       id: 'scene-8',
+  //       title: 'Offline Channel Banner',
+  //       sceneType: 'Offline',
+  //       isAnimated: false,
+  //       staticPrice: 150,
+  //       animatedPrice: 250,
+  //       previewSkin: 'from-slate-900 via-black to-emerald-950',
+  //       layoutBlocks: ['WEEKLY SCHEDULE GRID', 'DISCORD QR CODE', 'SERIES HIGHLIGHTS'],
+  //       contentsList: ['Twitch Offline Banner', 'YouTube Header Banner', 'Twitter/X Header Banner', 'Discord Server Banner']
+  //     }
+  //   ]
+  // },
+  // {
+  //   id: 's8',
+  //   slug: 'digital-marketing',
+  //   title: 'Digital Marketing',
+  //   description: 'In today\'s digital landscape, effective digital marketing is essential for businesses to reach and engage their target audience; comprehensive services to grow your online presence, drive traffic, and achieve your marketing goals; a customized strategy that aligns with your business objectives and delivers measurable results.',
+  //   category: 'Marketing',
+  //   gradient: 'aurora',
+  //   iconName: 'Megaphone',
+  //   priceRange: '$70 - $260/mo USD',
+  //   popular: true,
+  //   badge: 'SERVICE // GROWTH ENGINE',
+  //   heroCopy: 'in today\'s digital landscape, effective digital marketing is essential for businesses to reach and engage their target audience; comprehensive services to grow your online presence, drive traffic, and achieve your marketing goals; a customized strategy that aligns with your business objectives and delivers measurable results',
+  //   briefParagraphs: [
+  //     'Whether you need assistance with a specific channel or a comprehensive growth plan, we have the expertise to help your creative business or studio thrive.',
+  //     'Strategy plus content plus paid ad campaigns plus transparent reporting in one unified growth engine designed to convert casual scrollers into loyal customers.'
+  //   ],
+  //   process: [
+  //     { number: '01', title: 'Audit & Goals', description: 'Auditing current social presence, target demographics, competitor positioning, and conversion goals.', iconName: 'Compass' },
+  //     { number: '02', title: 'Strategy & Channels', description: 'Building custom multi-channel funnels across Meta, TikTok, Twitter/X, and YouTube.', iconName: 'Target' },
+  //     { number: '03', title: 'Content Engine', description: 'Producing 30 creative platform-native posts monthly with custom graphics and copywriting.', iconName: 'Zap' },
+  //     { number: '04', title: 'Ads & Optimization', description: 'Running targeted Meta and TikTok ad campaigns with A/B testing, trending audio, and hashtag strategies.', iconName: 'BarChart' },
+  //     { number: '05', title: 'Report & Scale', description: 'Monthly analytics review showing reach, click-through rates, ROAS, and next sprint roadmap.', iconName: 'TrendingUp' }
+  //   ],
+  //   faq: [
+  //     { id: 'faq-m1', question: 'How fast will I see results?', answer: 'Paid ad campaigns deliver traffic and leads within 24-48 hours, while organic social momentum builds substantially within 14 to 30 days.' },
+  //     { id: 'faq-m2', question: 'Do I need to provide photos or graphics?', answer: 'No! Our internal design studio creates all visual banners, 3D product renders, video reels, and post graphics.' },
+  //     { id: 'faq-m3', question: 'Is there a long-term contract?', answer: 'No. All marketing sprints run month-to-month so you maintain complete flexibility over your growth budget.' },
+  //     { id: 'faq-m4', question: 'Do you manage paid ad budgets directly?', answer: 'Yes, we set up, target, optimize, and report on Meta and TikTok ad campaigns within your agreed ad spend limits.' }
+  //   ],
+  //   mood: {
+  //     primaryGlow: '#06b6d4',
+  //     secondaryGlow: '#ec4899',
+  //     particleGlyphs: ['📊', '📈', '%', '🚀', '⚡', '🎯'],
+  //     gridStyle: 'dots'
+  //   },
+  //   marketingPackages: [
+  //     {
+  //       id: 'mp-1',
+  //       title: 'Twitter / X Growth Sprint',
+  //       platform: 'Twitter/X',
+  //       monthlyPrice: 120,
+  //       features: [
+  //         '30 creative posts a month',
+  //         'posting on marketplaces',
+  //         'engaging hashtags',
+  //         'organic reach',
+  //         'engaging post content',
+  //         'Daily engagement & reply threads',
+  //         'Monthly performance report'
+  //       ]
+  //     },
+  //     {
+  //       id: 'mp-2',
+  //       title: 'Facebook Fan & Ad Engine',
+  //       platform: 'Facebook',
+  //       monthlyPrice: 150,
+  //       features: [
+  //         '30 creative posts a month',
+  //         'posting on marketplaces',
+  //         'two meta ad campaigns',
+  //         'engaging hashtags',
+  //         'organic reach',
+  //         'engaging post content',
+  //         'ad campaigns',
+  //         'Facebook Group management'
+  //       ]
+  //     },
+  //     {
+  //       id: 'mp-3',
+  //       title: 'Instagram Reels & Grid Kit',
+  //       platform: 'Instagram',
+  //       monthlyPrice: 150,
+  //       features: [
+  //         '30 creative posts a month',
+  //         'posting on marketplaces',
+  //         'two meta ad campaigns',
+  //         'engaging hashtags',
+  //         'organic reach',
+  //         'engaging post content',
+  //         'ad campaigns',
+  //         'Carousel & Reels creative design'
+  //       ]
+  //     },
+  //     {
+  //       id: 'mp-4',
+  //       title: 'Social Media Full Stack',
+  //       platform: 'Full Stack',
+  //       monthlyPrice: 260,
+  //       badge: 'MOST POPULAR',
+  //       features: [
+  //         '30 creative posts a month',
+  //         'posting on marketplaces',
+  //         'two meta ad campaigns',
+  //         'engaging hashtags',
+  //         'organic reach',
+  //         'engaging post content',
+  //         'ad campaigns',
+  //         'Cross-platform syndication (X, FB, IG, TikTok)',
+  //         'Dedicated growth strategist & monthly call'
+  //       ]
+  //     }
+  //   ],
+  //   marketingCampaigns: [
+  //     {
+  //       id: 'mc-1',
+  //       title: 'Valkyrie VTuber Launch',
+  //       client: 'Valkyrie Channel',
+  //       platform: 'TikTok',
+  //       beforeStat: '1.2k reach',
+  //       afterStat: '84k reach',
+  //       metricLabel: '+6,900% Organic Views',
+  //       gradientSkin: 'from-pink-600 via-purple-700 to-indigo-950',
+  //       summary: 'Short-form viral 3D avatar clips paired with trending audio hooks and targeted hashtag syndication.',
+  //       tactics: ['Trending Audio Sync', '3D Clip Highlights', 'TikTok FYP Hashtags']
+  //     },
+  //     {
+  //       id: 'mc-2',
+  //       title: 'Aether Game Studio Drop',
+  //       client: 'Aether Games',
+  //       platform: 'Meta',
+  //       beforeStat: '1.4x ROAS',
+  //       afterStat: '4.8x ROAS',
+  //       metricLabel: '+340% Ad Conversion',
+  //       gradientSkin: 'from-cyan-600 via-blue-700 to-black',
+  //       summary: 'Targeted Facebook & Instagram video ad campaign featuring 3D gameplay trailers and retargeting funnels.',
+  //       tactics: ['Meta Pixel Funnel', 'Lookalike Audiences', 'A/B Creative Testing']
+  //     },
+  //     {
+  //       id: 'mc-3',
+  //       title: 'CyberKitsune Brand Blitz',
+  //       client: 'CyberKitsune Studio',
+  //       platform: 'X',
+  //       beforeStat: '250 retweets',
+  //       afterStat: '3.4k retweets',
+  //       metricLabel: '+1,260% X Engagement',
+  //       gradientSkin: 'from-amber-500 via-rose-600 to-purple-950',
+  //       summary: 'Interactive daily teaser threads, giveaway mechanics, and high-contrast motion graphic banners.',
+  //       tactics: ['Daily Thread Drops', 'Art Giveaway Funnel', 'Marketplace Cross-Posting']
+  //     },
+  //     {
+  //       id: 'mc-4',
+  //       title: 'Hyperion DAO Token Drop',
+  //       client: 'Hyperion Web3',
+  //       platform: 'YouTube',
+  //       beforeStat: '500 views',
+  //       afterStat: '18.2k views',
+  //       metricLabel: '+3,540% Subscriber Gain',
+  //       gradientSkin: 'from-emerald-600 via-teal-800 to-black',
+  //       summary: '3D cinematic explainer video series paired with YouTube Shorts and creator collaboration plugs.',
+  //       tactics: ['YouTube Shorts Engine', 'SEO Keyword Titles', 'Creator Collabs']
+  //     },
+  //     {
+  //       id: 'mc-5',
+  //       title: 'Kuro Streetwear Drop',
+  //       client: 'Vogue Cyberwear',
+  //       platform: 'Meta',
+  //       beforeStat: '$2.5k sales',
+  //       afterStat: '$28.4k sales',
+  //       metricLabel: '+1,036% Sales Volume',
+  //       gradientSkin: 'from-fuchsia-600 via-pink-700 to-purple-950',
+  //       summary: 'High-converting Instagram Carousel ads showcasing 3D streetwear renders and limited time discount countdowns.',
+  //       tactics: ['Instagram Reels Ads', 'Dynamic Carousel', 'FOMO Timer Offer']
+  //     },
+  //     {
+  //       id: 'mc-6',
+  //       title: 'Solaris VTuber World',
+  //       client: 'Solaris Media',
+  //       platform: 'TikTok',
+  //       beforeStat: '800 follows',
+  //       afterStat: '24.5k follows',
+  //       metricLabel: '+2,960% Follower Growth',
+  //       gradientSkin: 'from-violet-600 via-indigo-800 to-slate-950',
+  //       summary: 'Daily 15-second VTuber banter snippets with interactive comment reply videos and live stream promos.',
+  //       tactics: ['Video Comment Replies', 'Daily Post Cadence', 'Live Stream Plugs']
+  //     }
+  //   ]
+  // },
+  // {
+  //   id: 's9',
+  //   slug: 'video-animation',
+  //   title: '3D Motion Graphics',
+  //   description: 'Fluid simulation, character loops, VJ loops, and broadcast intros.',
+  //   category: 'Animation',
+  //   gradient: 'aurora',
+  //   iconName: 'Film',
+  //   priceRange: '$600 - $2,800',
+  // },
+  // {
+  //   id: 's10',
+  //   slug: 'seo-optimization',
+  //   title: 'Media SEO & Asset Delivery',
+  //   description: '3D GLTF compression, WebP optimization, and instant CDN asset delivery.',
+  //   category: 'Optimization',
+  //   gradient: 'gold',
+  //   iconName: 'Zap',
+  //   priceRange: '$200 - $800',
+  // },
+  // {
+  //   id: 's11',
+  //   slug: 'content-creation',
+  //   title: 'Social Video & Reels',
+  //   description: 'Short-form 3D vertical reels, TikTok hooks, and YouTube video openers.',
+  //   category: 'Social',
+  //   gradient: 'nebula',
+  //   iconName: 'Video',
+  //   priceRange: '$300 - $1,200',
+  // },
+  // {
+  //   id: 's12',
+  //   slug: 'social-branding',
+  //   title: 'Social Kit & Headers',
+  //   description: 'Matching header art for X/Twitter, YouTube, Discord server banners, and Reddit.',
+  //   category: 'Social',
+  //   gradient: 'blurple',
+  //   iconName: 'Share2',
+  //   priceRange: '$180 - $550',
+  // },
+  // {
+  //   id: 's13',
+  //   slug: 'furry-art',
+  //   title: 'Furry Art',
+  //   description: 'custom furry character design that turns your fursona into unforgettable art; reference sheets, avatars, and badges crafted with personality, story, and pride',
+  //   category: 'Avatars & Art',
+  //   gradient: 'sunset',
+  //   iconName: 'Sparkles',
+  //   popular: true,
+  //   badge: 'SERVICE // FURRY REALMS',
+  //   priceRange: '$150 - $270 USD',
+  //   heroCopy: 'custom furry character design that turns your fursona into unforgettable art; reference sheets, avatars, and badges crafted with personality, story, and pride',
+  //   briefParagraphs: [
+  //     'Express your fursona with precision craftsmanship. From full multi-view reference sheets to Discord emote badges and VTuber-ready VRM files, we bring your character to life.',
+  //     'Our studio specializes in anthro character design, vibrant fur gradient palettes, anatomical expression sheets, and high-resolution digital artwork.'
+  //   ],
+  //   process: [
+  //     { number: '01', title: 'Species & Soul', description: 'Defining species, personality traits, backstory lore, and custom color meaning.', iconName: 'Compass' },
+  //     { number: '02', title: 'Sketch Concepts', description: 'Three distinct silhouette directions exploring pose dynamics and anatomy.', iconName: 'PenTool' },
+  //     { number: '03', title: 'Full Ref Sheet', description: 'Front, side, and back orthographic views with expression row and hex palette chips.', iconName: 'Layers' },
+  //     { number: '04', title: 'Variants Kit', description: 'Avatar square crops, badge emotes, and VTuber-ready layer separation export.', iconName: 'Zap' }
+  //   ],
+  //   faq: [
+  //     { id: 'faq-f1', question: 'What views are included in a full ref sheet?', answer: 'Our standard reference sheet includes front view, back view, 3 head expression portraits, a close-up eye/paw detail box, and a 5-color palette chip row.' },
+  //     { id: 'faq-f2', question: 'Can I add custom accessories or clothing toggles?', answer: 'Yes! Toggles for jackets, weapons, jewelry, or alternate fur patterns can be added as modular layer options.' },
+  //     { id: 'faq-f3', question: 'Is the character export VTuber or VRM ready?', answer: 'We deliver clean, PSD/PNG layer-separated files ready for Live2D rigging or 3D VRM modeling in Blender.' },
+  //     { id: 'faq-f4', question: 'Do I own full commercial rights to my fursona art?', answer: '100% yes! You receive complete commercial rights to use your fursona on stream, merchandise, and social media.' }
+  //   ],
+  //   mood: {
+  //     primaryGlow: '#ec4899',
+  //     secondaryGlow: '#8b5cf6',
+  //     particleGlyphs: ['🐾', '✨', '🦊', '💖', '🐾', '✦'],
+  //     gridStyle: 'cyber'
+  //   },
+  //   furryCharacters: [
+  //     {
+  //       id: 'fc-1',
+  //       title: 'Cyber Kitsune Vixen',
+  //       species: 'fox',
+  //       rarity: 'MYTHIC',
+  //       upvotes: 284,
+  //       avatarIcon: '🦊',
+  //       bgGradient: 'from-pink-950 via-purple-900 to-indigo-950',
+  //       traits: [
+  //         { trait_type: 'Species', value: 'Cyber Fox' },
+  //         { trait_type: 'Ears', value: 'Neon Glowing Tips' },
+  //         { trait_type: 'Fur', value: 'Magenta-Cyan Gradient' }
+  //       ],
+  //       bustPriceUSD: 150,
+  //       fullBodyAddonUSD: 80,
+  //       chibiAddonUSD: 40
+  //     },
+  //     {
+  //       id: 'fc-2',
+  //       title: 'Aether Celestial Dragon',
+  //       species: 'dragon',
+  //       rarity: 'LEGENDARY',
+  //       upvotes: 219,
+  //       avatarIcon: '🐉',
+  //       bgGradient: 'from-amber-950 via-purple-950 to-slate-950',
+  //       traits: [
+  //         { trait_type: 'Species', value: 'Celestial Dragon' },
+  //         { trait_type: 'Horns', value: 'Crystal Obsidian' },
+  //         { trait_type: 'Fur', value: 'Deep Nebula Violet' }
+  //       ],
+  //       bustPriceUSD: 150,
+  //       fullBodyAddonUSD: 80,
+  //       chibiAddonUSD: 40
+  //     },
+  //     {
+  //       id: 'fc-3',
+  //       title: 'Neon Lynx Operative',
+  //       species: 'cat',
+  //       rarity: 'EPIC',
+  //       upvotes: 176,
+  //       avatarIcon: '🐱',
+  //       bgGradient: 'from-violet-950 via-pink-900 to-black',
+  //       traits: [
+  //         { trait_type: 'Species', value: 'Shadow Lynx' },
+  //         { trait_type: 'Visor', value: 'Tactical Holo-Mask' },
+  //         { trait_type: 'Fur', value: 'Charcoal Black & Gold' }
+  //       ],
+  //       bustPriceUSD: 150,
+  //       fullBodyAddonUSD: 80,
+  //       chibiAddonUSD: 40
+  //     },
+  //     {
+  //       id: 'fc-4',
+  //       title: 'Shadow Alpha Wolf',
+  //       species: 'wolf',
+  //       rarity: 'LEGENDARY',
+  //       upvotes: 312,
+  //       avatarIcon: '🐺',
+  //       bgGradient: 'from-blue-950 via-slate-900 to-purple-950',
+  //       traits: [
+  //         { trait_type: 'Species', value: 'Dire Wolf' },
+  //         { trait_type: 'Armor', value: 'Cybernetic Shoulder Plates' },
+  //         { trait_type: 'Fur', value: 'Silver Midnight Blue' }
+  //       ],
+  //       bustPriceUSD: 150,
+  //       fullBodyAddonUSD: 80,
+  //       chibiAddonUSD: 40
+  //     },
+  //     {
+  //       id: 'fc-5',
+  //       title: 'Abyssal Reef Shark',
+  //       species: 'shark',
+  //       rarity: 'RARE',
+  //       upvotes: 142,
+  //       avatarIcon: '🦈',
+  //       bgGradient: 'from-cyan-950 via-teal-900 to-black',
+  //       traits: [
+  //         { trait_type: 'Species', value: 'Bio-Luminescent Shark' },
+  //         { trait_type: 'Gills', value: 'Cyan Neon Tubes' },
+  //         { trait_type: 'Fur', value: 'Turquoise Scale Gradient' }
+  //       ],
+  //       bustPriceUSD: 150,
+  //       fullBodyAddonUSD: 80,
+  //       chibiAddonUSD: 40
+  //     },
+  //     {
+  //       id: 'fc-6',
+  //       title: 'Forest Druid Stag',
+  //       species: 'deer',
+  //       rarity: 'RARE',
+  //       upvotes: 128,
+  //       avatarIcon: '🦌',
+  //       bgGradient: 'from-emerald-950 via-stone-900 to-amber-950',
+  //       traits: [
+  //         { trait_type: 'Species', value: 'Ancient Stag' },
+  //         { trait_type: 'Antlers', value: 'Flora Glowing Moss' },
+  //         { trait_type: 'Fur', value: 'Warm Amber Chestnut' }
+  //       ],
+  //       bustPriceUSD: 150,
+  //       fullBodyAddonUSD: 80,
+  //       chibiAddonUSD: 40
+  //     },
+  //     {
+  //       id: 'fc-7',
+  //       title: 'Solaris Flame Kitsune',
+  //       species: 'fox',
+  //       rarity: 'EPIC',
+  //       upvotes: 198,
+  //       avatarIcon: '🦊',
+  //       bgGradient: 'from-orange-950 via-red-900 to-purple-950',
+  //       traits: [
+  //         { trait_type: 'Species', value: 'Nine-Tailed Kitsune' },
+  //         { trait_type: 'Tails', value: 'Plasma Fire Tails' },
+  //         { trait_type: 'Fur', value: 'Sunburst Crimson' }
+  //       ],
+  //       bustPriceUSD: 150,
+  //       fullBodyAddonUSD: 80,
+  //       chibiAddonUSD: 40
+  //     },
+  //     {
+  //       id: 'fc-8',
+  //       title: 'Giga-Chibi Neko Star',
+  //       species: 'cat',
+  //       rarity: 'COMMON',
+  //       upvotes: 245,
+  //       avatarIcon: '🐱',
+  //       bgGradient: 'from-fuchsia-950 via-pink-900 to-purple-950',
+  //       traits: [
+  //         { trait_type: 'Species', value: 'Chibi House Cat' },
+  //         { trait_type: 'Accessory', value: 'Star Potion Bell' },
+  //         { trait_type: 'Fur', value: 'Pastel Bubblegum Pink' }
+  //       ],
+  //       bustPriceUSD: 150,
+  //       fullBodyAddonUSD: 80,
+  //       chibiAddonUSD: 40
+  //     }
+  //   ]
+  // },
+  // {
+  //   id: 's14',
+  //   slug: 'comic-books',
+  //   title: 'Comic Books',
+  //   description: 'custom comic and manga issues that turn your story into collectible cinema; from single covers to full issues with panel-by-panel craft',
+  //   category: 'Comics & Manga',
+  //   gradient: 'gold',
+  //   iconName: 'BookOpen',
+  //   popular: true,
+  //   badge: 'SERVICE // COMIC FORGE',
+  //   priceRange: '$110 - $220 USD',
+  //   heroCopy: 'custom comic and manga issues that turn your story into collectible cinema; from single covers to full issues with panel-by-panel craft',
+  //   briefParagraphs: [
+  //     'Turn your original narrative into published cinematic sequential art. From variant covers to full digital comic issues and webtoon panel spreads.',
+  //     'We handle complete comic production: script break-downs, dynamic penciling, crisp digital inking, vibrant coloring, and custom letter bubbles.'
+  //   ],
+  //   process: [
+  //     { number: '01', title: 'Script & Storyboard', description: 'Page breakdown, pacing beats, panel count, and dramatic cliffhangers.', iconName: 'Compass' },
+  //     { number: '02', title: 'Panel Layout', description: 'Cinematic camera angles, focal points, and fluid reading composition.', iconName: 'Grid' },
+  //     { number: '03', title: 'Inks & Colors', description: 'Dynamic line weight, ink crosshatching, and evocative mood color palettes.', iconName: 'Feather' },
+  //     { number: '04', title: 'Lettering & Export', description: 'Custom dialogue bubbles, impact sound FX, PDF/CBR export plus web reader page.', iconName: 'CheckCircle' }
+  //   ],
+  //   faq: [
+  //     { id: 'faq-c1', question: 'What formats do you deliver for comic books?', answer: 'We deliver print-ready PDF (CMYK with bleed), digital CBR/CBZ reader files, and webtoon vertical scroll slices.' },
+  //     { id: 'faq-c2', question: 'How much does a full comic page cost versus a cover?', answer: 'Custom comic covers are $220 USD, while interior lined and colored comic pages are $140 USD per page (Manga art $110).' },
+  //     { id: 'faq-c3', question: 'Can I provide my own script and panel outlines?', answer: 'Yes! You can upload your script draft or rough thumbs, and our storyboard artist will optimize panel layout.' },
+  //     { id: 'faq-c4', question: 'Do you design custom sound FX and speech bubbles?', answer: 'Yes, every issue includes hand-drawn action lettering (BOOM, KABOW, WHAM) and stylized dialogue bubbles.' }
+  //   ],
+  //   mood: {
+  //     primaryGlow: '#eab308',
+  //     secondaryGlow: '#dc2626',
+  //     particleGlyphs: ['💬', '💥', '⚡', '📖', '✦', '⭐'],
+  //     gridStyle: 'dots'
+  //   },
+  //   comicCovers: [
+  //     {
+  //       id: 'cc-1',
+  //       issueNumber: '#01',
+  //       title: 'Aura Champions: Rebirth',
+  //       genreTag: 'Hero Landing',
+  //       rarity: 'FOIL 1/1',
+  //       coverPriceUSD: 220,
+  //       pagePriceUSD: 140,
+  //       bgGradient: 'from-amber-950 via-red-950 to-purple-950',
+  //       upvotes: 340,
+  //       panelsPreview: [
+  //         { panelNum: 1, caption: 'NEW TOKYO - 2088', speechBubble: 'The sky is falling... but we hold the line!' },
+  //         { panelNum: 2, caption: 'PLASMA IGNITION', speechBubble: 'Power at 100%. Engage thrusters!' },
+  //         { panelNum: 3, caption: 'FINAL IMPACT', speechBubble: 'FOR THE REALM!' }
+  //       ]
+  //     },
+  //     {
+  //       id: 'cc-2',
+  //       issueNumber: '#04',
+  //       title: 'Nebula Odyssey',
+  //       genreTag: 'Space Opera',
+  //       rarity: 'COLLECTOR',
+  //       coverPriceUSD: 220,
+  //       pagePriceUSD: 140,
+  //       bgGradient: 'from-blue-950 via-purple-950 to-indigo-950',
+  //       upvotes: 215,
+  //       panelsPreview: [
+  //         { panelNum: 1, caption: 'DEEP SPACE SECTOR 9', speechBubble: 'Probes detected unknown energy signature.' },
+  //         { panelNum: 2, caption: 'EVENT HORIZON', speechBubble: 'Jump drive engaged in 3... 2... 1...' },
+  //         { panelNum: 3, caption: 'FIRST CONTACT', speechBubble: 'Welcome to the void.' }
+  //       ]
+  //     },
+  //     {
+  //       id: 'cc-3',
+  //       issueNumber: '#02',
+  //       title: 'Cyber Noir Detective',
+  //       genreTag: 'Noir Cat',
+  //       rarity: 'LIMITED',
+  //       coverPriceUSD: 220,
+  //       pagePriceUSD: 140,
+  //       bgGradient: 'from-slate-950 via-zinc-900 to-purple-950',
+  //       upvotes: 189,
+  //       panelsPreview: [
+  //         { panelNum: 1, caption: 'RAIN ON 5TH AVENUE', speechBubble: 'In this city, secrets stay buried until the rain washes them up.' },
+  //         { panelNum: 2, caption: 'THE WHISPER', speechBubble: 'Check the ledger at midnight...' },
+  //         { panelNum: 3, caption: 'FOOTSTEPS', speechBubble: 'Looks like company arrived.' }
+  //       ]
+  //     },
+  //     {
+  //       id: 'cc-4',
+  //       issueNumber: '#07',
+  //       title: 'Titan Protocol',
+  //       genreTag: 'Mecha Dawn',
+  //       rarity: 'FIRST PRINT',
+  //       coverPriceUSD: 220,
+  //       pagePriceUSD: 140,
+  //       bgGradient: 'from-red-950 via-amber-950 to-black',
+  //       upvotes: 278,
+  //       panelsPreview: [
+  //         { panelNum: 1, caption: 'HANGAR BAY 03', speechBubble: 'Unit 01 online. All systems nominal.' },
+  //         { panelNum: 2, caption: 'CATAPULT LAUNCH', speechBubble: 'Clear the runway!' },
+  //         { panelNum: 3, caption: 'TITAN CLASH', speechBubble: 'Target locked!' }
+  //       ]
+  //     },
+  //     {
+  //       id: 'cc-5',
+  //       issueNumber: '#03',
+  //       title: 'Aether Sword Legends',
+  //       genreTag: 'Fantasy Quest',
+  //       rarity: 'COLLECTOR',
+  //       coverPriceUSD: 220,
+  //       pagePriceUSD: 140,
+  //       bgGradient: 'from-emerald-950 via-teal-950 to-purple-950',
+  //       upvotes: 164,
+  //       panelsPreview: [
+  //         { panelNum: 1, caption: 'THE WHISPERING FOREST', speechBubble: 'The ancient runes glow brighter as night falls.' },
+  //         { panelNum: 2, caption: 'BLADE DRAWN', speechBubble: 'By the light of the moon, I swear!' },
+  //         { panelNum: 3, caption: 'SPELLCASTING', speechBubble: 'Aetherium Shield!' }
+  //       ]
+  //     },
+  //     {
+  //       id: 'cc-6',
+  //       issueNumber: '#05',
+  //       title: 'Data Vault Heist',
+  //       genreTag: 'Cyber Heist',
+  //       rarity: 'LIMITED',
+  //       coverPriceUSD: 220,
+  //       pagePriceUSD: 140,
+  //       bgGradient: 'from-cyan-950 via-blue-950 to-black',
+  //       upvotes: 201,
+  //       panelsPreview: [
+  //         { panelNum: 1, caption: 'TOWER 88 - ROOFTOP', speechBubble: 'Lasers bypassed. We have 45 seconds.' },
+  //         { panelNum: 2, caption: 'JACK IN', speechBubble: 'Downloading core data now.' },
+  //         { panelNum: 3, caption: 'EXFILTRATION', speechBubble: 'Jump for the hover-cab!' }
+  //       ]
+  //     },
+  //     {
+  //       id: 'cc-7',
+  //       issueNumber: '#01',
+  //       title: 'Eclipse Bloodlines',
+  //       genreTag: 'Horror Moon',
+  //       rarity: 'FOIL 1/1',
+  //       coverPriceUSD: 220,
+  //       pagePriceUSD: 140,
+  //       bgGradient: 'from-purple-950 via-fuchsia-950 to-black',
+  //       upvotes: 310,
+  //       panelsPreview: [
+  //         { panelNum: 1, caption: 'FULL MOON MIDNIGHT', speechBubble: 'The curse awakens with the tide.' },
+  //         { panelNum: 2, caption: 'TRANSFORMATION', speechBubble: 'The shadows take form...' },
+  //         { panelNum: 3, caption: 'HUNTER DESTINY', speechBubble: 'Run!' }
+  //       ]
+  //     },
+  //     {
+  //       id: 'cc-8',
+  //       issueNumber: '#08',
+  //       title: 'Velocity League',
+  //       genreTag: 'Sports Underdog',
+  //       rarity: 'FIRST PRINT',
+  //       coverPriceUSD: 220,
+  //       pagePriceUSD: 140,
+  //       bgGradient: 'from-orange-950 via-amber-900 to-indigo-950',
+  //       upvotes: 145,
+  //       panelsPreview: [
+  //         { panelNum: 1, caption: 'FINAL ROUND - 10 SECONDS', speechBubble: 'One last lap. Leave everything on the track.' },
+  //         { panelNum: 2, caption: 'OVERDRIVE BOOST', speechBubble: 'N2O engaged!' },
+  //         { panelNum: 3, caption: 'VICTORY CROSSED', speechBubble: 'NEW RECORD!' }
+  //       ]
+  //     }
+  //   ]
+  // },
+  // {
+  //   id: 's15',
+  //   slug: 'e-books',
+  //   title: 'E-Books & Indie Books',
+  //   description: 'covers and interiors that make indie authors look shelved next to bestsellers; genre-true covers, clean typesetting, KDP-ready files',
+  //   category: 'Publishing',
+  //   gradient: 'aurora',
+  //   iconName: 'Book',
+  //   popular: true,
+  //   badge: 'SERVICE // INDIE PRESS',
+  //   priceRange: '$120 - $310 USD',
+  //   heroCopy: 'covers and interiors that make indie authors look shelved next to bestsellers; genre-true covers, clean typesetting, KDP-ready files',
+  //   briefParagraphs: [
+  //     'Give your manuscript the professional polish it deserves. Stand out in online bookstores with eye-catching cover design and beautifully formatted interiors.',
+  //     'Full publishing package delivery including high-res jacket wrap files for Amazon KDP, IngramSpark PDF prints, and reflowable EPUB files for Kindle and Apple Books.'
+  //   ],
+  //   process: [
+  //     { number: '01', title: 'Genre Research', description: 'Analyzing Amazon bestseller shelf trends, target audience expectations, and genre color tropes.', iconName: 'Compass' },
+  //     { number: '02', title: 'Cover Concept', description: 'Designing striking typography hierarchy, focal symbol graphics, and high-impact color palette.', iconName: 'Feather' },
+  //     { number: '03', title: 'Interior Typesetting', description: 'Formatting chapter openers, drop caps, header folios, running headers, and clean margins.', iconName: 'Layers' },
+  //     { number: '04', title: 'Print & EPUB Export', description: 'Generating Amazon KDP trim sizes, IngramSpark PDFs, and validated reflowable EPUB files.', iconName: 'CheckCircle' }
+  //   ],
+  //   faq: [
+  //     { id: 'faq-e1', question: 'What files are delivered for e-books and print books?', answer: 'We provide KDP print-ready jacket wraps (front, spine, back), reflowable EPUB for Kindle/Kobo, and interior PDF files.' },
+  //     { id: 'faq-e2', question: 'How much does a book cover cost versus interior typesetting?', answer: 'Standalone custom book covers are $120–$130 USD, while complete interior formatting & typesetting spreads are $180 USD.' },
+  //     { id: 'faq-e3', question: 'Can you handle custom trim sizes like 6x9 or 5.5x8.5?', answer: 'Yes! We format precise spine width calculations based on your paper stock and exact page count.' },
+  //     { id: 'faq-e4', question: 'Are chapter headers and drop caps custom designed?', answer: 'Yes, every book interior features custom vector chapter headers, elegant drop caps, and matching page folios.' }
+  //   ],
+  //   mood: {
+  //     primaryGlow: '#a855f7',
+  //     secondaryGlow: '#f59e0b',
+  //     particleGlyphs: ['🪶', '✻', '📖', '✨', '✒️', '✦'],
+  //     gridStyle: 'blueprint'
+  //   },
+  //   ebookSpines: [
+  //     {
+  //       id: 'eb-1',
+  //       title: 'The Astral Codex',
+  //       author: 'Evelyn Sterling',
+  //       genreTag: 'Sci-Fi Fantasy',
+  //       spineHeightPx: 240,
+  //       spineSkin: 'from-purple-900 via-indigo-950 to-black',
+  //       trimSize: '6" x 9"',
+  //       pageCount: 384,
+  //       coverPriceUSD: 130,
+  //       interiorSpreadUSD: 180,
+  //       deliverables: ['KDP Paperback Wrap', 'Kindle EPUB', 'Interior Formatting PDF'],
+  //       upvotes: 290
+  //     },
+  //     {
+  //       id: 'eb-2',
+  //       title: 'Cyberpunk Chronicles',
+  //       author: 'Marcus Vance',
+  //       genreTag: 'Cyberpunk',
+  //       spineHeightPx: 210,
+  //       spineSkin: 'from-cyan-950 via-blue-900 to-black',
+  //       trimSize: '5.5" x 8.5"',
+  //       pageCount: 312,
+  //       coverPriceUSD: 130,
+  //       interiorSpreadUSD: 180,
+  //       deliverables: ['KDP Hardcover Wrap', 'Reflowable EPUB', 'IngramSpark Print PDF'],
+  //       upvotes: 210
+  //     },
+  //     {
+  //       id: 'eb-3',
+  //       title: 'Echoes of Eternity',
+  //       author: 'Clara Thorne',
+  //       genreTag: 'Dark Fantasy',
+  //       spineHeightPx: 225,
+  //       spineSkin: 'from-amber-950 via-rose-950 to-purple-950',
+  //       trimSize: '6" x 9"',
+  //       pageCount: 420,
+  //       coverPriceUSD: 130,
+  //       interiorSpreadUSD: 180,
+  //       deliverables: ['Dust Jacket Wrap', 'Apple Books EPUB', 'Typeset PDF'],
+  //       upvotes: 185
+  //     },
+  //     {
+  //       id: 'eb-4',
+  //       title: 'Kingdoms of Dust',
+  //       author: 'Darian Frost',
+  //       genreTag: 'Epic Fantasy',
+  //       spineHeightPx: 195,
+  //       spineSkin: 'from-emerald-950 via-teal-900 to-black',
+  //       trimSize: '5" x 8"',
+  //       pageCount: 280,
+  //       coverPriceUSD: 130,
+  //       interiorSpreadUSD: 180,
+  //       deliverables: ['KDP Paperback Wrap', 'Kindle EPUB', 'Source InDesign File'],
+  //       upvotes: 156
+  //     },
+  //     {
+  //       id: 'eb-5',
+  //       title: 'Shadow & Starlight',
+  //       author: 'Aria Vane',
+  //       genreTag: 'Romantasy',
+  //       spineHeightPx: 235,
+  //       spineSkin: 'from-pink-950 via-purple-900 to-indigo-950',
+  //       trimSize: '6" x 9"',
+  //       pageCount: 396,
+  //       coverPriceUSD: 130,
+  //       interiorSpreadUSD: 180,
+  //       deliverables: ['Foil Embossed Wrap', 'Kindle EPUB', 'Chapter Icon Pack'],
+  //       upvotes: 340
+  //     },
+  //     {
+  //       id: 'eb-6',
+  //       title: 'The Clockwork Alchemist',
+  //       author: 'Gideon Cross',
+  //       genreTag: 'Steampunk',
+  //       spineHeightPx: 185,
+  //       spineSkin: 'from-orange-950 via-amber-900 to-black',
+  //       trimSize: '5.25" x 8"',
+  //       pageCount: 260,
+  //       coverPriceUSD: 130,
+  //       interiorSpreadUSD: 180,
+  //       deliverables: ['KDP Paperback Wrap', 'Reflowable EPUB', 'Print PDF'],
+  //       upvotes: 142
+  //     },
+  //     {
+  //       id: 'eb-7',
+  //       title: 'Neon Dynasty',
+  //       author: 'Sora Tanaka',
+  //       genreTag: 'Urban Fantasy',
+  //       spineHeightPx: 220,
+  //       spineSkin: 'from-fuchsia-950 via-purple-950 to-black',
+  //       trimSize: '5.5" x 8.5"',
+  //       pageCount: 340,
+  //       coverPriceUSD: 130,
+  //       interiorSpreadUSD: 180,
+  //       deliverables: ['Full Wrap PDF', 'Kindle EPUB', 'IngramSpark PDF'],
+  //       upvotes: 198
+  //     },
+  //     {
+  //       id: 'eb-8',
+  //       title: 'Rogue Starship',
+  //       author: 'Jaxom Cole',
+  //       genreTag: 'Space Opera',
+  //       spineHeightPx: 200,
+  //       spineSkin: 'from-blue-950 via-slate-900 to-indigo-950',
+  //       trimSize: '6" x 9"',
+  //       pageCount: 300,
+  //       coverPriceUSD: 130,
+  //       interiorSpreadUSD: 180,
+  //       deliverables: ['KDP Paperback Wrap', 'Reflowable EPUB', 'Interior PDF'],
+  //       upvotes: 172
+  //     },
+  //     {
+  //       id: 'eb-9',
+  //       title: 'Whispers in the Void',
+  //       author: 'Mina Hargrove',
+  //       genreTag: 'Cosmic Horror',
+  //       spineHeightPx: 215,
+  //       spineSkin: 'from-violet-950 via-zinc-900 to-black',
+  //       trimSize: '5.5" x 8.5"',
+  //       pageCount: 328,
+  //       coverPriceUSD: 130,
+  //       interiorSpreadUSD: 180,
+  //       deliverables: ['Hardcover Wrap', 'Kindle EPUB', 'Typeset PDF'],
+  //       upvotes: 225
+  //     },
+  //     {
+  //       id: 'eb-10',
+  //       title: 'The Dragon Scholar',
+  //       author: 'Kaelen Rhys',
+  //       genreTag: 'LitRPG / Progression',
+  //       spineHeightPx: 230,
+  //       spineSkin: 'from-amber-950 via-yellow-950 to-stone-900',
+  //       trimSize: '6" x 9"',
+  //       pageCount: 450,
+  //       coverPriceUSD: 130,
+  //       interiorSpreadUSD: 180,
+  //       deliverables: ['KDP Paperback Wrap', 'Kindle EPUB', 'Stat Block Layouts'],
+  //       upvotes: 312
+  //     }
+  //   ]
+  // },
+  // {
+  //   id: 's16',
+  //   slug: 'indie-game',
+  //   title: 'Indie Game Art',
+  //   description: 'character sheets, asset packs, and UI that give indie games an unforgettable look; engine-ready exports and a style bible included',
+  //   category: 'Game Art',
+  //   gradient: 'nebula',
+  //   iconName: 'Gamepad2',
+  //   popular: true,
+  //   badge: 'SERVICE // GAME SMITH',
+  //   priceRange: '$200 - $260 USD',
+  //   heroCopy: 'character sheets, asset packs, and UI that give indie games an unforgettable look; engine-ready exports and a style bible included',
+  //   briefParagraphs: [
+  //     'Engine-ready game art assets built for Unity, Godot, Unreal Engine, and GameMaker. Elevate your indie game with pixel-perfect sprites, tilemaps, and UI HUD kits.',
+  //     'Every package includes clean layer separation, texture atlases, modular tile sets, sprite sheets with animation metadata, and a comprehensive style bible.'
+  //   ],
+  //   process: [
+  //     { number: '01', title: 'Game Vision', description: 'Game genre analysis, camera perspective (2D top-down, side-scroller, isometric), and reference style mix.', iconName: 'Compass' },
+  //     { number: '02', title: 'Concept Sheets', description: 'Character turnarounds, prop silhouettes, environmental color keys, and animation keyframes.', iconName: 'PenTool' },
+  //     { number: '03', title: 'Asset Pack', description: 'Clean sprite sheets, seamless tilemaps, and UI icons with named layers in atlas layouts.', iconName: 'Layers' },
+  //     { number: '04', title: 'UI Kit & Export', description: 'HUD elements, health bars, main menus, engine-ready atlases plus a studio style bible.', iconName: 'Zap' }
+  //   ],
+  //   faq: [
+  //     { id: 'faq-g1', question: 'Which game engines are supported?', answer: 'Our asset packs are exported as texture atlases, PNG sprite sheets, and JSON metadata compatible with Unity, Godot, Unreal, GameMaker, and Construct.' },
+  //     { id: 'faq-g2', question: 'What is the price for asset packs versus character sheets?', answer: 'Engine-ready Asset Packs (128+ sprites/tiles) are $260 USD, while multi-pose Character Sheets are $200 USD.' },
+  //     { id: 'faq-g3', question: 'Do you provide animation sprite sheets for run cycles?', answer: 'Yes! Character sprite sheets include walk, run, jump, attack, and idle animation frames with frame timing data.' },
+  //     { id: 'faq-g4', question: 'Is a game style bible included with asset packs?', answer: 'Yes, every asset pack includes a PDF Style Bible detailing pixel resolution, color palettes, and tile collision grids.' }
+  //   ],
+  //   mood: {
+  //     primaryGlow: '#14b8a6',
+  //     secondaryGlow: '#f97316',
+  //     particleGlyphs: ['🟩', '➕', '🎮', '⚡', '▪️', '👾'],
+  //     gridStyle: 'cyber'
+  //   },
+  //   indieGamePacks: [
+  //     {
+  //       id: 'gp-1',
+  //       title: 'Platformer Hero Sprite Kit',
+  //       genreTag: '2D Action',
+  //       contentCount: '128 Sprites',
+  //       rarity: 'ENGINE READY',
+  //       packPriceUSD: 260,
+  //       characterSheetPriceUSD: 200,
+  //       bgGradient: 'from-teal-950 via-emerald-900 to-black',
+  //       previewAtlas: ['Idle 4f', 'Run 8f', 'Jump 6f', 'Attack 10f'],
+  //       upvotes: 310
+  //     },
+  //     {
+  //       id: 'gp-2',
+  //       title: 'Tavern & Village Tileset',
+  //       genreTag: 'RPG / Top-Down',
+  //       contentCount: '64 Tiles',
+  //       rarity: 'EPIC KIT',
+  //       packPriceUSD: 260,
+  //       characterSheetPriceUSD: 200,
+  //       bgGradient: 'from-amber-950 via-orange-950 to-stone-900',
+  //       previewAtlas: ['Wood Walls', 'Stone Floor', 'Furniture', 'Lighting'],
+  //       upvotes: 245
+  //     },
+  //     {
+  //       id: 'gp-3',
+  //       title: 'Sci-Fi HUD & Cyber UI Kit',
+  //       genreTag: 'Futuristic UI',
+  //       contentCount: '32 HUD Elements',
+  //       rarity: 'LEGENDARY ATLAS',
+  //       packPriceUSD: 260,
+  //       characterSheetPriceUSD: 200,
+  //       bgGradient: 'from-cyan-950 via-blue-900 to-purple-950',
+  //       previewAtlas: ['Health Bar', 'Minimap Ring', 'Weapon Slot', 'Dialogue Box'],
+  //       upvotes: 380
+  //     },
+  //     {
+  //       id: 'gp-4',
+  //       title: 'Cozy Farm & Crop Icons',
+  //       genreTag: 'Simulation',
+  //       contentCount: '96 Icons',
+  //       rarity: 'ENGINE READY',
+  //       packPriceUSD: 260,
+  //       characterSheetPriceUSD: 200,
+  //       bgGradient: 'from-green-950 via-emerald-900 to-amber-950',
+  //       previewAtlas: ['Seeds', 'Vegetables', 'Tools', 'Weather Icons'],
+  //       upvotes: 195
+  //     },
+  //     {
+  //       id: 'gp-5',
+  //       title: 'Dungeon Crawler Sprite Pack',
+  //       genreTag: 'Rogue-Like',
+  //       contentCount: '160 Sprites',
+  //       rarity: 'EPIC KIT',
+  //       packPriceUSD: 260,
+  //       characterSheetPriceUSD: 200,
+  //       bgGradient: 'from-purple-950 via-slate-900 to-black',
+  //       previewAtlas: ['Skeleton Warrior', 'Loot Chests', 'Trap Tiles', 'Magic FX'],
+  //       upvotes: 270
+  //     },
+  //     {
+  //       id: 'gp-6',
+  //       title: 'Space Shooter FX & Ships',
+  //       genreTag: 'Arcade Shmup',
+  //       contentCount: '80 VFX Atlases',
+  //       rarity: 'LEGENDARY ATLAS',
+  //       packPriceUSD: 260,
+  //       characterSheetPriceUSD: 200,
+  //       bgGradient: 'from-indigo-950 via-blue-950 to-black',
+  //       previewAtlas: ['Player Ship', 'Laser Beams', 'Explosions', 'Shield Ring'],
+  //       upvotes: 230
+  //     }
+  //   ]
+  // },
+  // {
+  //   id: 's17',
+  //   slug: 'discord-bot',
+  //   title: 'Discord Bot & Automation',
+  //   description: 'Custom Discord bots featuring slash command systems, automated moderation, verification flows, Web3/crypto triggers, and 24/7 cloud hosting.',
+  //   category: 'Bots & Automation',
+  //   gradient: 'nebula',
+  //   iconName: 'Bot',
+  //   popular: true,
+  //   badge: 'SERVICE // DISCORD BOT',
+  //   priceRange: '$350 - $2,200',
+  //   heroCopy: 'Elevate your community with custom Discord bots, slash commands, automated moderation, verification systems, and seamless 24/7 cloud deployment.',
+  //   briefParagraphs: [
+  //     'Transform your Discord server into an automated, high-engagement community hub. We engineer custom Node.js and Python Discord bots tailored to your guild.',
+  //     'From custom economy systems, ticket handling, and automated role assignment to live API feeds and Web3 verification, we handle build, hosting, and SLA maintenance.'
+  //   ],
+  //   process: [
+  //     { number: '01', title: 'Architecture & Scope', description: 'Defining bot commands, permissions hierarchy, database schemas, and external API integrations.', iconName: 'Compass' },
+  //     { number: '02', title: 'Bot Development', description: 'Writing clean Discord.js v14 TypeScript codebases with slash command builders and button interactions.', iconName: 'Code' },
+  //     { number: '03', title: 'Testing & Guild Deploy', description: 'Testing permission gates, rate limit handling, and multi-guild scalability in test servers.', iconName: 'Rocket' },
+  //     { number: '04', title: '24/7 Cloud Hosting', description: 'Deploying to high-availability VPS cloud instances with SSL, auto-restart triggers, and database backups.', iconName: 'ShieldCheck' }
+  //   ],
+  //   faq: [
+  //     { id: 'faq-db1', question: 'Will you host the Discord bot 24/7 for me?', answer: 'Yes! Our Pro and Enterprise packages include dedicated 24/7 cloud VPS hosting with 99.9% uptime guaranteed.' },
+  //     { id: 'faq-db2', question: 'Can the bot integrate with my website or database?', answer: 'Absolutely! We connect Discord bots directly to REST APIs, Firebase, PostgreSQL, Stripe, or Web3 wallets.' },
+  //     { id: 'faq-db3', question: 'Do you provide full source code?', answer: 'Yes, 100% full GitHub source code ownership is transferred to you upon project signoff.' }
+  //   ],
+  //   mood: {
+  //     primaryGlow: '#5865F2',
+  //     secondaryGlow: '#a855f7',
+  //     particleGlyphs: ['🤖', '⚡', '💬', '👑', '✦'],
+  //     gridStyle: 'cyber'
+  //   }
+  // },
   {
     id: 's18',
     slug: 'ai-saas',
@@ -2057,40 +2057,40 @@ export const AURA_SERVICES: AuraService[] = [
       gridStyle: 'cyber'
     }
   },
-  {
-    id: 's20',
-    slug: 'game-dev',
-    title: 'Android & Unreal Game Development',
-    description: 'High-performance 3D & 2D game development for Android Play Store and PC/Steam using Unreal Engine 5 & Unity. Physics, multiplayer netcode, and UI kits.',
-    category: 'Gaming & 3D',
-    gradient: 'aurora',
-    iconName: 'Gamepad2',
-    popular: true,
-    badge: 'SERVICE // GAME DEV',
-    priceRange: '$2,500 - $14,500',
-    heroCopy: 'Turn game concepts into high-octane 3D & 2D Android Play Store releases and Steam PC titles powered by Unreal Engine 5, Unity, custom shaders, and multiplayer netcode.',
-    briefParagraphs: [
-      'Game development demands elite engineering, stunning visual shaders, optimized 60fps mobile performance, and engaging gameplay loops.',
-      'We handle complete game creation: GDD design, 3D character rigging, physics programming, level design, mobile controls optimization, Google Play Games integration, and Steam store publishing.'
-    ],
-    process: [
-      { number: '01', title: 'GDD & Prototype', description: 'Game Design Document creation, core mechanic whiteboxing, control scheme, and target framerate spec.', iconName: 'Compass' },
-      { number: '02', title: 'Engine & Art Pipeline', description: 'Unreal Engine / Unity scene assembly, custom HLSL/PBR shaders, lighting, and low-poly mobile optimization.', iconName: 'Code' },
-      { number: '03', title: 'Physics & Netcode', description: 'Programming character movement, ragdoll physics, AI enemy behavior, and multiplayer socket connections.', iconName: 'Zap' },
-      { number: '04', title: 'Store Submission', description: 'Android APK / AAB compilation, Google Play Store listing, Steamworks setup, and post-launch patching.', iconName: 'Rocket' }
-    ],
-    faq: [
-      { id: 'faq-gd1', question: 'Do you publish games on Google Play Store and Steam?', answer: 'Yes! We handle full APK/AAB builds, Google Play Console setup, age rating certification, and Steamworks store page submission.' },
-      { id: 'faq-gd2', question: 'How much does Android or Unreal game development cost?', answer: '2D mobile prototypes start at $2,500, 3D Unreal Engine games start at $6,500, and full multiplayer game ecosystems are $14,500+.' },
-      { id: 'faq-gd3', question: 'Will the game run smoothly on budget Android phones?', answer: 'Yes! We perform strict LOD (Level of Detail) optimization, texture compression, and draw call batching for stable 60fps.' }
-    ],
-    mood: {
-      primaryGlow: '#10b981',
-      secondaryGlow: '#ec4899',
-      particleGlyphs: ['🎮', '⚡', '🕹️', '🏆', '✦'],
-      gridStyle: 'cyber'
-    }
-  }
+  // {
+  //   id: 's20',
+  //   slug: 'game-dev',
+  //   title: 'Android & Unreal Game Development',
+  //   description: 'High-performance 3D & 2D game development for Android Play Store and PC/Steam using Unreal Engine 5 & Unity. Physics, multiplayer netcode, and UI kits.',
+  //   category: 'Gaming & 3D',
+  //   gradient: 'aurora',
+  //   iconName: 'Gamepad2',
+  //   popular: true,
+  //   badge: 'SERVICE // GAME DEV',
+  //   priceRange: '$2,500 - $14,500',
+  //   heroCopy: 'Turn game concepts into high-octane 3D & 2D Android Play Store releases and Steam PC titles powered by Unreal Engine 5, Unity, custom shaders, and multiplayer netcode.',
+  //   briefParagraphs: [
+  //     'Game development demands elite engineering, stunning visual shaders, optimized 60fps mobile performance, and engaging gameplay loops.',
+  //     'We handle complete game creation: GDD design, 3D character rigging, physics programming, level design, mobile controls optimization, Google Play Games integration, and Steam store publishing.'
+  //   ],
+  //   process: [
+  //     { number: '01', title: 'GDD & Prototype', description: 'Game Design Document creation, core mechanic whiteboxing, control scheme, and target framerate spec.', iconName: 'Compass' },
+  //     { number: '02', title: 'Engine & Art Pipeline', description: 'Unreal Engine / Unity scene assembly, custom HLSL/PBR shaders, lighting, and low-poly mobile optimization.', iconName: 'Code' },
+  //     { number: '03', title: 'Physics & Netcode', description: 'Programming character movement, ragdoll physics, AI enemy behavior, and multiplayer socket connections.', iconName: 'Zap' },
+  //     { number: '04', title: 'Store Submission', description: 'Android APK / AAB compilation, Google Play Store listing, Steamworks setup, and post-launch patching.', iconName: 'Rocket' }
+  //   ],
+  //   faq: [
+  //     { id: 'faq-gd1', question: 'Do you publish games on Google Play Store and Steam?', answer: 'Yes! We handle full APK/AAB builds, Google Play Console setup, age rating certification, and Steamworks store page submission.' },
+  //     { id: 'faq-gd2', question: 'How much does Android or Unreal game development cost?', answer: '2D mobile prototypes start at $2,500, 3D Unreal Engine games start at $6,500, and full multiplayer game ecosystems are $14,500+.' },
+  //     { id: 'faq-gd3', question: 'Will the game run smoothly on budget Android phones?', answer: 'Yes! We perform strict LOD (Level of Detail) optimization, texture compression, and draw call batching for stable 60fps.' }
+  //   ],
+  //   mood: {
+  //     primaryGlow: '#10b981',
+  //     secondaryGlow: '#ec4899',
+  //     particleGlyphs: ['🎮', '⚡', '🕹️', '🏆', '✦'],
+  //     gridStyle: 'cyber'
+  //   }
+  // }
 ];
 
 export const POLAROID_CARDS = [
@@ -2648,19 +2648,19 @@ export const TEAM_MEMBERS: TeamMember[] = [
     roleTagColor: 'gold',
     avatarId: 0,
     bio: 'Visionary behind Aura Artistry. 8 years of 3D direction experience. Believes every pixel should earn its place on the screen.',
-    discordUsername: 'aria_voss',
-    discordProfileUrl: 'https://discord.com/users/YOUR_ID_1'
+    // discordUsername: 'aria.vose',
+    // discordProfileUrl: 'https://discord.com/users/751613643136827512'
   },
   {
     id: 't2',
-    name: 'Kaelen Drave',
-    role: 'Lead 3D Artist & Sculptor',
-    roleBadge: '3D LEAD',
+    name: 'Luna Park',
+    role: 'Lead Generation & Sales Strategist',
+    roleBadge: 'SALES LEAD',
     roleTagColor: 'violet',
     avatarId: 8,
-    bio: 'ZBrush master sculptor. Specializes in high-poly character creation and PBR texture baking. Every mesh tells a story.',
-    discordUsername: 'aria_voss',
-    discordProfileUrl: 'https://discord.com/users/YOUR_ID_2'
+    bio: 'Expert in finding quality leads, boosting sales, and turning prospects into loyal customers.',
+    // discordUsername: 'lunapark_07',
+    // discordProfileUrl: 'https://discord.com/users/1169348975942434848'
   },
   {
     id: 't3',
@@ -2670,8 +2670,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
     roleTagColor: 'cyan',
     avatarId: 4,
     bio: 'Full-stack engineer building 60fps WebGL experiences. React, Three.js, WebGPU — if it runs in a browser, she makes it fly.',
-    discordUsername: 'aria_voss',
-    discordProfileUrl: 'https://discord.com/users/YOUR_ID_3'
+    // discordUsername: 'aria_voss',
+    // discordProfileUrl: 'https://discord.com/users/YOUR_ID_3'
   },
   {
     id: 't4',
@@ -2681,8 +2681,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
     roleTagColor: 'pink',
     avatarId: 11,
     bio: 'Crafts visual identities that stick. From mascot logos to complete brand systems — every color, font, and layout is intentional.',
-    discordUsername: 'aria_voss',
-    discordProfileUrl: 'https://discord.com/users/YOUR_ID_4'
+    // discordUsername: 'aria_voss',
+    // discordProfileUrl: 'https://discord.com/users/YOUR_ID_4'
   },
   {
     id: 't5',
@@ -2703,19 +2703,19 @@ export const TEAM_MEMBERS: TeamMember[] = [
     roleTagColor: 'violet',
     avatarId: 13,
     bio: 'Cinematic motion graphics and particle VFX specialist. After Effects, Cinema 4D, and Unreal Engine Sequencer — frames that move people.',
-    discordUsername: 'aria_voss',
-    discordProfileUrl: 'https://discord.com/users/YOUR_ID_6'
+    // discordUsername: 'aria_voss',
+    // discordProfileUrl: 'https://discord.com/users/YOUR_ID_6'
   },
   {
     id: 't7',
-    name: 'Luna Park',
+    name: 'Kaelen Drave',
     role: 'VTuber Rigging Specialist',
     roleBadge: 'RIGGER',
     roleTagColor: 'pink',
     avatarId: 1,
     bio: 'Live2D and 3D VRChat rigging expert. 52 ARKit blendshapes, PhysBone dynamics, and facial tracking that feels alive.',
-    discordUsername: 'aria_voss',
-    discordProfileUrl: 'https://discord.com/users/YOUR_ID_7'
+    // discordUsername: 'aria_voss',
+    // discordProfileUrl: 'https://discord.com/users/YOUR_ID_7'
   },
   {
     id: 't8',
@@ -2725,8 +2725,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
     roleTagColor: 'cyan',
     avatarId: 10,
     bio: 'Builds AI voice agents, Discord bots, and SaaS backends. Gemini API, WebRTC, and cloud infrastructure that scales without breaking.',
-    discordUsername: 'aria_voss',
-    discordProfileUrl: 'https://discord.com/users/YOUR_ID_8'
+    // discordUsername: 'aria_voss',
+    // discordProfileUrl: 'https://discord.com/users/YOUR_ID_8'
   }
 ];
 
@@ -2823,7 +2823,7 @@ export const RATE_MENU: RateMenuItem[] = [
   { id: 'rm-11', label: 'Cartoon Art', category: 'Art', price: 90 },
   { id: 'rm-12', label: 'Intro & Outro Animation', category: 'Motion', price: 80 },
   { id: 'rm-13', label: 'Gameplay Edit', category: 'Motion', price: 50 },
-  { id: 'rm-14', label: 'Discord Services', category: 'Branding', price: 70 },
+  // { id: 'rm-14', label: 'Discord Services', category: 'Branding', price: 70 },
   { id: 'rm-15', label: 'NFT Design', category: 'Development', price: 300, rarityChip: 'Legendary' },
   { id: 'rm-16', label: 'Tattoo Design', category: 'Art', price: 80 },
   { id: 'rm-17', label: 'PFP', category: 'Branding', price: 80, popularTag: true },
@@ -2917,8 +2917,8 @@ export const STUDIO_LOCATIONS: StudioLocation[] = [
     id: 'loc-us',
     country: 'UNITED STATES',
     address: '6303 Bright Bloom Ln, Spring, TX 77379',
-    email: 'contact@auraartistry.com',
-    phone: '+1 800 555 AURA',
+    email: 'support.auraartistry@gmail.com',
+    phone: 'N/A',
    mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d863.1889757402603!2d-95.51777673016355!3d30.072530600000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8647331dd4c4e0ff%3A0xc6450a61f4e77065!2s6303%20Bright%20Bloom%20Ln%2C%20Spring%2C%20TX%2077379%2C%20USA!5e0!3m2!1sen!2s!4v1786822018748!5m2!1sen!2s'
   }
 ];
@@ -2928,75 +2928,75 @@ export const COMMISSION_SOCIALS: SocialLink[] = [
   {
     id: 'soc-discord',
     name: 'Discord',
-    url: 'https://discord.gg/auraartistry',
+    url: 'https://discord.com/users/751613643136827512',
     iconName: 'discord',
     glowColor: 'rgba(88,101,242,0.4)',
     hoverColor: '#5865F2',
     ariaLabel: 'Join Discord Server'
   },
-  {
-    id: 'soc-twitter',
-    name: 'Twitter / X',
-    url: 'https://twitter.com/auraartistry',
-    iconName: 'twitter',
-    glowColor: 'rgba(29,161,242,0.4)',
-    hoverColor: '#1DA1F2',
-    ariaLabel: 'Follow on Twitter'
-  },
-  {
-    id: 'soc-instagram',
-    name: 'Instagram',
-    url: 'https://instagram.com/auraartistry',
-    iconName: 'instagram',
-    glowColor: 'rgba(225,48,108,0.4)',
-    hoverColor: '#E1306C',
-    ariaLabel: 'Follow on Instagram'
-  },
-  {
-    id: 'soc-tiktok',
-    name: 'TikTok',
-    url: 'https://tiktok.com/@auraartistry',
-    iconName: 'tiktok',
-    glowColor: 'rgba(0,242,234,0.4)',
-    hoverColor: '#00F2EA',
-    ariaLabel: 'Follow on TikTok'
-  },
-  {
-    id: 'soc-threads',
-    name: 'Threads',
-    url: 'https://threads.net/@auraartistry',
-    iconName: 'threads',
-    glowColor: 'rgba(255,255,255,0.25)',
-    hoverColor: '#FFFFFF',
-    ariaLabel: 'Follow on Threads'
-  },
-  {
-    id: 'soc-facebook',
-    name: 'Facebook',
-    url: 'https://facebook.com/auraartistry',
-    iconName: 'facebook',
-    glowColor: 'rgba(24,119,242,0.4)',
-    hoverColor: '#1877F2',
-    ariaLabel: 'Follow on Facebook'
-  },
-  {
-    id: 'soc-reddit',
-    name: 'Reddit',
-    url: 'https://reddit.com/r/auraartistry',
-    iconName: 'reddit',
-    glowColor: 'rgba(255,69,0,0.4)',
-    hoverColor: '#FF4500',
-    ariaLabel: 'Visit Subreddit'
-  },
-  {
-    id: 'soc-artstation',
-    name: 'ArtStation',
-    url: 'https://artstation.com/auraartistry',
-    iconName: 'artstation',
-    glowColor: 'rgba(19,170,222,0.4)',
-    hoverColor: '#13AADE',
-    ariaLabel: 'View ArtStation Portfolio'
-  }
+  // {
+  //   id: 'soc-twitter',
+  //   name: 'Twitter / X',
+  //   url: 'https://twitter.com/auraartistry',
+  //   iconName: 'twitter',
+  //   glowColor: 'rgba(29,161,242,0.4)',
+  //   hoverColor: '#1DA1F2',
+  //   ariaLabel: 'Follow on Twitter'
+  // },
+  // {
+  //   id: 'soc-instagram',
+  //   name: 'Instagram',
+  //   url: 'https://instagram.com/auraartistry',
+  //   iconName: 'instagram',
+  //   glowColor: 'rgba(225,48,108,0.4)',
+  //   hoverColor: '#E1306C',
+  //   ariaLabel: 'Follow on Instagram'
+  // },
+  // {
+  //   id: 'soc-tiktok',
+  //   name: 'TikTok',
+  //   url: 'https://tiktok.com/@auraartistry',
+  //   iconName: 'tiktok',
+  //   glowColor: 'rgba(0,242,234,0.4)',
+  //   hoverColor: '#00F2EA',
+  //   ariaLabel: 'Follow on TikTok'
+  // },
+  // {
+  //   id: 'soc-threads',
+  //   name: 'Threads',
+  //   url: 'https://threads.net/@auraartistry',
+  //   iconName: 'threads',
+  //   glowColor: 'rgba(255,255,255,0.25)',
+  //   hoverColor: '#FFFFFF',
+  //   ariaLabel: 'Follow on Threads'
+  // },
+  // {
+  //   id: 'soc-facebook',
+  //   name: 'Facebook',
+  //   url: 'https://facebook.com/auraartistry',
+  //   iconName: 'facebook',
+  //   glowColor: 'rgba(24,119,242,0.4)',
+  //   hoverColor: '#1877F2',
+  //   ariaLabel: 'Follow on Facebook'
+  // },
+  // {
+  //   id: 'soc-reddit',
+  //   name: 'Reddit',
+  //   url: 'https://reddit.com/r/auraartistry',
+  //   iconName: 'reddit',
+  //   glowColor: 'rgba(255,69,0,0.4)',
+  //   hoverColor: '#FF4500',
+  //   ariaLabel: 'Visit Subreddit'
+  // },
+  // {
+  //   id: 'soc-artstation',
+  //   name: 'ArtStation',
+  //   url: 'https://artstation.com/auraartistry',
+  //   iconName: 'artstation',
+  //   glowColor: 'rgba(19,170,222,0.4)',
+  //   hoverColor: '#13AADE',
+  //   ariaLabel: 'View ArtStation Portfolio'
+  // }
 ];
 
 
@@ -3181,14 +3181,14 @@ export const AURA_KB_ITEMS: KbItem[] = [
   {
     id: 'kb-contact',
     keywords: ['contact', 'email', 'phone', 'location', 'reach', 'talk', 'human', 'support', 'address'],
-    answer: 'You can reach our team at contact@auraartistry.com or call +61 400 123 456 / +1 800 555 AURA. Our response time is under 24 hours!',
+    answer: 'You can reach our team at support.auraartistry@gmail.com or call +61 400 123 456 / +1 800 555 AURA. Our response time is under 24 hours!',
     linkChip: { label: 'Go to Contact Deck', type: 'contact' }
   },
   {
     id: 'kb-discord',
     keywords: ['discord', 'community', 'chat', 'server', 'join', 'mod', 'support ticket'],
     answer: 'Join our active Discord community with over 15,000 creators! You can open support tickets, chat directly with 3D artists, and get early drop access.',
-    linkChip: { label: 'Join Discord', type: 'discord', url: 'https://discord.gg/auraartistry' }
+    linkChip: { label: 'Join Discord', type: 'discord', url: 'https://discord.com/users/751613643136827512' }
   },
   {
     id: 'kb-reddit',

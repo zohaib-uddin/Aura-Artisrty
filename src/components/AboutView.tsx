@@ -258,7 +258,7 @@ const TeamMemberCard: React.FC<{ member: any; badgeColors: Record<string, string
     <p className="text-[11px] sm:text-xs text-gray-300 leading-relaxed mb-3 sm:mb-4 flex-1 line-clamp-4">{member.bio}</p>
 
     {/* Discord */}
-    <div className="pt-2 sm:pt-3 border-t border-white/10">
+    {/* <div className="pt-2 sm:pt-3 border-t border-white/10">
       <div className="flex items-center justify-between gap-2">
         <span className="text-[9px] sm:text-[10px] font-mono-code text-[#818cf8] flex items-center gap-1 truncate">
           <MessageSquare className="w-2.5 h-2.5 sm:w-3 sm:h-3 shrink-0" />
@@ -275,7 +275,7 @@ const TeamMemberCard: React.FC<{ member: any; badgeColors: Record<string, string
           Profile
         </a>
       </div>
-    </div>
+    </div> */}
   </div>
 );
 
@@ -701,7 +701,7 @@ export const AboutView: React.FC<AboutViewProps> = ({
       <span>Commission</span>
       <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
     </button>
-    <a href="https://discord.gg/auraartistry" target="_blank" rel="noopener noreferrer" className="max-w-[150px] sm:max-w-none w-auto whitespace-nowrap px-3 sm:px-8 py-2 sm:py-4 rounded-full bg-[#5865F2] hover:bg-[#4752C4] font-bold text-[15px] sm:text-sm text-white transition-all flex items-center justify-center gap-1 sm:gap-2 shadow-xl hover:scale-105 active:scale-95">
+    <a href="https://discord.com/users/751613643136827512" target="_blank" rel="noopener noreferrer" className="max-w-[150px] sm:max-w-none w-auto whitespace-nowrap px-3 sm:px-8 py-2 sm:py-4 rounded-full bg-[#5865F2] hover:bg-[#4752C4] font-bold text-[15px] sm:text-sm text-white transition-all flex items-center justify-center gap-1 sm:gap-2 shadow-xl hover:scale-105 active:scale-95">
       <MessageSquare className="w-3 h-3 sm:w-4 sm:h-4" />
       <span>Join with Aura</span>
     </a>
@@ -794,10 +794,10 @@ export const AboutView: React.FC<AboutViewProps> = ({
             <div className="flex items-center gap-1.5 sm:gap-2 flex-wrap">
               <span className="text-[9px] sm:text-[10px] font-mono-code text-[#818cf8] flex items-center gap-1">
                 <MessageSquare className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
-                aria_voss
+                aria.vose
               </span>
               <a
-                href="https://discord.com/users/YOUR_DISCORD_USER_ID_1"
+                href="https://discord.com/users/751613643136827512"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md sm:rounded-lg bg-[#5865F2] hover:bg-[#4752C4] text-[9px] sm:text-[10px] font-bold text-white transition-all shadow-sm"
@@ -814,18 +814,18 @@ export const AboutView: React.FC<AboutViewProps> = ({
           <TeamAvatar avatarId={8} size={32} className="sm:w-10 sm:h-10" />
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-1.5 sm:gap-2 mb-0.5 flex-wrap">
-              <span className="font-bold text-white text-[11px] sm:text-xs">Kaelen Drave</span>
-              <span className="px-1.5 py-0.5 rounded text-[8px] sm:text-[9px] font-mono-code bg-purple-500/20 text-purple-300 border border-purple-500/30">3D Artist</span>
+              <span className="font-bold text-white text-[11px] sm:text-xs">Luna Park</span>
+              <span className="px-1.5 py-0.5 rounded text-[8px] sm:text-[9px] font-mono-code bg-purple-500/20 text-purple-300 border border-purple-500/30">Sales Expert </span>
             </div>
-            <p className="text-gray-400 mb-1.5 sm:mb-2 leading-relaxed text-[10px] sm:text-xs line-clamp-2">Turning imagination into 3D reality. One polygon at a time, one render at a time.</p>
+            <p className="text-gray-400 mb-1.5 sm:mb-2 leading-relaxed text-[10px] sm:text-xs line-clamp-2">Expert in finding quality leads, building strong relationships, and driving business growth.</p>
 
             <div className="flex items-center gap-1.5 sm:gap-2 flex-wrap">
               <span className="text-[9px] sm:text-[10px] font-mono-code text-[#818cf8] flex items-center gap-1">
                 <MessageSquare className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
-                kaelen_3d
+                lunapark_07
               </span>
               <a
-                href="https://discord.com/users/YOUR_DISCORD_USER_ID_2"
+                href="https://discord.com/users/1169348975942434848"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md sm:rounded-lg bg-[#5865F2] hover:bg-[#4752C4] text-[9px] sm:text-[10px] font-bold text-white transition-all shadow-sm"
@@ -837,7 +837,7 @@ export const AboutView: React.FC<AboutViewProps> = ({
           </div>
         </div>
 
-        <a href="https://discord.gg/auraartistry" target="_blank" rel="noopener noreferrer" className="w-full py-2 sm:py-2.5 rounded-lg sm:rounded-xl bg-[#5865F2] hover:bg-[#4752C4] font-bold text-[11px] sm:text-xs text-white transition-all flex items-center justify-center gap-1.5 sm:gap-2 shadow-lg">
+        <a href="https://discord.com/users/751613643136827512" target="_blank" rel="noopener noreferrer" className="w-full py-2 sm:py-2.5 rounded-lg sm:rounded-xl bg-[#5865F2] hover:bg-[#4752C4] font-bold text-[11px] sm:text-xs text-white transition-all flex items-center justify-center gap-1.5 sm:gap-2 shadow-lg">
           <MessageSquare className="w-3.5 h-3.5 sm:w-4 sm:h-4" /><span>Join with Aura</span>
         </a>
       </div>
@@ -1039,7 +1039,7 @@ export const AboutView: React.FC<AboutViewProps> = ({
               <button onClick={onStartCustomProject} className="aura-btn-primary px-8 py-4 rounded-full font-bold text-sm text-white shadow-xl flex items-center gap-2">
                 <span>Start Custom Order</span><ArrowRight className="w-4 h-4" />
               </button>
-              <a href="https://discord.gg/auraartistry" target="_blank" rel="noopener noreferrer" className="px-8 py-4 rounded-full bg-[#5865F2] hover:bg-[#4752C4] font-bold text-sm text-white transition-all flex items-center gap-2 shadow-xl">
+              <a href="https://discord.com/users/751613643136827512" target="_blank" rel="noopener noreferrer" className="px-8 py-4 rounded-full bg-[#5865F2] hover:bg-[#4752C4] font-bold text-sm text-white transition-all flex items-center gap-2 shadow-xl">
                 <MessageSquare className="w-4 h-4" /><span>Join with Aura</span>
               </a>
             </div>

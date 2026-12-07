@@ -538,7 +538,7 @@ export const ChatShell: React.FC<ChatShellProps> = ({
               { label: 'Rights', type: 'text' },
               { label: 'Payment', type: 'text' },
               { label: 'Commission', type: 'prefill_contact' },
-              { label: 'Join Discord', type: 'discord', url: 'https://discord.gg/auraartistry' }
+              { label: 'Join Discord', type: 'discord', url: 'https://discord.com/users/751613643136827512' }
             ].map((chip) => (
               <button
                 key={chip.label}

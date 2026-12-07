@@ -215,8 +215,8 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBack }) => {
             <h2 className="text-lg font-bold text-white">16. Contact Information</h2>
             <p>For any questions regarding these Terms of Service, please contact us:</p>
             <div className="aura-glass-floating p-4 rounded-2xl border border-white/10 space-y-2 text-xs font-mono-code">
-              <p><strong className="text-white">Email:</strong> contact@auraartistry.com</p>
-              <p><strong className="text-white">Discord:</strong> discord.gg/auraartistry</p>
+              <p><strong className="text-white">Email:</strong> support.auraartistry@gmail.com</p>
+              <p><strong className="text-white">Discord:</strong> https://discord.com/users/751613643136827512</p>
               <p><strong className="text-white">Address:</strong> 6303 Bright Bloom Ln, Spring, TX 77379, USA</p>
               <p><strong className="text-white">Response Time:</strong> Under 24 hours</p>
             </div>

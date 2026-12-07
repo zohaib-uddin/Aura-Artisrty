@@ -309,7 +309,7 @@ export const ContactView: React.FC<ContactViewProps> = ({ prefillService, addToa
                   </a>
                 ))}
               </div>
-              <p className="font-mono-code text-[9px] sm:text-[10px] text-gray-400 pt-2 border-t border-white/5">✦ Join our Discord or Reddit for instant 3D asset drops &amp; direct team DMs.</p>
+              <p className="font-mono-code text-[9px] sm:text-[10px] text-gray-400 pt-2 border-t border-white/5">✦ Join our Discord for instant 3D asset drops &amp; direct team DMs.</p>
             </div>
           </div>
 

@@ -1482,7 +1482,7 @@ export const organizationSchema = {
   url: 'https://auraartistry.studio',
   sameAs: [
     'https://twitter.com/auraartistry',
-    'https://discord.gg/auraartistry',
+    'https://discord.com/users/751613643136827512',
     'https://youtube.com/@auraartistry',
     'https://instagram.com/auraartistry'
   ],

@@ -99,7 +99,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ activeTab, serviceSlug }) => {
           'description': 'Premier 3D Digital Art, AI SaaS & Game Development Studio.',
           'sameAs': [
             'https://x.com/auraartistry',
-            'https://discord.gg/auraartistry',
+            'https://discord.com/users/751613643136827512',
             'https://youtube.com/auraartistry'
           ]
         },

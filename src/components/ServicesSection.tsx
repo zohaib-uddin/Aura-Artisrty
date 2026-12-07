@@ -5,23 +5,23 @@ import { AURA_SERVICES } from '../data/auraData';
 import webDesign        from '../assets/services/web-design.png';
 import logoMascot       from '../assets/services/logo-mascot.png';
 import appDevelopment   from '../assets/services/app-development.png';
-import streamOverlays   from '../assets/services/stream-overlays.png';
+// import streamOverlays   from '../assets/services/stream-overlays.png';
 import tattooClothing   from '../assets/services/tattoo-clothing.png';
-import seoOptimization  from '../assets/services/seo-optimization.png';
-import contentCreation  from '../assets/services/content-creation.png';
-import socialBranding   from '../assets/services/social-branding.png';
+// import seoOptimization  from '../assets/services/seo-optimization.png';
+// import contentCreation  from '../assets/services/content-creation.png';
+// import socialBranding   from '../assets/services/social-branding.png';
 import emoteBanner      from '../assets/services/emote-banner.png';
 import nft              from '../assets/services/nft.png';
-import digitalMarketing from '../assets/services/digital-marketing.png';
-import videoAnimation   from '../assets/services/video-animation.png';
-import furryArt         from '../assets/services/furry-art.png';
-import comicBooks       from '../assets/services/comic-books.png';
-import eBooks           from '../assets/services/e-books.png';
-import indieGame        from '../assets/services/indie-game.png';
-import discordBot       from '../assets/services/discord-bot.png';
+// import digitalMarketing from '../assets/services/digital-marketing.png';
+// import videoAnimation   from '../assets/services/video-animation.png';
+// import furryArt         from '../assets/services/furry-art.png';
+// import comicBooks       from '../assets/services/comic-books.png';
+// import eBooks           from '../assets/services/e-books.png';
+// import indieGame        from '../assets/services/indie-game.png';
+// import discordBot       from '../assets/services/discord-bot.png';
 import aiSaas           from '../assets/services/ai-saas.png';
 import aiVoiceAgent     from '../assets/services/ai-voice-agent.png';
-import gameDev          from '../assets/services/game-dev.png';
+// import gameDev          from '../assets/services/game-dev.png';
 
 interface ServicesSectionProps {
   onSelectService?: (slug: string) => void;
@@ -49,31 +49,31 @@ const SERVICE_STICKERS: Record<string, {
     desc: 'Our developers can create customized web and mobile applications that meet your specific requirements with ultra-fast speed.',
     imageUrl: appDevelopment,
   },
-  'stream-overlays': {
-    title: 'Overlay and Stream Packages',
-    desc: 'We provide custom stream overlays, webm stingers, and packages to help you enhance your streaming experience and stand out.',
-    imageUrl: streamOverlays,
-  },
+  // 'stream-overlays': {
+  //   title: 'Overlay and Stream Packages',
+  //   desc: 'We provide custom stream overlays, webm stingers, and packages to help you enhance your streaming experience and stand out.',
+  //   imageUrl: streamOverlays,
+  // },
   'tattoo-clothing': {
     title: 'Tattoo & Clothing Design',
     desc: 'We\'ve got you covered with the latest tattoo designs. Our specialists can also help boost your clothing brand with dope streetwear graphics.',
     imageUrl: tattooClothing,
   },
-  'seo-optimization': {
-    title: 'Search Engine Optimization',
-    desc: 'Boost your website\'s visibility and attract more organic traffic through effective SEO strategies tailored to your unique content.',
-    imageUrl: seoOptimization,
-  },
-  'content-creation': {
-    title: 'Content Writing',
-    desc: 'Expert content writing services that drive engagement and boost SEO. Transform your ideas into compelling, high-quality content with our team.',
-    imageUrl: contentCreation,
-  },
-  'social-branding': {
-    title: 'Social Media Management',
-    desc: 'Comprehensive social media management to amplify your brand\'s online presence. Engage, grow, and retain your audience with our strategies.',
-    imageUrl: socialBranding,
-  },
+  // 'seo-optimization': {
+  //   title: 'Search Engine Optimization',
+  //   desc: 'Boost your website\'s visibility and attract more organic traffic through effective SEO strategies tailored to your unique content.',
+  //   imageUrl: seoOptimization,
+  // },
+  // 'content-creation': {
+  //   title: 'Content Writing',
+  //   desc: 'Expert content writing services that drive engagement and boost SEO. Transform your ideas into compelling, high-quality content with our team.',
+  //   imageUrl: contentCreation,
+  // },
+  // 'social-branding': {
+  //   title: 'Social Media Management',
+  //   desc: 'Comprehensive social media management to amplify your brand\'s online presence. Engage, grow, and retain your audience with our strategies.',
+  //   imageUrl: socialBranding,
+  // },
   'emote-banner': {
     title: 'Emotes & Channel Banners',
     desc: 'Custom animated Twitch emotes, sub badges, and 4K channel banners designed to engage your chat and elevate your streaming brand.',
@@ -84,41 +84,41 @@ const SERVICE_STICKERS: Record<string, {
     desc: 'Generative 10k NFT collection artwork, 3D traits, metadata IPFS deployment, and smart contract integration for Web3 projects.',
     imageUrl: nft,
   },
-  'digital-marketing': {
-    title: 'Digital Marketing & Ads',
-    desc: 'Data-driven marketing campaigns, 3D animated video ads, and high-converting funnel copy that scale your business revenue.',
-    imageUrl: digitalMarketing,
-  },
-  'video-animation': {
-    title: '2D & 3D Video Animation',
-    desc: 'Cinematic 3D animation, motion graphics, commercial intro trailers, and custom sound design produced by expert animators.',
-    imageUrl: videoAnimation,
-  },
-  'furry-art': {
-    title: 'VTuber & Furry Avatar Rigging',
-    desc: '3D VRChat avatars, Live2D rigging, PhysBone fur dynamics, and 52 ARKit blendshapes custom-built for VTubers and creators.',
-    imageUrl: furryArt,
-  },
-  'comic-books': {
-    title: 'Comic Books & Motion Art',
-    desc: 'Interactive motion comics, custom manga panel illustrations, hand-drawn character artwork, and professional lettering.',
-    imageUrl: comicBooks,
-  },
-  'e-books': {
-    title: 'E-Book & Print Formatting',
-    desc: 'Professional EPUB and Kindle e-book formatting, 3D photorealistic book cover renders, and print-ready PDF layouts.',
-    imageUrl: eBooks,
-  },
-  'indie-game': {
-    title: 'Indie Game Art & UI Kits',
-    desc: 'Unreal & Unity game UI packages, 2D sprite sheet animations, low-poly 3D game props, and immersive environmental assets.',
-    imageUrl: indieGame,
-  },
-  'discord-bot': {
-    title: 'Discord Bot & Automation',
-    desc: 'Custom Discord bots, slash commands, automated moderation, verification flows, API integrations, and 24/7 cloud hosting.',
-    imageUrl: discordBot,
-  },
+  // 'digital-marketing': {
+  //   title: 'Digital Marketing & Ads',
+  //   desc: 'Data-driven marketing campaigns, 3D animated video ads, and high-converting funnel copy that scale your business revenue.',
+  //   imageUrl: digitalMarketing,
+  // },
+  // 'video-animation': {
+  //   title: '2D & 3D Video Animation',
+  //   desc: 'Cinematic 3D animation, motion graphics, commercial intro trailers, and custom sound design produced by expert animators.',
+  //   imageUrl: videoAnimation,
+  // },
+  // 'furry-art': {
+  //   title: 'VTuber & Furry Avatar Rigging',
+  //   desc: '3D VRChat avatars, Live2D rigging, PhysBone fur dynamics, and 52 ARKit blendshapes custom-built for VTubers and creators.',
+  //   imageUrl: furryArt,
+  // },
+  // 'comic-books': {
+  //   title: 'Comic Books & Motion Art',
+  //   desc: 'Interactive motion comics, custom manga panel illustrations, hand-drawn character artwork, and professional lettering.',
+  //   imageUrl: comicBooks,
+  // },
+  // 'e-books': {
+  //   title: 'E-Book & Print Formatting',
+  //   desc: 'Professional EPUB and Kindle e-book formatting, 3D photorealistic book cover renders, and print-ready PDF layouts.',
+  //   imageUrl: eBooks,
+  // },
+  // 'indie-game': {
+  //   title: 'Indie Game Art & UI Kits',
+  //   desc: 'Unreal & Unity game UI packages, 2D sprite sheet animations, low-poly 3D game props, and immersive environmental assets.',
+  //   imageUrl: indieGame,
+  // },
+  // 'discord-bot': {
+  //   title: 'Discord Bot & Automation',
+  //   desc: 'Custom Discord bots, slash commands, automated moderation, verification flows, API integrations, and 24/7 cloud hosting.',
+  //   imageUrl: discordBot,
+  // },
   'ai-saas': {
     title: 'AI SaaS Product & Web App',
     desc: 'Full-stack generative AI web applications, custom Gemini API pipelines, user authentication, subscription billing, and responsive dashboards.',
@@ -129,11 +129,11 @@ const SERVICE_STICKERS: Record<string, {
     desc: 'Real-time WebRTC AI voice agents, speech recognition & synthesis in Urdu, Hindi, English, Spanish, and 40+ languages.',
     imageUrl: aiVoiceAgent,
   },
-  'game-dev': {
-    title: 'Android & Unreal Game Development',
-    desc: 'High-performance 3D & 2D game development for Android Play Store and PC/Steam using Unreal Engine 5 & Unity.',
-    imageUrl: gameDev,
-  },
+  // 'game-dev': {
+  //   title: 'Android & Unreal Game Development',
+  //   desc: 'High-performance 3D & 2D game development for Android Play Store and PC/Steam using Unreal Engine 5 & Unity.',
+  //   imageUrl: gameDev,
+  // },
 };
 
 // ─── Hover shake-once keyframes (same as portfolio) ────────────────────────────

@@ -129,7 +129,7 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack }) => {
               <li><strong className="text-white">Objection:</strong> Object to processing of your data for marketing purposes</li>
               <li><strong className="text-white">Withdrawal:</strong> Withdraw consent at any time (newsletter unsubscribe, project confidentiality request)</li>
             </ul>
-            <p>To exercise any of these rights, contact us at <strong className="text-cyan-300">contact@auraartistry.com</strong>. We will respond within 30 days.</p>
+            <p>To exercise any of these rights, contact us at <strong className="text-cyan-300">support.auraartistry@gmail.com</strong>. We will respond within 30 days.</p>
           </section>
 
           <section className="space-y-3">
@@ -151,8 +151,8 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack }) => {
             <h2 className="text-lg font-bold text-white">12. Contact Us</h2>
             <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
             <div className="aura-glass-floating p-4 rounded-2xl border border-white/10 space-y-2 text-xs font-mono-code">
-              <p><strong className="text-white">Email:</strong> contact@auraartistry.com</p>
-              <p><strong className="text-white">Discord:</strong> discord.gg/auraartistry</p>
+              <p><strong className="text-white">Email:</strong> support.auraartistry@gmail.com</p>
+              <p><strong className="text-white">Discord:</strong> https://discord.com/users/751613643136827512</p>
               <p><strong className="text-white">Address:</strong> 6303 Bright Bloom Ln, Spring, TX 77379, USA</p>
               <p><strong className="text-white">Response Time:</strong> Under 24 hours</p>
             </div>

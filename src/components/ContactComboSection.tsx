@@ -113,9 +113,9 @@ export const ContactComboSection: React.FC<ContactComboSectionProps> = ({ onCust
           <MessageSquare className="w-4 sm:w-5 h-4 sm:h-5 text-[#5865F2]" />
           <div className="text-left">
             <span className="text-[9px] sm:text-[10px] text-gray-400 font-mono-code block uppercase">DISCORD COMMUNITY & SUPPORT</span>
-            <span className="text-[11px] sm:text-xs font-bold text-white font-mono-code">Discord ID: <span className="text-[#5865F2]">aura_artistry#0001</span></span>
+            <span className="text-[11px] sm:text-xs font-bold text-white font-mono-code">Discord ID: <span className="text-[#5865F2]">aura.artistry</span></span>
           </div>
-          <a href="https://discord.gg/auraartistry" target="_blank" rel="noopener noreferrer" className="px-3.5 sm:px-4 py-1.5 rounded-full bg-[#5865F2] hover:bg-[#4752C4] text-white text-[11px] sm:text-xs font-bold transition-all flex items-center gap-1.5 shadow-md ml-1 sm:ml-2">
+          <a href="https://discord.com/users/751613643136827512" target="_blank" rel="noopener noreferrer" className="px-3.5 sm:px-4 py-1.5 rounded-full bg-[#5865F2] hover:bg-[#4752C4] text-white text-[11px] sm:text-xs font-bold transition-all flex items-center gap-1.5 shadow-md ml-1 sm:ml-2">
             <span>Join Discord</span><ExternalLink className="w-3 h-3" />
           </a>
         </div>
